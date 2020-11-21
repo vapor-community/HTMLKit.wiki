@@ -1,0 +1,51 @@
+# Description
+
+``` swift
+public struct Description: HTMLComponent, LocalizableNode
+```
+
+## Inheritance
+
+`HTMLComponent`, [`LocalizableNode`](./LocalizableNode)
+
+## Initializers
+
+### `init(description:)`
+
+``` swift
+public init(description: () -> HTML)
+```
+
+### `init(_:)`
+
+``` swift
+public init(_ localizedKey: String)
+```
+
+### `init(_:with:)`
+
+``` swift
+public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: Encodable
+```
+
+## Properties
+
+### `body`
+
+``` swift
+var body: HTML
+```
+
+## Methods
+
+### `useOpenGraph(metadata:)`
+
+``` swift
+public func useOpenGraph(metadata: Conditionable) -> Description
+```
+
+### `useTwitter(metadata:)`
+
+``` swift
+public func useTwitter(metadata: Conditionable) -> Description
+```

@@ -1,0 +1,63 @@
+# HTMLAttribute
+
+An attribute on a node
+
+``` swift
+public struct HTMLAttribute
+```
+
+``` 
+HTMLAttributeNode.class("text-dark") // <... class="text-dark"/>
+```
+
+## Inheritance
+
+[`HTML`](./HTML)
+
+## Initializers
+
+### `init(attribute:value:isIncluded:)`
+
+``` swift
+public init(attribute: String, value: HTML?, isIncluded: Conditionable = true)
+```
+
+## Properties
+
+### `attribute`
+
+The attribute to set
+
+``` swift
+let attribute: String
+```
+
+### `value`
+
+The value of the attribute
+
+``` swift
+let value: HTML?
+```
+
+### `isIncluded`
+
+A condition that evaluates if an attributes should be rendered
+
+``` swift
+let isIncluded: Conditionable
+```
+
+## Methods
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: HTMLRenderer.Formula) throws
+```

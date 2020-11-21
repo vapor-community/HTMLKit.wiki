@@ -1,0 +1,31 @@
+# FavIcon
+
+``` swift
+public struct FavIcon: HTMLComponent
+```
+
+## Inheritance
+
+`HTMLComponent`
+
+## Initializers
+
+### `init(url:)`
+
+``` swift
+public init(url: String)
+```
+
+### `init(url:)`
+
+``` swift
+public init(url: TemplateValue<String>)
+```
+
+## Properties
+
+### `body`
+
+``` swift
+var body: HTML
+```
