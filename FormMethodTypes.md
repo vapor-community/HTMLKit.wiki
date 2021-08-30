@@ -1,7 +1,7 @@
 # FormMethodTypes
 
 ``` swift
-public enum FormMethodTypes
+public enum FormMethodTypes: String 
 ```
 
 ## Inheritance

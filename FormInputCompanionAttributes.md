@@ -1,7 +1,15 @@
 # FormInputCompanionAttributes
 
 ``` swift
-public protocol FormInputCompanionAttributes
+public protocol FormInputCompanionAttributes 
+```
+
+## Default Implementations
+
+### `` `for`(_:) ``
+
+``` swift
+public func `for`(_ value: HTML) -> Self 
 ```
 
 ## Requirements

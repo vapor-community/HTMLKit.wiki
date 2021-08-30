@@ -3,7 +3,7 @@
 Specifies the base URL/target for all relative URLs in a document
 
 ``` swift
-public struct Base: DatableNode, HyperlinkReferenceAttribute
+public struct Base: DatableNode, HyperlinkReferenceAttribute 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct Base: DatableNode, HyperlinkReferenceAttribute
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -23,11 +23,11 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```

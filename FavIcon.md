@@ -1,7 +1,7 @@
 # FavIcon
 
 ``` swift
-public struct FavIcon: HTMLComponent
+public struct FavIcon: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct FavIcon: HTMLComponent
 ### `init(url:)`
 
 ``` swift
-public init(url: String)
+public init(url: String) 
 ```
 
 ### `init(url:)`
 
 ``` swift
-public init(url: TemplateValue<String>)
+public init(url: TemplateValue<String>) 
 ```
 
 ## Properties
@@ -27,5 +27,5 @@ public init(url: TemplateValue<String>)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

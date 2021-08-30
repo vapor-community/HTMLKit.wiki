@@ -1,7 +1,7 @@
 # Img
 
 ``` swift
-public struct Img: DatableNode, MediaSourceableAttribute, SizableAttribute
+public struct Img: DatableNode, MediaSourceableAttribute, SizableAttribute 
 ```
 
 ## Inheritance
@@ -13,19 +13,19 @@ public struct Img: DatableNode, MediaSourceableAttribute, SizableAttribute
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ### `init(source:)`
 
 ``` swift
-public init(source: String)
+public init(source: String) 
 ```
 
 ### `init(source:)`
 
 ``` swift
-public init(source: TemplateValue<String>)
+public init(source: TemplateValue<String>) 
 ```
 
 ## Properties
@@ -33,13 +33,13 @@ public init(source: TemplateValue<String>)
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ## Methods
@@ -47,5 +47,5 @@ var attributes: [HTMLAttribute]
 ### `alt(_:)`
 
 ``` swift
-public func alt(_ text: HTML) -> Img
+public func alt(_ text: HTML) -> Img 
 ```

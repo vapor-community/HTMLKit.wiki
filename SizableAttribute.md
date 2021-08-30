@@ -1,7 +1,21 @@
 # SizableAttribute
 
 ``` swift
-public protocol SizableAttribute
+public protocol SizableAttribute 
+```
+
+## Default Implementations
+
+### `height(_:)`
+
+``` swift
+public func height(_ height: Int) -> Self 
+```
+
+### `width(_:)`
+
+``` swift
+public func width(_ width: Int) -> Self 
 ```
 
 ## Requirements

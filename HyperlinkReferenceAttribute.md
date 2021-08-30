@@ -1,7 +1,15 @@
 # HyperlinkReferenceAttribute
 
 ``` swift
-public protocol HyperlinkReferenceAttribute
+public protocol HyperlinkReferenceAttribute 
+```
+
+## Default Implementations
+
+### `href(_:)`
+
+``` swift
+public func href(_ value: HTML) -> Self 
 ```
 
 ## Requirements

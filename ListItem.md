@@ -1,7 +1,7 @@
 # ListItem
 
 ``` swift
-public struct ListItem: ContentNode
+public struct ListItem: ContentNode 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct ListItem: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -27,17 +27,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

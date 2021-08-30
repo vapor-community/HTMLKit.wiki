@@ -1,7 +1,7 @@
 # Author
 
 ``` swift
-public struct Author: HTMLComponent, LocalizableNode
+public struct Author: HTMLComponent, LocalizableNode 
 ```
 
 ## Inheritance
@@ -13,19 +13,19 @@ public struct Author: HTMLComponent, LocalizableNode
 ### `init(author:)`
 
 ``` swift
-public init(author: () -> HTML)
+public init(author: () -> HTML) 
 ```
 
 ### `init(_:)`
 
 ``` swift
-public init(_ localizedKey: String)
+public init(_ localizedKey: String) 
 ```
 
 ### `init(_:with:)`
 
 ``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: Encodable
+public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
 ## Properties
@@ -33,7 +33,7 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -41,11 +41,11 @@ var body: HTML
 ### `twitter(handle:)`
 
 ``` swift
-public func twitter(handle: TemplateValue<String>) -> Author
+public func twitter(handle: TemplateValue<String>) -> Author 
 ```
 
 ### `twitter(handle:)`
 
 ``` swift
-public func twitter(handle: TemplateValue<String?>) -> Author
+public func twitter(handle: TemplateValue<String?>) -> Author 
 ```

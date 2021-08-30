@@ -1,7 +1,7 @@
 # Viewport.WidthMode
 
 ``` swift
-public enum WidthMode
+public enum WidthMode 
 ```
 
 ## Enumeration Cases
@@ -15,7 +15,7 @@ case acordingToDevice
 ### `constant`
 
 ``` swift
-case constant(: Int)
+case constant(Int)
 ```
 
 ## Properties
@@ -23,5 +23,5 @@ case constant(: Int)
 ### `width`
 
 ``` swift
-var width: String
+public var width: String 
 ```

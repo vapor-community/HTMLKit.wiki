@@ -42,7 +42,7 @@
   - [Document.Types](./Document.Types)
   - [Embed](./Embed)
   - [Emphasized](./Emphasized)
-  - [EnviromentModifier](./EnviromentModifier)
+  - [EnvironmentModifier](./EnvironmentModifier)
   - [Equal](./Equal)
   - [EscapingOption](./EscapingOption)
   - [FavIcon](./FavIcon)
@@ -88,6 +88,7 @@
   - [Link.RelationshipTypes](./Link.RelationshipTypes)
   - [ListItem](./ListItem)
   - [Localized](./Localized)
+  - [Main](./Main)
   - [Meta](./Meta)
   - [Meta.NameType](./Meta.NameType)
   - [Nav](./Nav)
@@ -174,19 +175,16 @@
 </details>
 
 <details>
-<summary>Operators</summary>
+<summary>Extensions</summary>
 
-  - [\!(condition:)](./!\(condition:\))
-  - [\!=(lhs:rhs:)](./!=\(lhs:rhs:\))
-  - [&&(lhs:rhs:)](./&&\(lhs:rhs:\))
-  - [+(lhs:rhs:)](./+\(lhs:rhs:\))
-  - [+=(lhs:rhs:)](./+=\(lhs:rhs:\))
-  - [\<(lhs:rhs:)](./%3C\(lhs:rhs:\))
-  - [\<=(lhs:rhs:)](./%3C=\(lhs:rhs:\))
-  - [==(lhs:rhs:)](./==\(lhs:rhs:\))
-  - [\>(lhs:rhs:)](./%3E\(lhs:rhs:\))
-  - [\>=(lhs:rhs:)](./%3E=\(lhs:rhs:\))
-  - [||(lhs:rhs:)](./%7C%7C\(lhs:rhs:\))
-  - [~=(lhs:rhs:)](./~=\(lhs:rhs:\))
+  - [Array](./Array)
+  - [Bool](./Bool)
+  - [Double](./Double)
+  - [Float](./Float)
+  - [Int](./Int)
+  - [Optional](./Optional)
+  - [Sequence](./Sequence)
+  - [String](./String)
+  - [UUID](./UUID)
 
 </details>

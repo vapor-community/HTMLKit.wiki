@@ -1,7 +1,15 @@
 # MediaSourceableAttribute
 
 ``` swift
-public protocol MediaSourceableAttribute
+public protocol MediaSourceableAttribute 
+```
+
+## Default Implementations
+
+### `source(_:)`
+
+``` swift
+public func source(_ link: HTML) -> Self 
 ```
 
 ## Requirements

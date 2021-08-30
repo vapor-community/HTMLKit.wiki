@@ -1,7 +1,7 @@
 # Viewport
 
 ``` swift
-public struct Viewport: HTMLComponent
+public struct Viewport: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Viewport: HTMLComponent
 ### `init(_:internalScale:)`
 
 ``` swift
-public init(_ mode: WidthMode, internalScale: Double = 1)
+public init(_ mode: WidthMode, internalScale: Double = 1) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(_ mode: WidthMode, internalScale: Double = 1)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

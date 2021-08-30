@@ -1,7 +1,7 @@
 # PatternAttribute
 
 ``` swift
-public protocol PatternAttribute
+public protocol PatternAttribute 
 ```
 
 ## Requirements

@@ -1,7 +1,7 @@
 # Unwrap
 
 ``` swift
-public struct Unwrap: HTMLComponent
+public struct Unwrap: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Unwrap: HTMLComponent
 ### `init(_:content:)`
 
 ``` swift
-public init<A>(_ value: TemplateValue<A?>, content: (TemplateValue<A>) -> HTML)
+public init<A>(_ value: TemplateValue<A?>, @HTMLBuilder content: (TemplateValue<A>) -> HTML) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init<A>(_ value: TemplateValue<A?>, content: (TemplateValue<A>) -> HTML)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -29,5 +29,5 @@ var body: HTML
 ### `` `else`(content:) ``
 
 ``` swift
-public func `else`(content: () -> HTML) -> HTML
+public func `else`(@HTMLBuilder content: () -> HTML) -> HTML 
 ```

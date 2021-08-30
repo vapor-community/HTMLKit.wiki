@@ -1,7 +1,7 @@
 # Meta
 
 ``` swift
-public struct Meta: DatableNode, NameableAttribute, ContentableAttribute
+public struct Meta: DatableNode, NameableAttribute, ContentableAttribute 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Meta: DatableNode, NameableAttribute, ContentableAttribute
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -21,13 +21,13 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ## Methods
@@ -35,5 +35,5 @@ var attributes: [HTMLAttribute]
 ### `property(_:)`
 
 ``` swift
-public func property(_ property: String) -> Meta
+public func property(_ property: String) -> Meta 
 ```

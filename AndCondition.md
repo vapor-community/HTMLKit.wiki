@@ -1,7 +1,7 @@
 # AndCondition
 
 ``` swift
-public struct AndCondition: Conditionable
+public struct AndCondition: Conditionable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct AndCondition: Conditionable
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool
+public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
 ```

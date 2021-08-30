@@ -3,7 +3,7 @@
 A condition that evaluates an equal expression between a variable and a constant value
 
 ``` swift
-public struct Equal<Value>: Conditionable where Value: Equatable
+public struct Equal<Value>: Conditionable where Value: Equatable 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ public struct Equal<Value>: Conditionable where Value: Equatable
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool
+public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
 ```

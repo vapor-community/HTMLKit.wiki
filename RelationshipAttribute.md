@@ -1,7 +1,15 @@
 # RelationshipAttribute
 
 ``` swift
-public protocol RelationshipAttribute
+public protocol RelationshipAttribute 
+```
+
+## Default Implementations
+
+### `relationship(_:)`
+
+``` swift
+public func relationship(_ value: RelationshipTypes) -> Self 
 ```
 
 ## Requirements
@@ -21,3 +29,9 @@ func relationship(_ value: RelationshipTypes) -> Self
 #### Returns
 
 An attribute node
+
+### RelationshipTypes
+
+``` swift
+associatedtype RelationshipTypes: RawRepresentable where RelationshipTypes.RawValue == String
+```

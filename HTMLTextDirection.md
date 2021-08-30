@@ -3,7 +3,7 @@
 The text direction in HTML
 
 ``` swift
-public enum HTMLTextDirection
+public enum HTMLTextDirection: String, HTML 
 ```
 
 ## Inheritance
@@ -15,13 +15,13 @@ public enum HTMLTextDirection
 ### `leftToRight`
 
 ``` swift
-case leftToRight
+case leftToRight = "ltr"
 ```
 
 ### `rightToLeft`
 
 ``` swift
-case rightToLeft
+case rightToLeft = "rtl"
 ```
 
 ### `auto`
@@ -35,11 +35,11 @@ case auto
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
 ```

@@ -6,7 +6,7 @@ If the <address> element is inside an <article> element, it represents contact i
 The text in the <address> element usually renders in italic. Most browsers will add a line break before and after the address element.
 
 ``` swift
-public struct Address: ContentNode
+public struct Address: ContentNode 
 ```
 
 ## Inheritance
@@ -18,13 +18,13 @@ public struct Address: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -32,17 +32,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

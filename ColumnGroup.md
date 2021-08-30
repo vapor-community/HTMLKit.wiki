@@ -6,7 +6,7 @@ Note:​ The <colgroup> tag must be a child of a <table> element, after any <cap
 Tip:​ To define different properties to a column within a <colgroup>, use the <col> tag within the <colgroup> tag.
 
 ``` swift
-public struct ColumnGroup: ContentNode
+public struct ColumnGroup: ContentNode 
 ```
 
 ## Inheritance
@@ -18,13 +18,13 @@ public struct ColumnGroup: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -32,17 +32,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

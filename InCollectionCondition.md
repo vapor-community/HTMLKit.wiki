@@ -1,7 +1,7 @@
 # InCollectionCondition
 
 ``` swift
-public struct InCollectionCondition<Value>: Conditionable where Value: Equatable
+public struct InCollectionCondition<Value>: Conditionable where Value: Equatable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct InCollectionCondition<Value>: Conditionable where Value: Equatable
 ### `init(value:array:)`
 
 ``` swift
-public init(value: TemplateValue<Value>, array: TemplateValue<[Value]>)
+public init(value: TemplateValue<Value>, array: TemplateValue<[Value]>) 
 ```
 
 ## Methods
@@ -21,5 +21,5 @@ public init(value: TemplateValue<Value>, array: TemplateValue<[Value]>)
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool
+public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
 ```

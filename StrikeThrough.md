@@ -4,7 +4,7 @@ The <s> tag specifies text that is no longer correct, accurate or relevant.
 The <s> tag should not be used to define replaced or deleted text, use the <del> tag to define replaced or deleted text.
 
 ``` swift
-public struct StrikeThrough: ContentNode, LocalizableNode
+public struct StrikeThrough: ContentNode, LocalizableNode 
 ```
 
 ## Inheritance
@@ -16,25 +16,25 @@ public struct StrikeThrough: ContentNode, LocalizableNode
 ### `init(_:)`
 
 ``` swift
-public init(_ localizedKey: String)
+public init(_ localizedKey: String) 
 ```
 
 ### `init(_:with:)`
 
 ``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: Encodable
+public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -42,17 +42,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

@@ -1,7 +1,7 @@
 # HTMLIdentifier
 
 ``` swift
-public enum HTMLIdentifier
+public enum HTMLIdentifier 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public enum HTMLIdentifier
 ### `id`
 
 ``` swift
-case id(: String)
+case id(String)
 ```
 
 ### `` `class` ``
 
 ``` swift
-case `class`(: String)
+case `class`(String)
 ```
 
 ## Methods
@@ -27,11 +27,11 @@ case `class`(: String)
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
 ```

@@ -1,7 +1,7 @@
 # ButtonType
 
 ``` swift
-public enum ButtonType
+public enum ButtonType: String 
 ```
 
 ## Inheritance

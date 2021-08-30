@@ -3,7 +3,7 @@
 A struct making it possible to have a if in the template
 
 ``` swift
-public struct IF
+public struct IF 
 ```
 
 ``` 
@@ -19,7 +19,7 @@ runtimeIf(\.name == "Name", view: ...)
 ### `init(_:content:)`
 
 ``` swift
-public init(_ condition: Conditionable, content: () -> HTML)
+public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTML) 
 ```
 
 ## Properties
@@ -27,7 +27,7 @@ public init(_ condition: Conditionable, content: () -> HTML)
 ### `scripts`
 
 ``` swift
-var scripts: HTML
+public var scripts: HTML 
 ```
 
 ## Methods
@@ -35,13 +35,13 @@ var scripts: HTML
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
 ```
 
 ### `elseIf(_:render:)`
@@ -49,7 +49,7 @@ public func prerender(_ formula: HTMLRenderer.Formula) throws
 Add an else if condition
 
 ``` swift
-public func elseIf(_ condition: Conditionable, render: () -> HTML) -> IF
+public func elseIf(_ condition: Conditionable, @HTMLBuilder render: () -> HTML) -> IF 
 ```
 
 #### Parameters
@@ -66,7 +66,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<B>(isNil path: TemplateValue<B?>, render: () -> HTML) -> IF
+public func elseIf<B>(isNil path: TemplateValue<B?>, @HTMLBuilder render: () -> HTML) -> IF 
 ```
 
 #### Parameters
@@ -83,7 +83,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, render: () -> HTML) -> IF
+public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @HTMLBuilder render: () -> HTML) -> IF 
 ```
 
 #### Parameters
@@ -100,7 +100,7 @@ returns a modified if statment
 Add an else condition
 
 ``` swift
-public func `else`(render: () -> HTML) -> HTML
+public func `else`(@HTMLBuilder render: () -> HTML) -> HTML 
 ```
 
 #### Parameters

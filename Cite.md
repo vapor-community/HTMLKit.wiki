@@ -4,7 +4,7 @@ The <cite> tag defines the title of a work (e.g. a book, a song, a movie, a TV s
 Note:​ A person's name is not the title of a work.
 
 ``` swift
-public struct Cite: ContentNode
+public struct Cite: ContentNode 
 ```
 
 ## Inheritance
@@ -16,13 +16,13 @@ public struct Cite: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -30,17 +30,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

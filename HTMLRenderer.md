@@ -3,7 +3,7 @@
 A struct containing the different formulas for the different views.
 
 ``` swift
-public class HTMLRenderer: HTMLRenderable
+public class HTMLRenderer: HTMLRenderable 
 ```
 
 ``` 
@@ -20,7 +20,7 @@ try renderer.render(WelcomeView.self)               // Renders the formula
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -30,7 +30,7 @@ public init()
 The calendar to use when rendering dates
 
 ``` swift
-var calendar: Calendar
+public var calendar: Calendar 
 ```
 
 ### `timeZone`
@@ -38,7 +38,7 @@ var calendar: Calendar
 The time zone to use when rendering dates
 
 ``` swift
-var timeZone: TimeZone = TimeZone(secondsFromGMT: 0) ?? TimeZone.current
+public var timeZone: TimeZone = TimeZone(secondsFromGMT: 0) ?? TimeZone.current
 ```
 
 ## Methods
@@ -46,13 +46,13 @@ var timeZone: TimeZone = TimeZone(secondsFromGMT: 0) ?? TimeZone.current
 ### `render(raw:with:)`
 
 ``` swift
-public func render<T: HTMLTemplate>(raw type: T.Type, with context: T.Context) throws -> String
+public func render<T: HTMLTemplate>(raw type: T.Type, with context: T.Context) throws -> String 
 ```
 
 ### `render(raw:)`
 
 ``` swift
-public func render<T: HTMLPage>(raw type: T.Type) throws -> String
+public func render<T: HTMLPage>(raw type: T.Type) throws -> String 
 ```
 
 ### `add(view:)`
@@ -60,7 +60,7 @@ public func render<T: HTMLPage>(raw type: T.Type) throws -> String
 Adds a forumla to the renderer
 
 ``` swift
-public func add<T: HTMLTemplate>(view: T) throws
+public func add<T: HTMLTemplate>(view: T) throws 
 ```
 
 ``` 
@@ -80,7 +80,7 @@ If the pre-rendering process fails for some reason
 Adds a forumla to the renderer
 
 ``` swift
-public func add<T: HTMLPage>(view: T) throws
+public func add<T: HTMLPage>(view: T) throws 
 ```
 
 ``` 
@@ -103,7 +103,7 @@ If the pre-rendering process fails for some reason
 Registers a localization directory to the renderer
 
 ``` swift
-public func registerLocalization(atPath path: String = "Resources/Localization", defaultLocale: String = "en") throws
+public func registerLocalization(atPath path: String = "Resources/Localization", defaultLocale: String = "en") throws 
 ```
 
 ``` 

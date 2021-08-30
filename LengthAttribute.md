@@ -1,7 +1,7 @@
 # LengthAttribute
 
 ``` swift
-public protocol LengthAttribute
+public protocol LengthAttribute 
 ```
 
 ## Requirements

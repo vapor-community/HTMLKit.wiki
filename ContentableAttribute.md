@@ -1,7 +1,15 @@
 # ContentableAttribute
 
 ``` swift
-public protocol ContentableAttribute
+public protocol ContentableAttribute 
+```
+
+## Default Implementations
+
+### `content(_:)`
+
+``` swift
+public func content(_ value: HTML) -> Self 
 ```
 
 ## Requirements

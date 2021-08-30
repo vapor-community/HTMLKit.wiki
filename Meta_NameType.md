@@ -1,7 +1,7 @@
 # Meta.NameType
 
 ``` swift
-public enum NameType
+public enum NameType: String 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum NameType
 Specifies the name of the Web application that the page represents
 
 ``` swift
-case applicationName
+case applicationName = "application-name"
 ```
 
 ### `author`

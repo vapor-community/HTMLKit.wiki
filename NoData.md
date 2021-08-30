@@ -1,7 +1,7 @@
 # NoData
 
 ``` swift
-public struct NoData: Encodable
+public struct NoData: Encodable 
 ```
 
 ## Inheritance

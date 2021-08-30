@@ -1,7 +1,7 @@
 # OrCondition
 
 ``` swift
-public struct OrCondition: Conditionable
+public struct OrCondition: Conditionable 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct OrCondition: Conditionable
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool
+public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
 ```

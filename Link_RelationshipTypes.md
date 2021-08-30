@@ -1,7 +1,7 @@
 # Link.RelationshipTypes
 
 ``` swift
-public enum RelationshipTypes
+public enum RelationshipTypes: String 
 ```
 
 ## Inheritance
@@ -32,7 +32,7 @@ case author
 Specifies that the browser should preemptively perform DNS resolution for the target resource's origin
 
 ``` swift
-case dnsPrefetch
+case dnsPrefetch = "dns-prefetch"
 ```
 
 ### `help`
@@ -135,11 +135,11 @@ case stylesheet
 ### `shortcutIcon`
 
 ``` swift
-case shortcutIcon
+case shortcutIcon = "shortcut icon"
 ```
 
 ### `appleTouchIcon`
 
 ``` swift
-case appleTouchIcon
+case appleTouchIcon = "apple-touch-icon"
 ```

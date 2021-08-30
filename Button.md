@@ -1,7 +1,7 @@
 # Button
 
 ``` swift
-public struct Button: ContentNode, TypableAttribute, NameableAttribute, LocalizableNode
+public struct Button: ContentNode, TypableAttribute, NameableAttribute, LocalizableNode 
 ```
 
 ## Inheritance
@@ -21,25 +21,25 @@ public typealias NameType = String
 ### `init(_:)`
 
 ``` swift
-public init(_ localizedKey: String)
+public init(_ localizedKey: String) 
 ```
 
 ### `init(_:with:)`
 
 ``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: Encodable
+public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -47,19 +47,19 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```
 
 ## Methods
@@ -67,5 +67,5 @@ var content: HTML
 ### `type(_:)`
 
 ``` swift
-public func type(_ type: ButtonType) -> Button
+public func type(_ type: ButtonType) -> Button 
 ```

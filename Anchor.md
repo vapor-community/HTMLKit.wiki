@@ -3,7 +3,7 @@
 The <a> tag defines a hyperlink, which is used to link from one page to another.
 
 ``` swift
-public struct Anchor: ContentNode, TypableAttribute, HyperlinkReferenceAttribute, LocalizableNode, RelationshipAttribute
+public struct Anchor: ContentNode, TypableAttribute, HyperlinkReferenceAttribute, LocalizableNode, RelationshipAttribute 
 ```
 
 ## Inheritance
@@ -15,25 +15,25 @@ public struct Anchor: ContentNode, TypableAttribute, HyperlinkReferenceAttribute
 ### `init(_:)`
 
 ``` swift
-public init(_ localizedKey: String)
+public init(_ localizedKey: String) 
 ```
 
 ### `init(_:with:)`
 
 ``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B: Encodable
+public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -41,19 +41,19 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```
 
 ## Methods
@@ -61,5 +61,5 @@ var content: HTML
 ### `mail(to:)`
 
 ``` swift
-public func mail(to email: String) -> Anchor
+public func mail(to email: String) -> Anchor 
 ```

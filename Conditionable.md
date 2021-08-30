@@ -3,12 +3,26 @@
 A protocol that makes a struct to a condition that can be used in an if
 
 ``` swift
-public protocol Conditionable: HTML
+public protocol Conditionable: HTML 
 ```
 
 ## Inheritance
 
 [`HTML`](./HTML)
+
+## Default Implementations
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
+```
 
 ## Requirements
 

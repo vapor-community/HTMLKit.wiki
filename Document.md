@@ -1,7 +1,7 @@
 # Document
 
 ``` swift
-public struct Document: HTMLPage, AttributeNode
+public struct Document: HTMLPage, AttributeNode 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Document: HTMLPage, AttributeNode
 ### `init(type:content:)`
 
 ``` swift
-public init(type: Types, content: () -> HTML)
+public init(type: Types, @HTMLBuilder content: () -> HTML) 
 ```
 
 ## Properties
@@ -21,13 +21,13 @@ public init(type: Types, content: () -> HTML)
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -35,5 +35,5 @@ var body: HTML
 ### `copy(with:)`
 
 ``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Document
+public func copy(with attributes: [HTMLAttribute]) -> Document 
 ```

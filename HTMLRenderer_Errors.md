@@ -3,7 +3,7 @@
 The different Errors that can happen when rendering or pre-rendering a template
 
 ``` swift
-public enum Errors
+public enum Errors: LocalizedError 
 ```
 
 ## Inheritance
@@ -47,11 +47,11 @@ case unableToCastVariable
 ### `errorDescription`
 
 ``` swift
-var errorDescription: String?
+public var errorDescription: String? 
 ```
 
 ### `recoverySuggestion`
 
 ``` swift
-var recoverySuggestion: String?
+public var recoverySuggestion: String? 
 ```

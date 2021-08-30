@@ -1,7 +1,7 @@
 # Stylesheet
 
 ``` swift
-public struct Stylesheet: HTMLComponent
+public struct Stylesheet: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct Stylesheet: HTMLComponent
 ### `init(url:)`
 
 ``` swift
-public init(url: TemplateValue<String>)
+public init(url: TemplateValue<String>) 
 ```
 
 ### `init(url:)`
 
 ``` swift
-public init(url: String)
+public init(url: String) 
 ```
 
 ## Properties
@@ -27,5 +27,5 @@ public init(url: String)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

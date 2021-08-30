@@ -1,7 +1,15 @@
 # RequiredAttribute
 
 ``` swift
-public protocol RequiredAttribute
+public protocol RequiredAttribute 
+```
+
+## Default Implementations
+
+### `required()`
+
+``` swift
+public func required() -> Self 
 ```
 
 ## Requirements

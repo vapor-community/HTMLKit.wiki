@@ -1,7 +1,7 @@
 # TargetTypes
 
 ``` swift
-public enum TargetTypes
+public enum TargetTypes: String 
 ```
 
 ## Inheritance

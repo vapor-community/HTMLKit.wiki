@@ -3,7 +3,7 @@
 A protocol that handles and renders HTMLKit templates
 
 ``` swift
-public protocol HTMLRenderable: class
+public protocol HTMLRenderable: class 
 ```
 
 ## Inheritance

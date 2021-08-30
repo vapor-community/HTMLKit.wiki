@@ -3,7 +3,7 @@
 An attribute on a node
 
 ``` swift
-public struct HTMLAttribute
+public struct HTMLAttribute 
 ```
 
 ``` 
@@ -19,7 +19,7 @@ HTMLAttributeNode.class("text-dark") // <... class="text-dark"/>
 ### `init(attribute:value:isIncluded:)`
 
 ``` swift
-public init(attribute: String, value: HTML?, isIncluded: Conditionable = true)
+public init(attribute: String, value: HTML?, isIncluded: Conditionable = true) 
 ```
 
 ## Properties
@@ -29,7 +29,7 @@ public init(attribute: String, value: HTML?, isIncluded: Conditionable = true)
 The attribute to set
 
 ``` swift
-let attribute: String
+public let attribute: String
 ```
 
 ### `value`
@@ -37,7 +37,7 @@ let attribute: String
 The value of the attribute
 
 ``` swift
-let value: HTML?
+public let value: HTML?
 ```
 
 ### `isIncluded`
@@ -45,7 +45,7 @@ let value: HTML?
 A condition that evaluates if an attributes should be rendered
 
 ``` swift
-let isIncluded: Conditionable
+public let isIncluded: Conditionable
 ```
 
 ## Methods
@@ -53,11 +53,11 @@ let isIncluded: Conditionable
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
 ```

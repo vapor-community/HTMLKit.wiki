@@ -1,7 +1,7 @@
 # HTMLAttribute.Method
 
 ``` swift
-public enum Method
+public enum Method: String 
 ```
 
 ## Inheritance

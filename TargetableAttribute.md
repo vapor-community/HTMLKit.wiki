@@ -1,7 +1,15 @@
 # TargetableAttribute
 
 ``` swift
-public protocol TargetableAttribute
+public protocol TargetableAttribute 
+```
+
+## Default Implementations
+
+### `target(_:)`
+
+``` swift
+public func target(_ type: TargetTypes) -> Self 
 ```
 
 ## Requirements

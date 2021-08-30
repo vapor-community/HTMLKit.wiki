@@ -1,7 +1,8 @@
 # HTMLBuilder
 
 ``` swift
-@_functionBuilder public class HTMLBuilder
+@_functionBuilder
+public class HTMLBuilder 
 ```
 
 ## Methods
@@ -9,5 +10,5 @@
 ### `buildBlock(_:)`
 
 ``` swift
-public static func buildBlock(_ children: HTML) -> HTML
+public static func buildBlock(_ children: HTML...) -> HTML 
 ```

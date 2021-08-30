@@ -5,7 +5,7 @@ Tip:​ Also look at the <del> tag to markup deleted text.
 Browsers will normally strike a line through deleted text and underline inserted text.
 
 ``` swift
-public struct InsertedText: ContentNode
+public struct InsertedText: ContentNode 
 ```
 
 ## Inheritance
@@ -17,13 +17,13 @@ public struct InsertedText: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -31,17 +31,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

@@ -1,7 +1,7 @@
 # Anchor.RelationshipTypes
 
 ``` swift
-public enum RelationshipTypes
+public enum RelationshipTypes: String 
 ```
 
 ## Inheritance
@@ -71,7 +71,7 @@ case next
 Links to an unendorsed document, like a paid link. ("nofollow" is used by Google, to specify that the Google search spider should not follow that link)
 
 ``` swift
-case noFollow
+case noFollow = "nofollow"
 ```
 
 ### `noReferrer`
@@ -79,7 +79,7 @@ case noFollow
 Requires that the browser should not send an HTTP referrer header if the user follows the hyperlink
 
 ``` swift
-case noReferrer
+case noReferrer = "noreferrer"
 ```
 
 ### `noOpener`
@@ -87,7 +87,7 @@ case noReferrer
 Requires that any browsing context created by following the hyperlink must not have an opener browsing context
 
 ``` swift
-case noOpener
+case noOpener = "noopener"
 ```
 
 ### `prev`

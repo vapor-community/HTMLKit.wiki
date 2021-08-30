@@ -1,7 +1,7 @@
 # FormEncodeTypes
 
 ``` swift
-public enum FormEncodeTypes
+public enum FormEncodeTypes: String 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public enum FormEncodeTypes
 Default. All characters are encoded before sent (spaces are converted to "+" symbols, and special characters are converted to ASCII HEX values)
 
 ``` swift
-case urlEncoded
+case urlEncoded = "application/x-www-form-urlencoded"
 ```
 
 ### `formData`
@@ -23,7 +23,7 @@ case urlEncoded
 No characters are encoded. This value is required when you are using forms that have a file upload control
 
 ``` swift
-case formData
+case formData = "multipart/form-data"
 ```
 
 ### `plain`
@@ -31,5 +31,5 @@ case formData
 Spaces are converted to "+" symbols, but no special characters are encoded
 
 ``` swift
-case plain
+case plain = "text/plain"
 ```

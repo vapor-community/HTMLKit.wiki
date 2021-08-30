@@ -1,7 +1,7 @@
 # AddableAttributeNode
 
 ``` swift
-public protocol AddableAttributeNode: HTML, GlobalAttributes
+public protocol AddableAttributeNode: HTML, GlobalAttributes 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public protocol AddableAttributeNode: HTML, GlobalAttributes
 ### attributes
 
 ``` swift
-var attributes: [HTMLAttribute]
+var attributes: [HTMLAttribute] 
 ```
 
 ### add(\_:​withSpace:​)

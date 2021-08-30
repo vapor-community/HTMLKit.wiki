@@ -1,7 +1,117 @@
 # GlobalAttributes
 
 ``` swift
-public protocol GlobalAttributes
+public protocol GlobalAttributes 
+```
+
+## Default Implementations
+
+### `aria(for:value:)`
+
+``` swift
+public func aria(for key: String, value: HTML) -> Self 
+```
+
+### `aria(_:value:)`
+
+``` swift
+public func aria(_ key: String, value: HTML) -> Self 
+```
+
+### `accessKey(_:)`
+
+``` swift
+public func accessKey(_ value: HTML) -> Self 
+```
+
+### `` `class`(_:) ``
+
+``` swift
+public func `class`(_ value: HTML) -> Self 
+```
+
+### `data(for:value:)`
+
+``` swift
+public func data(for key: String, value: HTML) -> Self 
+```
+
+### `data(_:value:)`
+
+``` swift
+public func data(_ key: String, value: HTML) -> Self 
+```
+
+### `isEditable(_:)`
+
+``` swift
+public func isEditable(_ value: Conditionable) -> Self 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ value: TemplateValue<HTMLTextDirection>) -> Self 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ value: HTMLTextDirection) -> Self 
+```
+
+### `isHidden(_:)`
+
+``` swift
+public func isHidden(_ value: Conditionable) -> Self 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: HTML) -> Self 
+```
+
+### `lang(_:)`
+
+``` swift
+public func lang(_ value: TemplateValue<String>) -> Self 
+```
+
+### `isSpellchecked(_:)`
+
+``` swift
+public func isSpellchecked(_ value: Conditionable) -> Self 
+```
+
+### `tabIndex(_:)`
+
+``` swift
+public func tabIndex(_ value: TemplateValue<Int>) -> Self 
+```
+
+### `title(_:)`
+
+``` swift
+public func title(_ value: HTML) -> Self 
+```
+
+### `role(_:)`
+
+``` swift
+public func role(_ text: HTML) -> Self 
+```
+
+### `style(css:)`
+
+``` swift
+public func style(css: HTML) -> Self 
+```
+
+### `on(click:)`
+
+``` swift
+public func on(click: HTML) -> Self 
 ```
 
 ## Requirements

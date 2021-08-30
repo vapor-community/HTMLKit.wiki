@@ -1,7 +1,7 @@
 # Source
 
 ``` swift
-public struct Source: DatableNode
+public struct Source: DatableNode 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Source: DatableNode
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```

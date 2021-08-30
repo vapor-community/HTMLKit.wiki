@@ -1,7 +1,7 @@
 # Input
 
 ``` swift
-public struct Input: DatableNode, TypableAttribute, MediaSourceableAttribute, NameableAttribute, SizableAttribute, ValueableAttribute, PlaceholderAttribute, RequiredAttribute, LengthAttribute, PatternAttribute
+public struct Input: DatableNode, TypableAttribute, MediaSourceableAttribute, NameableAttribute, SizableAttribute, ValueableAttribute, PlaceholderAttribute, RequiredAttribute, LengthAttribute, PatternAttribute 
 ```
 
 ## Inheritance
@@ -21,13 +21,13 @@ public typealias NameType = String
 ### `init(type:id:)`
 
 ``` swift
-public init(type: Types, id: HTML)
+public init(type: Types, id: HTML) 
 ```
 
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -35,13 +35,13 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ## Methods
@@ -49,11 +49,11 @@ var attributes: [HTMLAttribute]
 ### `type(_:)`
 
 ``` swift
-public func type(_ type: Types) -> Input
+public func type(_ type: Types) -> Input 
 ```
 
 ### `isChecked(_:)`
 
 ``` swift
-public func isChecked(_ condition: Conditionable) -> Input
+public func isChecked(_ condition: Conditionable) -> Input 
 ```

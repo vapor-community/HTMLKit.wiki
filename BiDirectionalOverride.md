@@ -1,7 +1,7 @@
 # BiDirectionalOverride
 
 ``` swift
-public struct BiDirectionalOverride: DatableNode
+public struct BiDirectionalOverride: DatableNode 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct BiDirectionalOverride: DatableNode
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```

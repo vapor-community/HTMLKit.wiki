@@ -3,7 +3,7 @@
 A condition that evaluates a greater then expression between a variable and a constant value
 
 ``` swift
-public struct IsNullConditionGeneral<Value>: Conditionable
+public struct IsNullConditionGeneral<Value>: Conditionable 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ public struct IsNullConditionGeneral<Value>: Conditionable
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool
+public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
 ```

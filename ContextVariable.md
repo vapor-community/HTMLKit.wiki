@@ -1,7 +1,8 @@
 # ContextVariable
 
 ``` swift
-@dynamicMemberLookup public class ContextVariable<Root, Value>
+@dynamicMemberLookup
+public class ContextVariable<Root, Value> 
 ```
 
 ## Methods
@@ -9,11 +10,11 @@
 ### `escaping(_:)`
 
 ``` swift
-public func escaping(_ option: EscapingOption) -> ContextVariable<Root, Value>
+public func escaping(_ option: EscapingOption) -> ContextVariable<Root, Value> 
 ```
 
 ### `root(_:rootId:)`
 
 ``` swift
-public static func root<T>(_ value: T.Type = T.self, rootId: String = "") -> ContextVariable<T, T>
+public static func root<T>(_ value: T.Type = T.self, rootId: String = "") -> ContextVariable<T, T> 
 ```

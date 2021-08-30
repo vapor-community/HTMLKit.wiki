@@ -5,7 +5,7 @@ The <datalist> tag is used to provide an "autocomplete" feature on <input> eleme
 Use the <input> element's list attribute to bind it together with a <datalist> element.
 
 ``` swift
-public struct DataList: ContentNode
+public struct DataList: ContentNode 
 ```
 
 ## Inheritance
@@ -17,13 +17,13 @@ public struct DataList: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -31,17 +31,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

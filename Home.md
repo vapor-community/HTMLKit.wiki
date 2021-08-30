@@ -1,8 +1,38 @@
 # Types
 
+  - [HTMLRenderer](./HTMLRenderer):
+    A struct containing the different formulas for the different views.
+  - [HTMLRenderer.ContextManager](./HTMLRenderer_ContextManager):
+    Manage the different contexts
+    This will remove the generic type in the render call
+  - [HTMLRenderer.Formula](./HTMLRenderer_Formula):
+    A formula for a view
+    This contains the different parts to pice to gether, in order to increase the performance
+  - [IF.Condition](./IF_Condition):
+    One condition in the if
+  - [HTMLContext](./HTMLContext)
+  - [ContextVariable](./ContextVariable)
+  - [TemplateValueMapping](./TemplateValueMapping)
+  - [HTMLBuilder](./HTMLBuilder)
   - [HTMLTextDirection](./HTMLTextDirection):
     The text direction in HTML
   - [TargetTypes](./TargetTypes)
+  - [EscapingOption](./EscapingOption):
+    The different escaping options for a variable
+  - [HTMLIdentifier](./HTMLIdentifier)
+  - [HTMLAttribute.Method](./HTMLAttribute_Method)
+  - [Document.Types](./Document_Types)
+  - [HTMLRenderer.Errors](./HTMLRenderer_Errors):
+    The different Errors that can happen when rendering or pre-rendering a template
+  - [TemplateValue](./TemplateValue)
+  - [ButtonType](./ButtonType)
+  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
+  - [FormEncodeTypes](./FormEncodeTypes)
+  - [FormMethodTypes](./FormMethodTypes)
+  - [Link.RelationshipTypes](./Link_RelationshipTypes)
+  - [Meta.NameType](./Meta_NameType)
+  - [Input.Types](./Input_Types)
+  - [Viewport.WidthMode](./Viewport_WidthMode)
   - [Equal](./Equal):
     A condition that evaluates an equal expression between a variable and a constant value
   - [NotEqual](./NotEqual):
@@ -34,37 +64,15 @@
     A condition that evaluates a greater then expression between a variable and a constant value
   - [ForEach](./ForEach):
     A struct making it possible to have a for each loop in the template
-  - [EscapingOption](./EscapingOption):
-    The different escaping options for a variable
-  - [HTMLIdentifier](./HTMLIdentifier)
   - [HTMLAttribute](./HTMLAttribute):
     An attribute on a node
-  - [HTMLAttribute.Method](./HTMLAttribute_Method)
   - [Document](./Document)
-  - [Document.Types](./Document_Types)
-  - [HTMLRenderer](./HTMLRenderer):
-    A struct containing the different formulas for the different views.
-  - [HTMLRenderer.Errors](./HTMLRenderer_Errors):
-    The different Errors that can happen when rendering or pre-rendering a template
-  - [HTMLRenderer.ContextManager](./HTMLRenderer_ContextManager):
-    Manage the different contexts
-    This will remove the generic type in the render call
-  - [HTMLRenderer.Formula](./HTMLRenderer_Formula):
-    A formula for a view
-    This contains the different parts to pice to gether, in order to increase the performance
   - [IF](./IF):
     A struct making it possible to have a if in the template
-  - [IF.Condition](./IF_Condition):
-    One condition in the if
   - [NoData](./NoData)
   - [Localized](./Localized)
-  - [EnviromentModifier](./EnviromentModifier)
-  - [HTMLContext](./HTMLContext)
-  - [ContextVariable](./ContextVariable)
-  - [TemplateValueMapping](./TemplateValueMapping)
-  - [TemplateValue](./TemplateValue)
+  - [EnvironmentModifier](./EnvironmentModifier)
   - [Unwrap](./Unwrap)
-  - [HTMLBuilder](./HTMLBuilder)
   - [Div](./Div)
   - [P](./P)
   - [H1](./H1)
@@ -86,7 +94,6 @@
   - [Head](./Head)
   - [Header](./Header)
   - [Title](./Title)
-  - [ButtonType](./ButtonType)
   - [Button](./Button)
   - [ListItem](./ListItem)
   - [OrderedList](./OrderedList)
@@ -109,10 +116,7 @@
     Currently, there are 3 supported file formats for the <audio> element: MP3, WAV, and OGG:
   - [Anchor](./Anchor):
     The <a> tag defines a hyperlink, which is used to link from one page to another.
-  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
   - [Nav](./Nav)
-  - [FormEncodeTypes](./FormEncodeTypes)
-  - [FormMethodTypes](./FormMethodTypes)
   - [Form](./Form)
   - [Label](./Label)
   - [Script](./Script)
@@ -181,7 +185,6 @@
   - [Emphasized](./Emphasized):
     Defines emphasized text
   - [Link](./Link)
-  - [Link.RelationshipTypes](./Link_RelationshipTypes)
   - [Stylesheet](./Stylesheet)
   - [Base](./Base):
     Specifies the base URL/target for all relative URLs in a document
@@ -191,15 +194,14 @@
   - [Img](./Img)
   - [Source](./Source)
   - [Meta](./Meta)
-  - [Meta.NameType](./Meta_NameType)
   - [Description](./Description)
   - [Author](./Author)
   - [Input](./Input)
-  - [Input.Types](./Input_Types)
   - [Break](./Break)
   - [FavIcon](./FavIcon)
   - [Viewport](./Viewport)
-  - [Viewport.WidthMode](./Viewport_WidthMode)
+  - [Main](./Main):
+    The <main> tag defines the dominant content of a document.
 
 # Protocols
 
@@ -234,50 +236,19 @@
   - [LengthAttribute](./LengthAttribute)
   - [PatternAttribute](./PatternAttribute)
 
-# Operators
-
-  - [==(lhs:​rhs:​)](./==\(lhs:rhs:\)):
-    Creates a `Equal` condition
-  - [==(lhs:​rhs:​)](./==\(lhs:rhs:\)):
-    Creates a `Equal` condition
-  - [\!=(lhs:​rhs:​)](./!=\(lhs:rhs:\)):
-    Creates a `Equal` condition
-  - [\<(lhs:​rhs:​)](./%3C\(lhs:rhs:\)):
-    Creates a `LessThen` condition
-  - [\>(lhs:​rhs:​)](./%3E\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [~=(lhs:​rhs:​)](./~=\(lhs:rhs:\))
-  - [~=(lhs:​rhs:​)](./~=\(lhs:rhs:\))
-  - [~=(lhs:​rhs:​)](./~=\(lhs:rhs:\))
-  - [~=(lhs:​rhs:​)](./~=\(lhs:rhs:\))
-  - [==(lhs:​rhs:​)](./==\(lhs:rhs:\)):
-    Creates a `Equal` condition
-  - [\!=(lhs:​rhs:​)](./!=\(lhs:rhs:\)):
-    Creates a `Equal` condition
-  - [\<(lhs:​rhs:​)](./%3C\(lhs:rhs:\)):
-    Creates a `LessThen` condition
-  - [\>(lhs:​rhs:​)](./%3E\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [\>=(lhs:​rhs:​)](./%3E=\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [\<=(lhs:​rhs:​)](./%3C=\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [\>=(lhs:​rhs:​)](./%3E=\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [\<=(lhs:​rhs:​)](./%3C=\(lhs:rhs:\)):
-    Creates a `GreaterThen` condition
-  - [&&(lhs:​rhs:​)](./&&\(lhs:rhs:\)):
-    Creates a `AndCondition` condition
-  - [||(lhs:​rhs:​)](./%7C%7C\(lhs:rhs:\)):
-    Creates a `OrCondition` condition
-  - [\!(condition:​)](./!\(condition:\)):
-    Creates a `InvertCondition` condition
-  - [+(lhs:​rhs:​)](./+\(lhs:rhs:\)):
-    Concats two values
-  - [+=(lhs:​rhs:​)](./+=\(lhs:rhs:\)):
-    Concats second value to the first one
-
 # Global Typealiases
 
   - [HTMLComponent](./HTMLComponent)
   - [Hyperlink](./Hyperlink)
+
+# Extensions
+
+  - [Array](./Array)
+  - [Bool](./Bool)
+  - [Double](./Double)
+  - [Float](./Float)
+  - [Int](./Int)
+  - [Optional](./Optional)
+  - [Sequence](./Sequence)
+  - [String](./String)
+  - [UUID](./UUID)

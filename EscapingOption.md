@@ -3,7 +3,7 @@
 The different escaping options for a variable
 
 ``` swift
-public enum EscapingOption
+public enum EscapingOption: CustomDebugStringConvertible 
 ```
 
   - unsafeNone: No escaping. This will render the variable as given
@@ -33,5 +33,5 @@ case safeHTML
 ### `debugDescription`
 
 ``` swift
-var debugDescription: String
+public var debugDescription: String 
 ```

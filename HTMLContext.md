@@ -1,7 +1,9 @@
 # HTMLContext
 
 ``` swift
-@propertyWrapper @dynamicMemberLookup public class HTMLContext<Value>
+@propertyWrapper
+@dynamicMemberLookup
+public class HTMLContext<Value> 
 ```
 
 ## Inheritance
@@ -13,7 +15,7 @@
 ### `init(_:)`
 
 ``` swift
-public init(_ value: Value.Type)
+public init(_ value: Value.Type) 
 ```
 
 ## Properties
@@ -21,7 +23,7 @@ public init(_ value: Value.Type)
 ### `wrappedValue`
 
 ``` swift
-var wrappedValue: HTMLContext
+public var wrappedValue: HTMLContext 
 ```
 
 ## Methods
@@ -29,23 +31,23 @@ var wrappedValue: HTMLContext
 ### `escaping(_:)`
 
 ``` swift
-public func escaping(_ option: EscapingOption) -> HTMLContext<Value>
+public func escaping(_ option: EscapingOption) -> HTMLContext<Value> 
 ```
 
 ### `root(_:rootId:)`
 
 ``` swift
-public static func root(_ type: Value.Type, rootId: String) -> HTMLContext<Value>
+public static func root(_ type: Value.Type, rootId: String) -> HTMLContext<Value> 
 ```
 
 ### `makeOptional()`
 
 ``` swift
-public func makeOptional() -> HTMLContext<Value?>
+public func makeOptional() -> HTMLContext<Value?> 
 ```
 
 ### `unsafeCast(to:)`
 
 ``` swift
-public func unsafeCast<T>(to type: T.Type) -> HTMLContext<T>
+public func unsafeCast<T>(to type: T.Type) -> HTMLContext<T> 
 ```

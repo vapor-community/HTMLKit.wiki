@@ -1,7 +1,9 @@
 # TemplateValue
 
 ``` swift
-@propertyWrapper @dynamicMemberLookup public enum TemplateValue<Value>
+@propertyWrapper
+@dynamicMemberLookup
+public enum TemplateValue<Value> 
 ```
 
 ## Inheritance
@@ -13,7 +15,7 @@
 ### `init(_:)`
 
 ``` swift
-public init(_ root: Value.Type)
+public init(_ root: Value.Type) 
 ```
 
 ## Enumeration Cases
@@ -21,13 +23,13 @@ public init(_ root: Value.Type)
 ### `constant`
 
 ``` swift
-case constant(: Value)
+case constant(Value)
 ```
 
 ### `dynamic`
 
 ``` swift
-case dynamic(: HTMLContext<Value>)
+case dynamic(HTMLContext<Value>)
 ```
 
 ## Properties
@@ -35,19 +37,19 @@ case dynamic(: HTMLContext<Value>)
 ### `wrappedValue`
 
 ``` swift
-var wrappedValue: TemplateValue
+public var wrappedValue: TemplateValue 
 ```
 
 ### `isDefined`
 
 ``` swift
-var isDefined: Conditionable
+public var isDefined: Conditionable 
 ```
 
 ### `isNotDefined`
 
 ``` swift
-var isNotDefined: Conditionable
+public var isNotDefined: Conditionable 
 ```
 
 ## Methods
@@ -55,35 +57,35 @@ var isNotDefined: Conditionable
 ### `escaping(_:)`
 
 ``` swift
-public func escaping(_ option: EscapingOption) -> TemplateValue<Value>
+public func escaping(_ option: EscapingOption) -> TemplateValue<Value> 
 ```
 
 ### `value(at:)`
 
 ``` swift
-public func value<T>(at keyPath: KeyPath<Value, T>) -> TemplateValue<T>
+public func value<T>(at keyPath: KeyPath<Value, T>) -> TemplateValue<T> 
 ```
 
 ### `makeOptional()`
 
 ``` swift
-public func makeOptional() -> TemplateValue<Value?>
+public func makeOptional() -> TemplateValue<Value?> 
 ```
 
 ### `unsafeCast(to:)`
 
 ``` swift
-public func unsafeCast<T>(to type: T.Type) -> TemplateValue<T>
+public func unsafeCast<T>(to type: T.Type) -> TemplateValue<T> 
 ```
 
 ### `root()`
 
 ``` swift
-public static func root<T>() -> TemplateValue<T>
+public static func root<T>() -> TemplateValue<T> 
 ```
 
 ### `value(from:)`
 
 ``` swift
-public func value<T>(from manager: HTMLRenderer.ContextManager<T>) throws -> Value
+public func value<T>(from manager: HTMLRenderer.ContextManager<T>) throws -> Value 
 ```

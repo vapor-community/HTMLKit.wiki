@@ -1,7 +1,15 @@
 # TypableAttribute
 
 ``` swift
-public protocol TypableAttribute
+public protocol TypableAttribute 
+```
+
+## Default Implementations
+
+### `type(_:)`
+
+``` swift
+public func type(_ value: TemplateValue<String>) -> Self 
 ```
 
 ## Requirements

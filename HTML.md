@@ -1,7 +1,33 @@
 # HTML
 
 ``` swift
-public protocol HTML
+public protocol HTML 
+```
+
+## Default Implementations
+
+### `renderWhenLocalizing`
+
+``` swift
+public var renderWhenLocalizing: Bool 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: HTML 
+```
+
+### `environment(locale:)`
+
+``` swift
+public func environment(locale: String) -> EnvironmentModifier 
+```
+
+### `environment(locale:)`
+
+``` swift
+public func environment(locale: TemplateValue<String>) -> EnvironmentModifier 
 ```
 
 ## Requirements
@@ -11,7 +37,7 @@ public protocol HTML
 A value indicating if the template should render when it is used as localization info
 
 ``` swift
-var renderWhenLocalizing: Bool
+var renderWhenLocalizing: Bool 
 ```
 
 ### render(with:​)
@@ -60,5 +86,5 @@ If there occured some error
 The script needed to render the underlying HTML
 
 ``` swift
-var scripts: HTML
+var scripts: HTML 
 ```

@@ -5,7 +5,7 @@ The <dd> tag is used in conjunction with <dl> (defines a description list) and <
 Inside a <dd> tag you can put paragraphs, line breaks, images, links, lists, etc.
 
 ``` swift
-public struct DescriptionDetails: ContentNode
+public struct DescriptionDetails: ContentNode 
 ```
 
 ## Inheritance
@@ -17,13 +17,13 @@ public struct DescriptionDetails: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "")
+public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -31,17 +31,17 @@ public init(attributes: [HTMLAttribute] = [], content: HTML = "")
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```

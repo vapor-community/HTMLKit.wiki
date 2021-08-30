@@ -1,7 +1,7 @@
 # Select
 
 ``` swift
-public struct Select: AttributeNode, NameableAttribute
+public struct Select: AttributeNode, NameableAttribute 
 ```
 
 ## Inheritance
@@ -21,37 +21,37 @@ public typealias NameType = String
 ### `init(attributes:content:isMultiple:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute], content: HTML, isMultiple: Conditionable)
+public init(attributes: [HTMLAttribute], content: HTML, isMultiple: Conditionable) 
 ```
 
 ### `init(_:builder:)`
 
 ``` swift
-public init<B>(_ elements: TemplateValue<[B]>, builder: (TemplateValue<B>) -> HTML)
+public init<B>(_ elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTML) 
 ```
 
 ### `init(custom:builder:)`
 
 ``` swift
-public init<B>(custom elements: TemplateValue<[B]>, builder: (TemplateValue<B>) -> HTML)
+public init<B>(custom elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTML) 
 ```
 
 ### `init(builder:)`
 
 ``` swift
-public init(builder: () -> HTML)
+public init(@HTMLBuilder builder: () -> HTML) 
 ```
 
 ### `init(_:)`
 
 ``` swift
-public init<B>(_ elements: TemplateValue<[B]>) where B: HTML
+public init<B>(_ elements: TemplateValue<[B]>) where B: HTML 
 ```
 
 ### `init(in:)`
 
 ``` swift
-public init<A>(in elements: A) where A: Sequence, A.Element: HTML
+public init<A>(in elements: A) where A : Sequence, A.Element : HTML 
 ```
 
 ## Properties
@@ -59,19 +59,19 @@ public init<A>(in elements: A) where A: Sequence, A.Element: HTML
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `content`
 
 ``` swift
-var content: HTML
+public var content: HTML
 ```
 
 ## Methods
@@ -79,23 +79,23 @@ var content: HTML
 ### `copy(with:)`
 
 ``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Select
+public func copy(with attributes: [HTMLAttribute]) -> Select 
 ```
 
 ### `isMultiple(_:)`
 
 ``` swift
-public func isMultiple(_ isMultiple: Conditionable) -> Select
+public func isMultiple(_ isMultiple: Conditionable) -> Select 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws
+public func prerender(_ formula: HTMLRenderer.Formula) throws 
 ```
 
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String
+public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```

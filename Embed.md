@@ -3,7 +3,7 @@
 Specifies the base URL/target for all relative URLs in a document
 
 ``` swift
-public struct Embed: DatableNode, MediaSourceableAttribute, TypableAttribute, SizableAttribute
+public struct Embed: DatableNode, MediaSourceableAttribute, TypableAttribute, SizableAttribute 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct Embed: DatableNode, MediaSourceableAttribute, TypableAttribute, Si
 ### `init(attributes:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [])
+public init(attributes: [HTMLAttribute] = []) 
 ```
 
 ## Properties
@@ -23,11 +23,11 @@ public init(attributes: [HTMLAttribute] = [])
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```

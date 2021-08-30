@@ -4,7 +4,7 @@ A formula for a view
 This contains the different parts to pice to gether, in order to increase the performance
 
 ``` swift
-public class Formula
+public class Formula 
 ```
 
 ## Methods
@@ -14,7 +14,7 @@ public class Formula
 Adds a static string to the formula
 
 ``` swift
-public func add(string: String)
+public func add(string: String) 
 ```
 
 #### Parameters
@@ -26,7 +26,7 @@ public func add(string: String)
 Adds a generic `Mappable` object
 
 ``` swift
-public func add(mappable: HTML)
+public func add(mappable: HTML) 
 ```
 
 #### Parameters

@@ -1,7 +1,15 @@
 # OpenableAttribute
 
 ``` swift
-public protocol OpenableAttribute
+public protocol OpenableAttribute 
+```
+
+## Default Implementations
+
+### `isOpen(_:)`
+
+``` swift
+public func isOpen(_ condition: Conditionable) -> Self 
 ```
 
 ## Requirements

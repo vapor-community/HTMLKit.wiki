@@ -1,7 +1,7 @@
 # Input.Types
 
 ``` swift
-public enum Types
+public enum Types: String 
 ```
 
 ## Inheritance
@@ -50,7 +50,7 @@ Defines a date and time control (year, month, day, time (no timezone)
 **NB**:​ (HTML 5)
 
 ``` swift
-case datetimeLocal
+case datetimeLocal = "datetime-local"
 ```
 
 ### `email`
@@ -160,7 +160,7 @@ Defines a field for entering a telephone number
 **NB**:​ (HTML 5)
 
 ``` swift
-case telephone
+case telephone = "tel"
 ```
 
 ### `text`
