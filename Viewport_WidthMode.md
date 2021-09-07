@@ -6,10 +6,10 @@ public enum WidthMode
 
 ## Enumeration Cases
 
-### `acordingToDevice`
+### `accordingToDevice`
 
 ``` swift
-case acordingToDevice
+case accordingToDevice
 ```
 
 ### `constant`

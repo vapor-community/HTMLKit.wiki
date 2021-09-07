@@ -21,3 +21,9 @@ case button
 ``` swift
 case submit
 ```
+
+### `reset`
+
+``` swift
+case reset
+```
