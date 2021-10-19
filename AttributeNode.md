@@ -10,6 +10,24 @@ public protocol AttributeNode: AddableAttributeNode
 
 ## Default Implementations
 
+### `pattern(regex:)`
+
+``` swift
+public func pattern(regex: String) -> Self 
+```
+
+### `minLength(_:)`
+
+``` swift
+public func minLength(_ length: Int) -> Self 
+```
+
+### `maxLength(_:)`
+
+``` swift
+public func maxLength(_ length: Int) -> Self 
+```
+
 ### `add(_:withSpace:)`
 
 ``` swift
@@ -44,24 +62,6 @@ public func modify<Value>(unwrap value: TemplateValue<Value?>, modifyer: (Templa
 
 ``` swift
 public func wrapAttributes(with condition: Conditionable) -> [HTMLAttribute] 
-```
-
-### `minLength(_:)`
-
-``` swift
-public func minLength(_ length: Int) -> Self 
-```
-
-### `maxLength(_:)`
-
-``` swift
-public func maxLength(_ length: Int) -> Self 
-```
-
-### `pattern(regex:)`
-
-``` swift
-public func pattern(regex: String) -> Self 
 ```
 
 ## Requirements

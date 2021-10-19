@@ -1,5 +1,8 @@
 # Types
 
+  - [IF.Condition](./IF_Condition):
+    One condition in the if
+  - [HTMLBuilder](./HTMLBuilder)
   - [HTMLRenderer](./HTMLRenderer):
     A struct containing the different formulas for the different views.
   - [HTMLRenderer.ContextManager](./HTMLRenderer_ContextManager):
@@ -8,15 +11,20 @@
   - [HTMLRenderer.Formula](./HTMLRenderer_Formula):
     A formula for a view
     This contains the different parts to pice to gether, in order to increase the performance
-  - [IF.Condition](./IF_Condition):
-    One condition in the if
   - [HTMLContext](./HTMLContext)
   - [ContextVariable](./ContextVariable)
   - [TemplateValueMapping](./TemplateValueMapping)
-  - [HTMLBuilder](./HTMLBuilder)
+  - [Viewport.WidthMode](./Viewport_WidthMode)
+  - [ButtonType](./ButtonType)
+  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
+  - [Meta.NameType](./Meta_NameType)
+  - [Input.Types](./Input_Types)
+  - [Link.RelationshipTypes](./Link_RelationshipTypes)
+  - [TargetTypes](./TargetTypes)
   - [HTMLTextDirection](./HTMLTextDirection):
     The text direction in HTML
-  - [TargetTypes](./TargetTypes)
+  - [FormEncodeTypes](./FormEncodeTypes)
+  - [FormMethodTypes](./FormMethodTypes)
   - [EscapingOption](./EscapingOption):
     The different escaping options for a variable
   - [HTMLIdentifier](./HTMLIdentifier)
@@ -25,54 +33,12 @@
   - [HTMLRenderer.Errors](./HTMLRenderer_Errors):
     The different Errors that can happen when rendering or pre-rendering a template
   - [TemplateValue](./TemplateValue)
-  - [ButtonType](./ButtonType)
-  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
-  - [FormEncodeTypes](./FormEncodeTypes)
-  - [FormMethodTypes](./FormMethodTypes)
-  - [Link.RelationshipTypes](./Link_RelationshipTypes)
-  - [Meta.NameType](./Meta_NameType)
-  - [Input.Types](./Input_Types)
-  - [Viewport.WidthMode](./Viewport_WidthMode)
-  - [Equal](./Equal):
-    A condition that evaluates an equal expression between a variable and a constant value
-  - [NotEqual](./NotEqual):
-    A condition that evaluates an not equal expression between a variable and a constant value
-  - [LessThen](./LessThen):
-    A condition that evaluates a less then expression between a variable and a constant value
-  - [GreaterThen](./GreaterThen):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [Between](./Between):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [NullableEqual](./NullableEqual)
-  - [NullableNotEqual](./NullableNotEqual):
-    A condition that evaluates an not equal expression between a variable and a constant value
-  - [NullableLessThen](./NullableLessThen):
-    A condition that evaluates a less then expression between a variable and a constant value
-  - [NullableGreaterThen](./NullableGreaterThen):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [AndCondition](./AndCondition)
-  - [OrCondition](./OrCondition)
-  - [NotNullCondition](./NotNullCondition):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [NotNullConditionGeneral](./NotNullConditionGeneral):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [IsNullConditionGeneral](./IsNullConditionGeneral):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [InCollectionCondition](./InCollectionCondition)
-  - [InCollectionConditionOptional](./InCollectionConditionOptional)
-  - [IsNullCondition](./IsNullCondition):
-    A condition that evaluates a greater then expression between a variable and a constant value
-  - [ForEach](./ForEach):
-    A struct making it possible to have a for each loop in the template
-  - [HTMLAttribute](./HTMLAttribute):
-    An attribute on a node
-  - [Document](./Document)
-  - [IF](./IF):
-    A struct making it possible to have a if in the template
-  - [NoData](./NoData)
-  - [Localized](./Localized)
-  - [EnvironmentModifier](./EnvironmentModifier)
-  - [Unwrap](./Unwrap)
+  - [Title](./Title)
+  - [Stylesheet](./Stylesheet)
+  - [Description](./Description)
+  - [FavIcon](./FavIcon)
+  - [Viewport](./Viewport)
+  - [Author](./Author)
   - [Div](./Div)
   - [P](./P)
   - [H1](./H1)
@@ -89,11 +55,9 @@
     The <s> tag specifies text that is no longer correct, accurate or relevant.
     The <s> tag should not be used to define replaced or deleted text, use the <del> tag to define replaced or deleted text.
   - [Span](./Span)
-  - [HTMLNode](./HTMLNode)
   - [Body](./Body)
   - [Head](./Head)
   - [Header](./Header)
-  - [Title](./Title)
   - [Button](./Button)
   - [ListItem](./ListItem)
   - [OrderedList](./OrderedList)
@@ -184,24 +148,60 @@
     The <dialog> element makes it easy to create popup dialogs and modals on a web page.
   - [Emphasized](./Emphasized):
     Defines emphasized text
-  - [Link](./Link)
-  - [Stylesheet](./Stylesheet)
-  - [Base](./Base):
-    Specifies the base URL/target for all relative URLs in a document
   - [Embed](./Embed):
     Specifies the base URL/target for all relative URLs in a document
   - [BiDirectionalOverride](./BiDirectionalOverride)
   - [Img](./Img)
   - [Source](./Source)
+  - [Base](./Base):
+    Specifies the base URL/target for all relative URLs in a document
   - [Meta](./Meta)
-  - [Description](./Description)
-  - [Author](./Author)
   - [Input](./Input)
   - [Break](./Break)
-  - [FavIcon](./FavIcon)
-  - [Viewport](./Viewport)
   - [Main](./Main):
     The <main> tag defines the dominant content of a document.
+  - [Link](./Link)
+  - [IF](./IF):
+    A struct making it possible to have a if in the template
+  - [Unwrap](./Unwrap)
+  - [ForEach](./ForEach):
+    A struct making it possible to have a for each loop in the template
+  - [Equal](./Equal):
+    A condition that evaluates an equal expression between a variable and a constant value
+  - [NotEqual](./NotEqual):
+    A condition that evaluates an not equal expression between a variable and a constant value
+  - [LessThen](./LessThen):
+    A condition that evaluates a less then expression between a variable and a constant value
+  - [GreaterThen](./GreaterThen):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [Between](./Between):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [NullableEqual](./NullableEqual)
+  - [NullableNotEqual](./NullableNotEqual):
+    A condition that evaluates an not equal expression between a variable and a constant value
+  - [NullableLessThen](./NullableLessThen):
+    A condition that evaluates a less then expression between a variable and a constant value
+  - [NullableGreaterThen](./NullableGreaterThen):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [AndCondition](./AndCondition)
+  - [OrCondition](./OrCondition)
+  - [NotNullCondition](./NotNullCondition):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [NotNullConditionGeneral](./NotNullConditionGeneral):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [IsNullConditionGeneral](./IsNullConditionGeneral):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [InCollectionCondition](./InCollectionCondition)
+  - [InCollectionConditionOptional](./InCollectionConditionOptional)
+  - [IsNullCondition](./IsNullCondition):
+    A condition that evaluates a greater then expression between a variable and a constant value
+  - [HTMLAttribute](./HTMLAttribute):
+    An attribute on a node
+  - [Document](./Document)
+  - [HTMLNode](./HTMLNode)
+  - [NoData](./NoData)
+  - [Localized](./Localized)
+  - [EnvironmentModifier](./EnvironmentModifier)
 
 # Protocols
 
@@ -220,6 +220,9 @@
   - [ContentableAttribute](./ContentableAttribute)
   - [OpenableAttribute](./OpenableAttribute)
   - [TargetableAttribute](./TargetableAttribute)
+  - [PatternAttribute](./PatternAttribute)
+  - [LengthAttribute](./LengthAttribute)
+  - [FormableAttributes](./FormableAttributes)
   - [Conditionable](./Conditionable):
     A protocol that makes a struct to a condition that can be used in an if
   - [HTML](./HTML)
@@ -232,14 +235,10 @@
   - [LocalizableNode](./LocalizableNode)
   - [HTMLPage](./HTMLPage)
   - [HTMLTemplate](./HTMLTemplate)
-  - [FormableAttributes](./FormableAttributes)
-  - [LengthAttribute](./LengthAttribute)
-  - [PatternAttribute](./PatternAttribute)
 
 # Global Typealiases
 
   - [HTMLComponent](./HTMLComponent)
-  - [Hyperlink](./Hyperlink)
 
 # Extensions
 

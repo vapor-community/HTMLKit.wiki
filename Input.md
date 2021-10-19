@@ -6,7 +6,7 @@ public struct Input: DatableNode, TypableAttribute, MediaSourceableAttribute, Na
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`SizableAttribute`](./SizableAttribute), [`ValueableAttribute`](./ValueableAttribute), [`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`NameableAttribute`](./NameableAttribute), [`DatableNode`](./DatableNode), [`LengthAttribute`](./LengthAttribute), [`PatternAttribute`](./PatternAttribute)
+[`TypableAttribute`](./TypableAttribute), [`SizableAttribute`](./SizableAttribute), [`ValueableAttribute`](./ValueableAttribute), [`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`NameableAttribute`](./NameableAttribute), [`PatternAttribute`](./PatternAttribute), [`LengthAttribute`](./LengthAttribute), [`DatableNode`](./DatableNode)
 
 ## Nested Type Aliases
 

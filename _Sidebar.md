@@ -170,7 +170,6 @@
 <summary>Global Typealiases</summary>
 
   - [HTMLComponent](./HTMLComponent)
-  - [Hyperlink](./Hyperlink)
 
 </details>
 

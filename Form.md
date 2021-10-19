@@ -6,7 +6,7 @@ public struct Form: ContentNode, NameableAttribute, TargetableAttribute, Formabl
 
 ## Inheritance
 
-[`NameableAttribute`](./NameableAttribute), [`TargetableAttribute`](./TargetableAttribute), [`ContentNode`](./ContentNode), [`FormableAttributes`](./FormableAttributes)
+[`NameableAttribute`](./NameableAttribute), [`TargetableAttribute`](./TargetableAttribute), [`FormableAttributes`](./FormableAttributes), [`ContentNode`](./ContentNode)
 
 ## Nested Type Aliases
 
