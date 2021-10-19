@@ -1,14 +1,14 @@
 # HTMLTextDirection
 
-The text direction in HTML
+The enum is for
 
 ``` swift
-public enum HTMLTextDirection: String, HTML 
+public enum HTMLTextDirection: String, HTMLContent 
 ```
 
 ## Inheritance
 
-[`HTML`](./HTML), `String`
+[`HTMLContent`](./HTMLContent), `String`
 
 ## Enumeration Cases
 

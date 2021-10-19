@@ -1,5 +1,7 @@
 # AttributeNode
 
+The node is for
+
 ``` swift
 public protocol AttributeNode: AddableAttributeNode 
 ```
@@ -43,7 +45,7 @@ public func add(attributes: [HTMLAttribute], withSpace: Bool = true) -> Self
 ### `value(of:)`
 
 ``` swift
-public func value(of attribute: String) -> HTML? 
+public func value(of attribute: String) -> HTMLContent? 
 ```
 
 ### `modify(if:modifyer:)`

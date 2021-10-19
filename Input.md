@@ -1,12 +1,14 @@
 # Input
 
+The `<input />`element
+
 ``` swift
-public struct Input: DatableNode, TypableAttribute, MediaSourceableAttribute, NameableAttribute, SizableAttribute, ValueableAttribute, PlaceholderAttribute, RequiredAttribute, LengthAttribute, PatternAttribute 
+public struct Input: EmptyNode, TypableAttribute, MediaSourceableAttribute, NameableAttribute, SizableAttribute, ValueableAttribute, PlaceholderAttribute, RequiredAttribute, LengthAttribute, PatternAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`SizableAttribute`](./SizableAttribute), [`ValueableAttribute`](./ValueableAttribute), [`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`NameableAttribute`](./NameableAttribute), [`PatternAttribute`](./PatternAttribute), [`LengthAttribute`](./LengthAttribute), [`DatableNode`](./DatableNode)
+[`TypableAttribute`](./TypableAttribute), [`SizableAttribute`](./SizableAttribute), [`ValueableAttribute`](./ValueableAttribute), [`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`NameableAttribute`](./NameableAttribute), [`PatternAttribute`](./PatternAttribute), [`LengthAttribute`](./LengthAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Nested Type Aliases
 
@@ -21,7 +23,7 @@ public typealias NameType = String
 ### `init(type:id:)`
 
 ``` swift
-public init(type: Types, id: HTML) 
+public init(type: Types, id: HTMLContent) 
 ```
 
 ### `init(attributes:)`

@@ -5,7 +5,7 @@
 ### `scripts`
 
 ``` swift
-public var scripts: HTML 
+public var scripts: HTMLContent 
 ```
 
 ## Methods

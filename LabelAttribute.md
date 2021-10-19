@@ -1,5 +1,7 @@
 # LabelAttribute
 
+The protocol provides
+
 ``` swift
 public protocol LabelAttribute 
 ```
@@ -9,7 +11,7 @@ public protocol LabelAttribute
 ### `label(_:)`
 
 ``` swift
-public func label(_ value: HTML) -> Self 
+public func label(_ value: HTMLContent) -> Self 
 ```
 
 ## Requirements
@@ -17,5 +19,5 @@ public func label(_ value: HTML) -> Self
 ### label(\_:​)
 
 ``` swift
-func label(_ value: HTML) -> Self
+func label(_ value: HTMLContent) -> Self
 ```

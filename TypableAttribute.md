@@ -1,5 +1,7 @@
 # TypableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol TypableAttribute 
 ```
@@ -16,16 +18,6 @@ public func type(_ value: TemplateValue<String>) -> Self
 
 ### type(\_:​)
 
-Specifies the type of element
-
 ``` swift
 func type(_ value: TemplateValue<String>) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

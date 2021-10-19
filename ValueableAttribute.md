@@ -1,5 +1,7 @@
 # ValueableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol ValueableAttribute 
 ```
@@ -9,19 +11,19 @@ public protocol ValueableAttribute
 ### `max(value:)`
 
 ``` swift
-public func max(value: HTML) -> Self 
+public func max(value: HTMLContent) -> Self 
 ```
 
 ### `min(value:)`
 
 ``` swift
-public func min(value: HTML) -> Self 
+public func min(value: HTMLContent) -> Self 
 ```
 
 ### `value(_:)`
 
 ``` swift
-public func value(_ value: HTML) -> Self 
+public func value(_ value: HTMLContent) -> Self 
 ```
 
 ## Requirements
@@ -29,17 +31,17 @@ public func value(_ value: HTML) -> Self
 ### max(value:​)
 
 ``` swift
-func max(value: HTML) -> Self
+func max(value: HTMLContent) -> Self
 ```
 
 ### min(value:​)
 
 ``` swift
-func min(value: HTML) -> Self
+func min(value: HTMLContent) -> Self
 ```
 
 ### value(\_:​)
 
 ``` swift
-func value(_ value: HTML) -> Self
+func value(_ value: HTMLContent) -> Self
 ```

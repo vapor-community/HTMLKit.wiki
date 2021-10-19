@@ -3,12 +3,12 @@
 A protocol that makes a struct to a condition that can be used in an if
 
 ``` swift
-public protocol Conditionable: HTML 
+public protocol Conditionable: HTMLContent 
 ```
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Default Implementations
 

@@ -1,14 +1,14 @@
 # Base
 
-Specifies the base URL/target for all relative URLs in a document
+The `<base />`element
 
 ``` swift
-public struct Base: DatableNode, HyperlinkReferenceAttribute 
+public struct Base: EmptyNode, HyperlinkReferenceAttribute 
 ```
 
 ## Inheritance
 
-[`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`DatableNode`](./DatableNode)
+[`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

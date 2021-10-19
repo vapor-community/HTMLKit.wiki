@@ -1,5 +1,7 @@
 # FormInputCompanionAttributes
 
+The protocol provides
+
 ``` swift
 public protocol FormInputCompanionAttributes 
 ```
@@ -9,23 +11,13 @@ public protocol FormInputCompanionAttributes
 ### `` `for`(_:) ``
 
 ``` swift
-public func `for`(_ value: HTML) -> Self 
+public func `for`(_ value: HTMLContent) -> Self 
 ```
 
 ## Requirements
 
 ### \`for\`(\_:​)
 
-Specifies which form element(s) a label/calculation is bound to
-
 ``` swift
-func `for`(_ value: HTML) -> Self
+func `for`(_ value: HTMLContent) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

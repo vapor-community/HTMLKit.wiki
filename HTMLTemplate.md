@@ -1,12 +1,12 @@
 # HTMLTemplate
 
 ``` swift
-public protocol HTMLTemplate: HTML 
+public protocol HTMLTemplate: HTMLContent 
 ```
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Default Implementations
 
@@ -31,7 +31,7 @@ public func prerender(_ formula: HTMLRenderer.Formula) throws
 ### `scripts`
 
 ``` swift
-public var scripts: HTML 
+public var scripts: HTMLContent 
 ```
 
 ## Requirements
@@ -51,5 +51,5 @@ var context: TemplateValue<Context>
 ### body
 
 ``` swift
-var body: HTML 
+var body: HTMLContent 
 ```

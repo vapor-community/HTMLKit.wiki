@@ -1,5 +1,7 @@
 # FormMethodTypes
 
+The enum is for
+
 ``` swift
 public enum FormMethodTypes: String 
 ```

@@ -1,6 +1,6 @@
 # Main
 
-The <main> tag defines the dominant content of a document.
+The `<main>`element
 
 ``` swift
 public struct Main: ContentNode 
@@ -15,13 +15,13 @@ public struct Main: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -41,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

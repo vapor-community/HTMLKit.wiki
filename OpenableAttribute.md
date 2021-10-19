@@ -1,5 +1,7 @@
 # OpenableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol OpenableAttribute 
 ```
@@ -16,12 +18,6 @@ public func isOpen(_ condition: Conditionable) -> Self
 
 ### isOpen(\_:​)
 
-Specifies that the dialog element is active and that the user can interact with it
-
 ``` swift
 func isOpen(_ condition: Conditionable) -> Self
 ```
-
-#### Parameters
-
-  - condition: The condition if open is added

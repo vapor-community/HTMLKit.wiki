@@ -1,12 +1,14 @@
 # TextArea
 
+The `<textarea>`element
+
 ``` swift
-public struct TextArea: ContentNode, NameableAttribute, PlaceholderAttribute, RequiredAttribute, LocalizableNode 
+public struct TextArea: ContentNode, NameableAttribute, PlaceholderAttribute, RequiredAttribute 
 ```
 
 ## Inheritance
 
-[`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`NameableAttribute`](./NameableAttribute), [`ContentNode`](./ContentNode), [`LocalizableNode`](./LocalizableNode)
+[`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`NameableAttribute`](./NameableAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Nested Type Aliases
 
@@ -18,6 +20,18 @@ public typealias NameType = String
 
 ## Initializers
 
+### `init(builder:)`
+
+``` swift
+public init(@HTMLBuilder builder: () -> HTMLContent) 
+```
+
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
+
 ### `init(_:)`
 
 ``` swift
@@ -28,18 +42,6 @@ public init(_ localizedKey: String)
 
 ``` swift
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -59,7 +61,7 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```
 
 ## Methods

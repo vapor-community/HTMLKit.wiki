@@ -12,14 +12,14 @@ runtimeIf(\.name == "Name", view: ...)
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Initializers
 
 ### `init(_:content:)`
 
 ``` swift
-public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTML) 
+public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ## Properties
@@ -27,7 +27,7 @@ public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTML)
 ### `scripts`
 
 ``` swift
-public var scripts: HTML 
+public var scripts: HTMLContent 
 ```
 
 ## Methods
@@ -49,7 +49,7 @@ public func prerender(_ formula: HTMLRenderer.Formula) throws
 Add an else if condition
 
 ``` swift
-public func elseIf(_ condition: Conditionable, @HTMLBuilder render: () -> HTML) -> IF 
+public func elseIf(_ condition: Conditionable, @HTMLBuilder render: () -> HTMLContent) -> IF 
 ```
 
 #### Parameters
@@ -66,7 +66,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<B>(isNil path: TemplateValue<B?>, @HTMLBuilder render: () -> HTML) -> IF 
+public func elseIf<B>(isNil path: TemplateValue<B?>, @HTMLBuilder render: () -> HTMLContent) -> IF 
 ```
 
 #### Parameters
@@ -83,7 +83,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @HTMLBuilder render: () -> HTML) -> IF 
+public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @HTMLBuilder render: () -> HTMLContent) -> IF 
 ```
 
 #### Parameters
@@ -100,7 +100,7 @@ returns a modified if statment
 Add an else condition
 
 ``` swift
-public func `else`(@HTMLBuilder render: () -> HTML) -> HTML 
+public func `else`(@HTMLBuilder render: () -> HTMLContent) -> HTMLContent 
 ```
 
 #### Parameters

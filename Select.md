@@ -1,5 +1,7 @@
 # Select
 
+The `<select>`element
+
 ``` swift
 public struct Select: AttributeNode, NameableAttribute 
 ```
@@ -21,37 +23,37 @@ public typealias NameType = String
 ### `init(attributes:content:isMultiple:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute], content: HTML, isMultiple: Conditionable) 
+public init(attributes: [HTMLAttribute], content: HTMLContent, isMultiple: Conditionable) 
 ```
 
 ### `init(_:builder:)`
 
 ``` swift
-public init<B>(_ elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTML) 
+public init<B>(_ elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTMLContent) 
 ```
 
 ### `init(custom:builder:)`
 
 ``` swift
-public init<B>(custom elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTML) 
+public init<B>(custom elements: TemplateValue<[B]>, @HTMLBuilder builder: (TemplateValue<B>) -> HTMLContent) 
 ```
 
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(_:)`
 
 ``` swift
-public init<B>(_ elements: TemplateValue<[B]>) where B: HTML 
+public init<B>(_ elements: TemplateValue<[B]>) where B: HTMLContent 
 ```
 
 ### `init(in:)`
 
 ``` swift
-public init<A>(in elements: A) where A : Sequence, A.Element : HTML 
+public init<A>(in elements: A) where A : Sequence, A.Element : HTMLContent 
 ```
 
 ## Properties
@@ -71,7 +73,7 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```
 
 ## Methods

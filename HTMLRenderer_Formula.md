@@ -26,7 +26,7 @@ public func add(string: String)
 Adds a generic `Mappable` object
 
 ``` swift
-public func add(mappable: HTML) 
+public func add(mappable: HTMLContent) 
 ```
 
 #### Parameters

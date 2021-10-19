@@ -1,5 +1,7 @@
 # Viewport
 
+The component ist for
+
 ``` swift
 public struct Viewport: HTMLComponent 
 ```
@@ -21,5 +23,5 @@ public init(_ mode: WidthMode, internalScale: Double = 1)
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```

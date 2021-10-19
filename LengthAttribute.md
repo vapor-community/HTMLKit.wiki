@@ -1,5 +1,7 @@
 # LengthAttribute
 
+The protocol provides
+
 ``` swift
 public protocol LengthAttribute 
 ```

@@ -1,12 +1,12 @@
 # EnvironmentModifier
 
 ``` swift
-public struct EnvironmentModifier: HTML 
+public struct EnvironmentModifier: HTMLContent 
 ```
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Methods
 

@@ -1,5 +1,7 @@
 # ButtonType
 
+The enum is for
+
 ``` swift
 public enum ButtonType: String 
 ```
@@ -10,16 +12,16 @@ public enum ButtonType: String
 
 ## Enumeration Cases
 
-### `button`
-
-``` swift
-case button
-```
-
 ### `submit`
 
 ``` swift
 case submit
+```
+
+### `button`
+
+``` swift
+case button
 ```
 
 ### `reset`

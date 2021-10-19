@@ -1,8 +1,6 @@
 # InsertedText
 
-The <ins> tag defines a text that has been inserted into a document.
-Tip:​ Also look at the <del> tag to markup deleted text.
-Browsers will normally strike a line through deleted text and underline inserted text.
+The `<ins>`element
 
 ``` swift
 public struct InsertedText: ContentNode 
@@ -17,13 +15,13 @@ public struct InsertedText: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -43,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

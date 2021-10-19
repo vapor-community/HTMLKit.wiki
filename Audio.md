@@ -1,7 +1,6 @@
 # Audio
 
-The <audio> tag defines sound, such as music or other audio streams.
-Currently, there are 3 supported file formats for the <audio> element:​ MP3, WAV, and OGG:​
+The `<ins>`element
 
 ``` swift
 public struct Audio: ContentNode 
@@ -16,13 +15,13 @@ public struct Audio: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -42,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

@@ -1,12 +1,14 @@
 # Title
 
+The component ist for
+
 ``` swift
 public struct Title: HTMLComponent, AttributeNode, LocalizableNode 
 ```
 
 ## Inheritance
 
-[`AttributeNode`](./AttributeNode), `HTMLComponent`, [`LocalizableNode`](./LocalizableNode)
+`HTMLComponent`, [`LocalizableNode`](./LocalizableNode), [`AttributeNode`](./AttributeNode)
 
 ## Initializers
 
@@ -25,7 +27,7 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B :
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ## Properties
@@ -39,7 +41,7 @@ public var attributes: [HTMLAttribute]
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```
 
 ## Methods

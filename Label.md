@@ -1,14 +1,28 @@
 # Label
 
+The `<label>`element
+
 ``` swift
-public struct Label: ContentNode, FormInputCompanionAttributes, LocalizableNode 
+public struct Label: ContentNode, FormInputCompanionAttributes 
 ```
 
 ## Inheritance
 
-[`FormInputCompanionAttributes`](./FormInputCompanionAttributes), [`ContentNode`](./ContentNode), [`LocalizableNode`](./LocalizableNode)
+[`FormInputCompanionAttributes`](./FormInputCompanionAttributes), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
+
+### `init(builder:)`
+
+``` swift
+public init(@HTMLBuilder builder: () -> HTMLContent) 
+```
+
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
 
 ### `init(_:)`
 
@@ -20,18 +34,6 @@ public init(_ localizedKey: String)
 
 ``` swift
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -51,5 +53,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

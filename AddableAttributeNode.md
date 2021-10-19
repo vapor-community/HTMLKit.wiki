@@ -1,12 +1,14 @@
 # AddableAttributeNode
 
+The node is for
+
 ``` swift
-public protocol AddableAttributeNode: HTML, GlobalAttributes 
+public protocol AddableAttributeNode: HTMLContent, GlobalAttributes 
 ```
 
 ## Inheritance
 
-[`GlobalAttributes`](./GlobalAttributes), [`HTML`](./HTML)
+[`GlobalAttributes`](./GlobalAttributes), [`HTMLContent`](./HTMLContent)
 
 ## Requirements
 
@@ -31,5 +33,5 @@ func add(attributes: [HTMLAttribute], withSpace: Bool) -> Self
 ### value(of:​)
 
 ``` swift
-func value(of attribute: String) -> HTML?
+func value(of attribute: String) -> HTMLContent?
 ```

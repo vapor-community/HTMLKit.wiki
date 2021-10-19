@@ -1,5 +1,7 @@
 # SizableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol SizableAttribute 
 ```

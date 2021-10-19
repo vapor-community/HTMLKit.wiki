@@ -1,9 +1,6 @@
 # Caption
 
-The <caption> tag defines a table caption.
-The <caption> tag must be inserted immediately after the <table> tag.
-Note:​ You can specify only one caption per table.
-Tip:​ By default, a table caption will be center-aligned above a table. However, the CSS properties text-align and caption-side can be used to align and place the caption.
+The `<caption>`element
 
 ``` swift
 public struct Caption: ContentNode 
@@ -18,13 +15,13 @@ public struct Caption: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -44,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

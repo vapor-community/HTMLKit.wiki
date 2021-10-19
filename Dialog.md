@@ -1,7 +1,6 @@
 # Dialog
 
-The <dialog> tag defines a dialog box or window.
-The <dialog> element makes it easy to create popup dialogs and modals on a web page.
+The `<dialog>`element
 
 ``` swift
 public struct Dialog: ContentNode 
@@ -16,13 +15,13 @@ public struct Dialog: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -42,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

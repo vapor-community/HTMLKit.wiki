@@ -1,5 +1,7 @@
 # HyperlinkReferenceAttribute
 
+The protocol provides
+
 ``` swift
 public protocol HyperlinkReferenceAttribute 
 ```
@@ -9,23 +11,13 @@ public protocol HyperlinkReferenceAttribute
 ### `href(_:)`
 
 ``` swift
-public func href(_ value: HTML) -> Self 
+public func href(_ value: HTMLContent) -> Self 
 ```
 
 ## Requirements
 
 ### href(\_:​)
 
-Specifies the URL of the page the link goes to
-
 ``` swift
-func href(_ value: HTML) -> Self
+func href(_ value: HTMLContent) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

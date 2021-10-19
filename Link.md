@@ -1,12 +1,14 @@
 # Link
 
+The `<link />`element
+
 ``` swift
-public struct Link: DatableNode, TypableAttribute, HyperlinkReferenceAttribute, RelationshipAttribute 
+public struct Link: EmptyNode, TypableAttribute, HyperlinkReferenceAttribute, RelationshipAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`DatableNode`](./DatableNode)
+[`TypableAttribute`](./TypableAttribute), [`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

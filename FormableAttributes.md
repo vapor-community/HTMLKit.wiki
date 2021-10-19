@@ -1,5 +1,7 @@
 # FormableAttributes
 
+The protocol provides
+
 ``` swift
 public protocol FormableAttributes 
 ```
@@ -9,7 +11,7 @@ public protocol FormableAttributes
 ### `action(_:)`
 
 ``` swift
-public func action(_ value: HTML) -> Self 
+public func action(_ value: HTMLContent) -> Self 
 ```
 
 ### `method(_:)`
@@ -35,7 +37,7 @@ public func isAutocomplete(_ condition: Conditionable) -> Self
 ### action(\_:​)
 
 ``` swift
-func action(_ value: HTML) -> Self
+func action(_ value: HTMLContent) -> Self
 ```
 
 ### method(\_:​)

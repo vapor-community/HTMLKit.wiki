@@ -1,5 +1,7 @@
 # Author
 
+The component ist for
+
 ``` swift
 public struct Author: HTMLComponent, LocalizableNode 
 ```
@@ -13,7 +15,7 @@ public struct Author: HTMLComponent, LocalizableNode
 ### `init(author:)`
 
 ``` swift
-public init(author: () -> HTML) 
+public init(author: () -> HTMLContent) 
 ```
 
 ### `init(_:)`
@@ -33,7 +35,7 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B :
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```
 
 ## Methods

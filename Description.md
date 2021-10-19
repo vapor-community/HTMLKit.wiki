@@ -1,5 +1,7 @@
 # Description
 
+The component ist for
+
 ``` swift
 public struct Description: HTMLComponent, LocalizableNode 
 ```
@@ -13,7 +15,7 @@ public struct Description: HTMLComponent, LocalizableNode
 ### `init(description:)`
 
 ``` swift
-public init(description: () -> HTML) 
+public init(description: () -> HTMLContent) 
 ```
 
 ### `init(_:)`
@@ -33,7 +35,7 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B :
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```
 
 ## Methods

@@ -12,14 +12,14 @@ HTMLAttributeNode.class("text-dark") // <... class="text-dark"/>
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Initializers
 
 ### `init(attribute:value:isIncluded:)`
 
 ``` swift
-public init(attribute: String, value: HTML?, isIncluded: Conditionable = true) 
+public init(attribute: String, value: HTMLContent?, isIncluded: Conditionable = true) 
 ```
 
 ## Properties
@@ -37,7 +37,7 @@ public let attribute: String
 The value of the attribute
 
 ``` swift
-public let value: HTML?
+public let value: HTMLContent?
 ```
 
 ### `isIncluded`

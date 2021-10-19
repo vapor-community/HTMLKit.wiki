@@ -1,5 +1,7 @@
 # FavIcon
 
+The component ist for
+
 ``` swift
 public struct FavIcon: HTMLComponent 
 ```
@@ -27,5 +29,5 @@ public init(url: TemplateValue<String>)
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```

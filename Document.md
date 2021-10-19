@@ -13,7 +13,7 @@ public struct Document: HTMLPage, AttributeNode
 ### `init(type:content:)`
 
 ``` swift
-public init(type: Types, @HTMLBuilder content: () -> HTML) 
+public init(type: Types, @HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ## Properties
@@ -27,7 +27,7 @@ public var attributes: [HTMLAttribute]
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```
 
 ## Methods

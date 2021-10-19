@@ -1,5 +1,7 @@
 # PatternAttribute
 
+The protocol provides
+
 ``` swift
 public protocol PatternAttribute 
 ```

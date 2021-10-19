@@ -8,38 +8,38 @@ public struct ForEach<Values> where Values: Sequence
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Initializers
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in context: TemplateValue<Values>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTML) 
+public init(in context: TemplateValue<Values>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
 ```
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in context: TemplateValue<Values?>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTML) 
+public init(in context: TemplateValue<Values?>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
 ```
 
 ### `init(enumerated:content:)`
 
 ``` swift
-public init(enumerated context: TemplateValue<Values>, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTML) 
+public init(enumerated context: TemplateValue<Values>, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTMLContent) 
 ```
 
 ### `init(enumerated:content:)`
 
 ``` swift
-public init(enumerated context: Values, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTML) 
+public init(enumerated context: Values, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTMLContent) 
 ```
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in values: Values, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTML) 
+public init(in values: Values, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
 ```
 
 ## Properties

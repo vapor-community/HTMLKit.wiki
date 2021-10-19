@@ -1,5 +1,7 @@
 # PlaceholderAttribute
 
+The protocol provides
+
 ``` swift
 public protocol PlaceholderAttribute 
 ```
@@ -9,7 +11,7 @@ public protocol PlaceholderAttribute
 ### `placeholder(_:)`
 
 ``` swift
-public func placeholder(_ text: HTML) -> Self 
+public func placeholder(_ text: HTMLContent) -> Self 
 ```
 
 ### `placeholder(localized:)`
@@ -23,5 +25,5 @@ public func placeholder(localized key: String) -> Self
 ### placeholder(\_:​)
 
 ``` swift
-func placeholder(_ text: HTML) -> Self
+func placeholder(_ text: HTMLContent) -> Self
 ```

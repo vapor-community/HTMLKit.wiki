@@ -1,12 +1,14 @@
 # Button
 
+The `<button>`element
+
 ``` swift
-public struct Button: ContentNode, TypableAttribute, NameableAttribute, LocalizableNode 
+public struct Button: ContentNode, TypableAttribute, NameableAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`NameableAttribute`](./NameableAttribute), [`ContentNode`](./ContentNode), [`LocalizableNode`](./LocalizableNode)
+[`TypableAttribute`](./TypableAttribute), [`NameableAttribute`](./NameableAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Nested Type Aliases
 
@@ -18,6 +20,18 @@ public typealias NameType = String
 
 ## Initializers
 
+### `init(builder:)`
+
+``` swift
+public init(@HTMLBuilder builder: () -> HTMLContent) 
+```
+
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
+
 ### `init(_:)`
 
 ``` swift
@@ -28,18 +42,6 @@ public init(_ localizedKey: String)
 
 ``` swift
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -59,7 +61,7 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```
 
 ## Methods

@@ -1,5 +1,7 @@
 # MediaSourceableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol MediaSourceableAttribute 
 ```
@@ -9,23 +11,13 @@ public protocol MediaSourceableAttribute
 ### `source(_:)`
 
 ``` swift
-public func source(_ link: HTML) -> Self 
+public func source(_ link: HTMLContent) -> Self 
 ```
 
 ## Requirements
 
 ### source(\_:​)
 
-Specifies the URL of the media file
-
 ``` swift
-func source(_ link: HTML) -> Self
+func source(_ link: HTMLContent) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

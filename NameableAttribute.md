@@ -1,5 +1,7 @@
 # NameableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol NameableAttribute 
 ```
@@ -28,32 +30,12 @@ associatedtype NameType: RawRepresentable where NameType.RawValue == String
 
 ### name(\_:​)
 
-Specifies the name of the element
-
 ``` swift
 func name(_ value: NameType) -> Self
 ```
 
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node
-
 ### name(\_:​)
-
-Specifies the name of the element
 
 ``` swift
 func name(_ value: TemplateValue<String>) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

@@ -1,14 +1,28 @@
 # Blockquote
 
+The `<blockquote>`element
+
 ``` swift
-public struct Blockquote: ContentNode, LocalizableNode 
+public struct Blockquote: ContentNode 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode), [`LocalizableNode`](./LocalizableNode)
+[`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
+
+### `init(builder:)`
+
+``` swift
+public init(@HTMLBuilder builder: () -> HTMLContent) 
+```
+
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
 
 ### `init(_:)`
 
@@ -20,18 +34,6 @@ public init(_ localizedKey: String)
 
 ``` swift
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -51,5 +53,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

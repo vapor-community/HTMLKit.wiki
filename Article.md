@@ -1,22 +1,10 @@
 # Article
 
-The <article> tag specifies independent, self-contained content.
+The `<article>`element
 
 ``` swift
 public struct Article: ContentNode 
 ```
-
-An article should make sense on its own and it should be possible to distribute it independently from the rest of the site.
-
-Potential sources for the <article> element:
-
-  - Forum post
-
-  - Blog post
-
-  - News story
-
-  - Comment
 
 ## Inheritance
 
@@ -27,13 +15,13 @@ Potential sources for the <article> element:
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -53,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

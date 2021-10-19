@@ -1,5 +1,7 @@
 # ContentableAttribute
 
+The protocol provides
+
 ``` swift
 public protocol ContentableAttribute 
 ```
@@ -9,23 +11,13 @@ public protocol ContentableAttribute
 ### `content(_:)`
 
 ``` swift
-public func content(_ value: HTML) -> Self 
+public func content(_ value: HTMLContent) -> Self 
 ```
 
 ## Requirements
 
 ### content(\_:​)
 
-Gives the value associated with the http-equiv or name attribute
-
 ``` swift
-func content(_ value: HTML) -> Self
+func content(_ value: HTMLContent) -> Self
 ```
-
-#### Parameters
-
-  - value: The value of the attribute
-
-#### Returns
-
-An attribute node

@@ -1,12 +1,14 @@
 # Source
 
+The `<source />`element
+
 ``` swift
-public struct Source: DatableNode 
+public struct Source: EmptyNode 
 ```
 
 ## Inheritance
 
-[`DatableNode`](./DatableNode)
+[`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

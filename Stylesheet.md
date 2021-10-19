@@ -1,5 +1,7 @@
 # Stylesheet
 
+The component ist for
+
 ``` swift
 public struct Stylesheet: HTMLComponent 
 ```
@@ -27,5 +29,5 @@ public init(url: String)
 ### `body`
 
 ``` swift
-public var body: HTML 
+public var body: HTMLContent 
 ```

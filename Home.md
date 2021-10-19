@@ -15,152 +15,183 @@
   - [ContextVariable](./ContextVariable)
   - [TemplateValueMapping](./TemplateValueMapping)
   - [Viewport.WidthMode](./Viewport_WidthMode)
-  - [ButtonType](./ButtonType)
-  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
-  - [Meta.NameType](./Meta_NameType)
-  - [Input.Types](./Input_Types)
   - [Link.RelationshipTypes](./Link_RelationshipTypes)
-  - [TargetTypes](./TargetTypes)
+  - [Meta.NameType](./Meta_NameType)
+  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
+  - [Input.Types](./Input_Types)
+  - [TargetTypes](./TargetTypes):
+    The enum is for
   - [HTMLTextDirection](./HTMLTextDirection):
-    The text direction in HTML
-  - [FormEncodeTypes](./FormEncodeTypes)
-  - [FormMethodTypes](./FormMethodTypes)
+    The enum is for
+  - [FormEncodeTypes](./FormEncodeTypes):
+    The enum is for
+  - [FormMethodTypes](./FormMethodTypes):
+    The enum is for
+  - [ButtonType](./ButtonType):
+    The enum is for
   - [EscapingOption](./EscapingOption):
     The different escaping options for a variable
-  - [HTMLIdentifier](./HTMLIdentifier)
   - [HTMLAttribute.Method](./HTMLAttribute_Method)
   - [Document.Types](./Document_Types)
   - [HTMLRenderer.Errors](./HTMLRenderer_Errors):
     The different Errors that can happen when rendering or pre-rendering a template
   - [TemplateValue](./TemplateValue)
-  - [Title](./Title)
-  - [Stylesheet](./Stylesheet)
-  - [Description](./Description)
-  - [FavIcon](./FavIcon)
-  - [Viewport](./Viewport)
-  - [Author](./Author)
-  - [Div](./Div)
-  - [P](./P)
-  - [H1](./H1)
-  - [H2](./H2)
-  - [H3](./H3)
-  - [H4](./H4)
-  - [H5](./H5)
-  - [H6](./H6)
-  - [Blockquote](./Blockquote)
-  - [Bold](./Bold)
-  - [Italic](./Italic)
-  - [Small](./Small)
-  - [StrikeThrough](./StrikeThrough):
-    The <s> tag specifies text that is no longer correct, accurate or relevant.
-    The <s> tag should not be used to define replaced or deleted text, use the <del> tag to define replaced or deleted text.
-  - [Span](./Span)
-  - [Body](./Body)
-  - [Head](./Head)
-  - [Header](./Header)
-  - [Button](./Button)
-  - [ListItem](./ListItem)
-  - [OrderedList](./OrderedList)
-  - [UnorderedList](./UnorderedList)
-  - [Code](./Code)
-  - [Abbreviation](./Abbreviation)
-  - [Address](./Address):
-    The <address> tag defines the contact information for the author/owner of a document or an article.
-    If the <address> element is inside the <body> element, it represents contact information for the document.
-    If the <address> element is inside an <article> element, it represents contact information for that article.
-    The text in the <address> element usually renders in italic. Most browsers will add a line break before and after the address element.
-  - [Area](./Area)
-  - [Article](./Article):
-    The <article> tag specifies independent, self-contained content.
-  - [Aside](./Aside):
-    The <aside> tag defines some content aside from the content it is placed in.
-    The aside content should be related to the surrounding content.
-  - [Audio](./Audio):
-    The <audio> tag defines sound, such as music or other audio streams.
-    Currently, there are 3 supported file formats for the <audio> element: MP3, WAV, and OGG:
-  - [Anchor](./Anchor):
-    The <a> tag defines a hyperlink, which is used to link from one page to another.
-  - [Nav](./Nav)
-  - [Form](./Form)
-  - [Label](./Label)
-  - [Script](./Script)
-  - [TextArea](./TextArea)
-  - [Footer](./Footer)
-  - [Section](./Section)
-  - [Select](./Select)
-  - [Option](./Option)
-  - [OptionGroup](./OptionGroup)
-  - [Canvas](./Canvas)
-  - [Table](./Table)
-  - [TableHead](./TableHead)
-  - [TableBody](./TableBody)
-  - [TableRow](./TableRow)
-  - [TableHeader](./TableHeader)
-  - [TableCell](./TableCell)
-  - [BiDirectionalIsolation](./BiDirectionalIsolation)
-  - [Caption](./Caption):
-    The <caption> tag defines a table caption.
-    The <caption> tag must be inserted immediately after the <table> tag.
-    Note: You can specify only one caption per table.
-    Tip: By default, a table caption will be center-aligned above a table. However, the CSS properties text-align and caption-side can be used to align and place the caption.
-  - [Cite](./Cite):
-    The <cite> tag defines the title of a work (e.g. a book, a song, a movie, a TV show, a painting, a sculpture, etc.).
-    Note: A person's name is not the title of a work.
-  - [Column](./Column):
-    The <col> tag specifies column properties for each column within a <colgroup> element.
-    The <col> tag is useful for applying styles to entire columns, instead of repeating the styles for each cell, for each row.
-  - [ColumnGroup](./ColumnGroup):
-    The <colgroup> tag specifies a group of one or more columns in a table for formatting.
-    The <colgroup> tag is useful for applying styles to entire columns, instead of repeating the styles for each cell, for each row.
-    Note: The <colgroup> tag must be a child of a <table> element, after any <caption> elements and before any <thead>, <tbody>, <tfoot>, and <tr> elements.
-    Tip: To define different properties to a column within a <colgroup>, use the <col> tag within the <colgroup> tag.
-  - [DataNode](./DataNode):
-    The <data> tag links the given content with a machine-readable translation.
-    This element provides both a machine-readable value for data processors, and a human-readable value for rendering in a browser.
-    Tip: If the content is time- or date-related, the <time> element must be used instead.
-  - [DataList](./DataList):
-    The <datalist> tag specifies a list of pre-defined options for an <input> element.
-    The <datalist> tag is used to provide an "autocomplete" feature on <input> elements. Users will see a drop-down list of pre-defined options as they input data.
-    Use the <input> element's list attribute to bind it together with a <datalist> element.
-  - [DescriptionList](./DescriptionList):
-    The <dl> tag defines a description list.
-    The <dl> tag is used in conjunction with <dt> (defines terms/names) and <dd> (describes each term/name).
-  - [DescriptionTerm](./DescriptionTerm):
-    The <dt> tag defines a term/name in a description list.
-    The <dt> tag is used in conjunction with <dl> (defines a description list) and <dd> (describes each term/name).
-  - [DescriptionDetails](./DescriptionDetails):
-    The <dd> tag is used to describe a term/name in a description list.
-    The <dd> tag is used in conjunction with <dl> (defines a description list) and <dt> (defines terms/names).
-    Inside a <dd> tag you can put paragraphs, line breaks, images, links, lists, etc.
-  - [DeletedText](./DeletedText):
-    The <del> tag defines text that has been deleted from a document.
-  - [InsertedText](./InsertedText):
-    The <ins> tag defines a text that has been inserted into a document.
-    Tip: Also look at the <del> tag to markup deleted text.
-    Browsers will normally strike a line through deleted text and underline inserted text.
-  - [Details](./Details):
-    The <details> tag specifies additional details that the user can view or hide on demand.
-    The <details> tag can be used to create an interactive widget that the user can open and close. Any sort of content can be put inside the <details> tag.
-    The content of a <details> element should not be visible unless the open attribute is set.
-  - [Summary](./Summary)
-  - [Dialog](./Dialog):
-    The <dialog> tag defines a dialog box or window.
-    The <dialog> element makes it easy to create popup dialogs and modals on a web page.
-  - [Emphasized](./Emphasized):
-    Defines emphasized text
-  - [Embed](./Embed):
-    Specifies the base URL/target for all relative URLs in a document
-  - [BiDirectionalOverride](./BiDirectionalOverride)
-  - [Img](./Img)
-  - [Source](./Source)
+  - [Title](./Title):
+    The component ist for
+  - [Stylesheet](./Stylesheet):
+    The component ist for
+  - [Description](./Description):
+    The component ist for
+  - [FavIcon](./FavIcon):
+    The component ist for
+  - [Viewport](./Viewport):
+    The component ist for
+  - [Author](./Author):
+    The component ist for
+  - [Head](./Head):
+    The `<head>`element
   - [Base](./Base):
-    Specifies the base URL/target for all relative URLs in a document
-  - [Meta](./Meta)
-  - [Input](./Input)
-  - [Break](./Break)
+    The `<base />`element
+  - [Link](./Link):
+    The `<link />`element
+  - [Meta](./Meta):
+    The `<meta />`element
+  - [Body](./Body):
+    The `<body>`element
+  - [Article](./Article):
+    The `<article>`element
+  - [Section](./Section):
+    The `<section>`element
+  - [Navigation](./Navigation):
+    The `<nav>`element
+  - [Aside](./Aside):
+    The `<aside>`element
+  - [Heading1](./Heading1):
+    The `<h1>`element
+  - [Heading2](./Heading2):
+    The `<h2>`element
+  - [Heading3](./Heading3):
+    The `<h3>`element
+  - [Heading4](./Heading4):
+    The `<h4>`element
+  - [Heading5](./Heading5):
+    The `<h5>`element
+  - [Heading6](./Heading6):
+    The `<h6>`element
+  - [Header](./Header):
+    The `<header>`element
+  - [Footer](./Footer):
+    The `<footer>`element
+  - [Address](./Address):
+    The `<adress>`element
+  - [Paragraph](./Paragraph):
+    The `<p>`element
+  - [Blockquote](./Blockquote):
+    The `<blockquote>`element
+  - [OrderedList](./OrderedList):
+    The `<ol>`element
+  - [UnorderedList](./UnorderedList):
+    The `<ul>`element
+  - [ListItem](./ListItem):
+    The `<li>`element
+  - [DescriptionList](./DescriptionList):
+    The `<dl>`element
+  - [TermName](./TermName):
+    The `<dt>`element
+  - [TermDefinition](./TermDefinition):
+    The `<dd>`element
   - [Main](./Main):
-    The <main> tag defines the dominant content of a document.
-  - [Link](./Link)
+    The `<main>`element
+  - [Division](./Division):
+    The `<div>`element
+  - [Anchor](./Anchor):
+    The `<a>`element
+  - [Emphasize](./Emphasize):
+    The `<em>`element
+  - [Small](./Small):
+    The `<small>`element
+  - [StrikeThrough](./StrikeThrough):
+    The `<s>`element
+  - [Cite](./Cite):
+    The `<cite>`element
+  - [Abbreviation](./Abbreviation):
+    The `<abbr>`element
+  - [Data](./Data):
+    The `<data>`element
+  - [Code](./Code):
+    The `<code>`element
+  - [Italic](./Italic):
+    The `<i>`element
+  - [Bold](./Bold):
+    The `<b>`element
+  - [Bdi](./Bdi):
+    The `<bdi>`element
+  - [Bdo](./Bdo):
+    The `<bdo />`element
+  - [Span](./Span):
+    The `<span>`element
+  - [LineBreak](./LineBreak):
+    The `<br />`element
+  - [InsertedText](./InsertedText):
+    The `<ins>`element
+  - [DeletedText](./DeletedText):
+    The `<del>`element
+  - [Source](./Source):
+    The `<source />`element
+  - [Image](./Image):
+    The `<img />`element
+  - [Embed](./Embed):
+    The `<embed />`element
+  - [Audio](./Audio):
+    The `<ins>`element
+  - [Area](./Area):
+    The `<area>`element
+  - [Table](./Table):
+    The `<table>`element
+  - [Caption](./Caption):
+    The `<caption>`element
+  - [ColumnGroup](./ColumnGroup):
+    The `<colgroup>`element
+  - [Column](./Column):
+    The `<col>`element
+  - [TableBody](./TableBody):
+    The `<tbody>`element
+  - [TableHead](./TableHead):
+    The `<thead>`element
+  - [TableRow](./TableRow):
+    The `<tr>`element
+  - [DataCell](./DataCell):
+    The `<td>`element
+  - [HeaderCell](./HeaderCell):
+    The `<th>`element
+  - [Form](./Form):
+    The `<form>`element
+  - [Label](./Label):
+    The `<label>`element
+  - [Input](./Input):
+    The `<input />`element
+  - [Button](./Button):
+    The `<button>`element
+  - [Select](./Select):
+    The `<select>`element
+  - [DataList](./DataList):
+    The `<datalist>`element
+  - [OptionGroup](./OptionGroup):
+    The `<optgroup>`element
+  - [Option](./Option):
+    The `<option>`element
+  - [TextArea](./TextArea):
+    The `<textarea>`element
+  - [Details](./Details):
+    The `<details>`element
+  - [Summary](./Summary):
+    The `<summary>`element
+  - [Dialog](./Dialog):
+    The `<dialog>`element
+  - [Script](./Script):
+    The `<script>`element
+  - [Canvas](./Canvas):
+    The `<canvas>`element
   - [IF](./IF):
     A struct making it possible to have a if in the template
   - [Unwrap](./Unwrap)
@@ -205,39 +236,94 @@
 
 # Protocols
 
-  - [GlobalAttributes](./GlobalAttributes)
-  - [TypableAttribute](./TypableAttribute)
-  - [SizableAttribute](./SizableAttribute)
-  - [ValueableAttribute](./ValueableAttribute)
-  - [LabelAttribute](./LabelAttribute)
-  - [HyperlinkReferenceAttribute](./HyperlinkReferenceAttribute)
-  - [RelationshipAttribute](./RelationshipAttribute)
-  - [FormInputCompanionAttributes](./FormInputCompanionAttributes)
-  - [RequiredAttribute](./RequiredAttribute)
-  - [PlaceholderAttribute](./PlaceholderAttribute)
-  - [MediaSourceableAttribute](./MediaSourceableAttribute)
-  - [NameableAttribute](./NameableAttribute)
-  - [ContentableAttribute](./ContentableAttribute)
-  - [OpenableAttribute](./OpenableAttribute)
-  - [TargetableAttribute](./TargetableAttribute)
-  - [PatternAttribute](./PatternAttribute)
-  - [LengthAttribute](./LengthAttribute)
-  - [FormableAttributes](./FormableAttributes)
+  - [GlobalAttributes](./GlobalAttributes):
+    The protocol provides
+  - [TypableAttribute](./TypableAttribute):
+    The protocol provides
+  - [SizableAttribute](./SizableAttribute):
+    The protocol provides
+  - [ValueableAttribute](./ValueableAttribute):
+    The protocol provides
+  - [LabelAttribute](./LabelAttribute):
+    The protocol provides
+  - [HyperlinkReferenceAttribute](./HyperlinkReferenceAttribute):
+    The protocol provides
+  - [RelationshipAttribute](./RelationshipAttribute):
+    The protocol provides
+  - [FormInputCompanionAttributes](./FormInputCompanionAttributes):
+    The protocol provides
+  - [RequiredAttribute](./RequiredAttribute):
+    The protocol provides
+  - [PlaceholderAttribute](./PlaceholderAttribute):
+    The protocol provides
+  - [MediaSourceableAttribute](./MediaSourceableAttribute):
+    The protocol provides
+  - [NameableAttribute](./NameableAttribute):
+    The protocol provides
+  - [ContentableAttribute](./ContentableAttribute):
+    The protocol provides
+  - [OpenableAttribute](./OpenableAttribute):
+    The protocol provides
+  - [TargetableAttribute](./TargetableAttribute):
+    The protocol provides
+  - [PatternAttribute](./PatternAttribute):
+    The protocol provides
+  - [LengthAttribute](./LengthAttribute):
+    The protocol provides
+  - [FormableAttributes](./FormableAttributes):
+    The protocol provides
   - [Conditionable](./Conditionable):
     A protocol that makes a struct to a condition that can be used in an if
-  - [HTML](./HTML)
-  - [AddableAttributeNode](./AddableAttributeNode)
-  - [AttributeNode](./AttributeNode)
-  - [DatableNode](./DatableNode)
-  - [ContentNode](./ContentNode)
+  - [HTMLContent](./HTMLContent)
   - [HTMLRenderable](./HTMLRenderable):
     A protocol that handles and renders HTMLKit templates
   - [LocalizableNode](./LocalizableNode)
+  - [ContentNode](./ContentNode):
+    The node is for
+  - [EmptyNode](./EmptyNode):
+    The node is for
+  - [AttributeNode](./AttributeNode):
+    The node is for
+  - [AddableAttributeNode](./AddableAttributeNode):
+    The node is for
   - [HTMLPage](./HTMLPage)
   - [HTMLTemplate](./HTMLTemplate)
 
 # Global Typealiases
 
+  - [Nav](./Nav)
+  - [H1](./H1)
+  - [H2](./H2)
+  - [H3](./H3)
+  - [H4](./H4)
+  - [H5](./H5)
+  - [H6](./H6)
+  - [P](./P)
+  - [Ol](./Ol)
+  - [Ul](./Ul)
+  - [Li](./Li)
+  - [Dl](./Dl)
+  - [Dt](./Dt)
+  - [Dd](./Dd)
+  - [Div](./Div)
+  - [A](./A)
+  - [Em](./Em)
+  - [S](./S)
+  - [Abbr](./Abbr)
+  - [I](./I)
+  - [B](./B)
+  - [Br](./Br)
+  - [Ins](./Ins)
+  - [Del](./Del)
+  - [Img](./Img)
+  - [Colgroup](./Colgroup)
+  - [Col](./Col)
+  - [Tbody](./Tbody)
+  - [Thead](./Thead)
+  - [Tr](./Tr)
+  - [Td](./Td)
+  - [Th](./Th)
+  - [Optgroup](./Optgroup)
   - [HTMLComponent](./HTMLComponent)
 
 # Extensions

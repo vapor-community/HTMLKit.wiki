@@ -1,7 +1,6 @@
 # Aside
 
-The <aside> tag defines some content aside from the content it is placed in.
-The aside content should be related to the surrounding content.
+The `<aside>`element
 
 ``` swift
 public struct Aside: ContentNode 
@@ -16,13 +15,13 @@ public struct Aside: ContentNode
 ### `init(builder:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
+public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
 ```
 
 ## Properties
@@ -42,5 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

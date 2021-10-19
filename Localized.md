@@ -1,12 +1,12 @@
 # Localized
 
 ``` swift
-public struct Localized<B>: HTML where B: Encodable 
+public struct Localized<B>: HTMLContent where B: Encodable 
 ```
 
 ## Inheritance
 
-[`HTML`](./HTML)
+[`HTMLContent`](./HTMLContent)
 
 ## Initializers
 

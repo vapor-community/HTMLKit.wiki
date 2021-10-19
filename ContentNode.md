@@ -1,5 +1,7 @@
 # ContentNode
 
+The node is for
+
 ``` swift
 public protocol ContentNode: AttributeNode 
 ```
@@ -19,7 +21,7 @@ public func copy(with attributes: [HTMLAttribute]) -> Self
 ### `scripts`
 
 ``` swift
-public var scripts: HTML 
+public var scripts: HTMLContent 
 ```
 
 ### `prerender(_:)`
@@ -45,11 +47,11 @@ var name: String
 ### content
 
 ``` swift
-var content: HTML 
+var content: HTMLContent 
 ```
 
 ### init(attributes:​content:​)
 
 ``` swift
-init(attributes: [HTMLAttribute], content: HTML)
+init(attributes: [HTMLAttribute], content: HTMLContent)
 ```

@@ -1,17 +1,28 @@
 # StrikeThrough
 
-The <s> tag specifies text that is no longer correct, accurate or relevant.
-The <s> tag should not be used to define replaced or deleted text, use the <del> tag to define replaced or deleted text.
+The `<s>`element
 
 ``` swift
-public struct StrikeThrough: ContentNode, LocalizableNode 
+public struct StrikeThrough: ContentNode 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode), [`LocalizableNode`](./LocalizableNode)
+[`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
+
+### `init(builder:)`
+
+``` swift
+public init(@HTMLBuilder builder: () -> HTMLContent) 
+```
+
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
 
 ### `init(_:)`
 
@@ -23,18 +34,6 @@ public init(_ localizedKey: String)
 
 ``` swift
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTML) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTML = "") 
 ```
 
 ## Properties
@@ -54,5 +53,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTML
+public var content: HTMLContent
 ```

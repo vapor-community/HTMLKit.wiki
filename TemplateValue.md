@@ -8,7 +8,7 @@ public enum TemplateValue<Value>
 
 ## Inheritance
 
-[`Conditionable`](./Conditionable), `ExpressibleByExtendedGraphemeClusterLiteral`, `ExpressibleByIntegerLiteral`, `ExpressibleByStringLiteral`, `ExpressibleByUnicodeScalarLiteral`, [`HTML`](./HTML)
+[`Conditionable`](./Conditionable), `ExpressibleByExtendedGraphemeClusterLiteral`, `ExpressibleByIntegerLiteral`, `ExpressibleByStringLiteral`, `ExpressibleByUnicodeScalarLiteral`, [`HTMLContent`](./HTMLContent)
 
 ## Initializers
 

@@ -1,5 +1,7 @@
 # RequiredAttribute
 
+The protocol provides
+
 ``` swift
 public protocol RequiredAttribute 
 ```

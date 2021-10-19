@@ -8,7 +8,7 @@ public class HTMLContext<Value>
 
 ## Inheritance
 
-[`Conditionable`](./Conditionable), [`HTML`](./HTML)
+[`Conditionable`](./Conditionable), [`HTMLContent`](./HTMLContent)
 
 ## Initializers
 

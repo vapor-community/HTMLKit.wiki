@@ -10,5 +10,5 @@ public class HTMLBuilder
 ### `buildBlock(_:)`
 
 ``` swift
-public static func buildBlock(_ children: HTML...) -> HTML 
+public static func buildBlock(_ children: HTMLContent...) -> HTMLContent 
 ```
