@@ -3,12 +3,12 @@
 The `<blockquote>`element
 
 ``` swift
-public struct Blockquote: ContentNode 
+public struct Blockquote: ContentNode, CiteAttribute 
 ```
 
 ## Inheritance
 
-[`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`CiteAttribute`](./CiteAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

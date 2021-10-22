@@ -3,12 +3,12 @@
 The `<del>`element
 
 ``` swift
-public struct DeletedText: ContentNode 
+public struct DeletedText: ContentNode, CiteAttribute, DateTimeAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`CiteAttribute`](./CiteAttribute), [`DateTimeAttribute`](./DateTimeAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

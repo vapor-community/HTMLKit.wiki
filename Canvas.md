@@ -3,12 +3,12 @@
 The `<canvas>`element
 
 ``` swift
-public struct Canvas: ContentNode, SizableAttribute 
+public struct Canvas: ContentNode, WidthAttribute, HeightAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`ContentNode`](./ContentNode)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

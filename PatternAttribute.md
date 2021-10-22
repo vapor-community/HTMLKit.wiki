@@ -8,8 +8,8 @@ public protocol PatternAttribute
 
 ## Requirements
 
-### pattern(regex:​)
+### pattern(\_:​)
 
 ``` swift
-func pattern(regex: String) -> Self
+func pattern(_ regex: String) -> Self
 ```

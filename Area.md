@@ -3,12 +3,20 @@
 The `<area>`element
 
 ``` swift
-public struct Area: ContentNode 
+public struct Area: ContentNode, AlternativeAttribute, CoordinatesAttribute, ShapeAttribute, ReferenceAttribute, TargetAttribute, DownloadAttribute, PingAttribute, RelationshipAttribute, ReferrerPolicyAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`AlternativeAttribute`](./AlternativeAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`TargetAttribute`](./TargetAttribute), [`ContentNode`](./ContentNode)
+
+## Nested Type Aliases
+
+### `RelationshipTypes`
+
+``` swift
+public typealias RelationshipTypes = RelationshipType
+```
 
 ## Initializers
 

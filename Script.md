@@ -3,12 +3,12 @@
 The `<script>`element
 
 ``` swift
-public struct Script: ContentNode, TypableAttribute, MediaSourceableAttribute 
+public struct Script: ContentNode, AsyncAttribute, ReferrerPolicyAttribute, SourceAttribute, TypeAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`ContentNode`](./ContentNode)
+[`AsyncAttribute`](./AsyncAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

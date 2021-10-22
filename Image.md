@@ -3,12 +3,12 @@
 The `<img />`element
 
 ``` swift
-public struct Image: EmptyNode, MediaSourceableAttribute, SizableAttribute 
+public struct Image: EmptyNode, AlternativeAttribute, SourceAttribute, SizesAttribute, WidthAttribute, HeightAttribute, ReferrerPolicyAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`EmptyNode`](./EmptyNode)
+[`AlternativeAttribute`](./AlternativeAttribute), [`HeightAttribute`](./HeightAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

@@ -3,14 +3,20 @@
 The `<form>`element
 
 ``` swift
-public struct Form: ContentNode, NameableAttribute, TargetableAttribute, FormableAttributes 
+public struct Form: ContentNode, ActionAttribute, AutoCompleteAttribute, EncodingAttribute, MethodAttribute, NameAttribute, TargetAttribute, RelationshipAttribute 
 ```
 
 ## Inheritance
 
-[`NameableAttribute`](./NameableAttribute), [`TargetableAttribute`](./TargetableAttribute), [`FormableAttributes`](./FormableAttributes), [`ContentNode`](./ContentNode)
+[`ActionAttribute`](./ActionAttribute), [`AutoCompleteAttribute`](./AutoCompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), [`MethodAttribute`](./MethodAttribute), [`NameAttribute`](./NameAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`ContentNode`](./ContentNode)
 
 ## Nested Type Aliases
+
+### `RelationshipTypes`
+
+``` swift
+public typealias RelationshipTypes = RelationshipType
+```
 
 ### `NameType`
 

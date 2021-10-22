@@ -3,12 +3,12 @@
 The `<a>`element
 
 ``` swift
-public struct Anchor: ContentNode, TypableAttribute, HyperlinkReferenceAttribute, RelationshipAttribute 
+public struct Anchor: ContentNode, DownloadAttribute, ReferenceAttribute, ReferenceLanguageAttribute, MediaAttribute, PingAttribute, ReferrerPolicyAttribute, RelationshipAttribute, TargetAttribute, TypeAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

@@ -3,12 +3,12 @@
 The `<td>`element
 
 ``` swift
-public struct DataCell: ContentNode, SizableAttribute 
+public struct DataCell: ContentNode, ColumnSpanAttribute, RowSpanAttribute, HeaderAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`ContentNode`](./ContentNode)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

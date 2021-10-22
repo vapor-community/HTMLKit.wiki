@@ -3,12 +3,12 @@
 The `<optgroup>`element
 
 ``` swift
-public struct OptionGroup: ContentNode, ValueableAttribute, LabelAttribute 
+public struct OptionGroup: ContentNode, DisabledAttribute, LabelAttribute 
 ```
 
 ## Inheritance
 
-[`ValueableAttribute`](./ValueableAttribute), [`LabelAttribute`](./LabelAttribute), [`ContentNode`](./ContentNode)
+[`DisabledAttribute`](./DisabledAttribute), [`LabelAttribute`](./LabelAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

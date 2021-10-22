@@ -3,12 +3,12 @@
 The `<th>`element
 
 ``` swift
-public struct HeaderCell: ContentNode, SizableAttribute 
+public struct HeaderCell: ContentNode, ColumnSpanAttribute, RowSpanAttribute, HeaderAttribute, ScopeAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

@@ -53,13 +53,13 @@ public func isEditable(_ value: Conditionable) -> Self
 ### `direction(_:)`
 
 ``` swift
-public func direction(_ value: TemplateValue<HTMLTextDirection>) -> Self 
+public func direction(_ value: TemplateValue<DirectionType>) -> Self 
 ```
 
 ### `direction(_:)`
 
 ``` swift
-public func direction(_ value: HTMLTextDirection) -> Self 
+public func direction(_ value: DirectionType) -> Self 
 ```
 
 ### `isHidden(_:)`
@@ -169,13 +169,13 @@ func isEditable(_ value: Conditionable) -> Self
 ### direction(\_:​)
 
 ``` swift
-func direction(_ value: HTMLTextDirection) -> Self
+func direction(_ value: DirectionType) -> Self
 ```
 
 ### direction(\_:​)
 
 ``` swift
-func direction(_ value: TemplateValue<HTMLTextDirection>) -> Self
+func direction(_ value: TemplateValue<DirectionType>) -> Self
 ```
 
 ### isHidden(\_:​)

@@ -3,12 +3,12 @@
 The `<base />`element
 
 ``` swift
-public struct Base: EmptyNode, HyperlinkReferenceAttribute 
+public struct Base: EmptyNode, ReferenceAttribute, TargetAttribute 
 ```
 
 ## Inheritance
 
-[`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`EmptyNode`](./EmptyNode)
+[`ReferenceAttribute`](./ReferenceAttribute), [`TargetAttribute`](./TargetAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

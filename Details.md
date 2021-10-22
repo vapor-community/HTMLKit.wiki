@@ -3,12 +3,12 @@
 The `<details>`element
 
 ``` swift
-public struct Details: ContentNode 
+public struct Details: ContentNode, OpenAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`OpenAttribute`](./OpenAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

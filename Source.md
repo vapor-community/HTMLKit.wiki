@@ -3,12 +3,12 @@
 The `<source />`element
 
 ``` swift
-public struct Source: EmptyNode 
+public struct Source: EmptyNode, TypeAttribute, SourceAttribute, SizesAttribute, MediaAttribute, WidthAttribute, HeightAttribute 
 ```
 
 ## Inheritance
 
-[`EmptyNode`](./EmptyNode)
+[`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

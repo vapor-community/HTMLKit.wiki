@@ -3,12 +3,12 @@
 The `<ol>`element
 
 ``` swift
-public struct OrderedList: ContentNode 
+public struct OrderedList: ContentNode, ReversedAttribute, StartAttribute, TypeAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`TypeAttribute`](./TypeAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

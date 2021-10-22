@@ -3,12 +3,12 @@
 The `<dialog>`element
 
 ``` swift
-public struct Dialog: ContentNode 
+public struct Dialog: ContentNode, OpenAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`OpenAttribute`](./OpenAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

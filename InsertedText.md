@@ -3,12 +3,12 @@
 The `<ins>`element
 
 ``` swift
-public struct InsertedText: ContentNode 
+public struct InsertedText: ContentNode, CiteAttribute, DateTimeAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`CiteAttribute`](./CiteAttribute), [`DateTimeAttribute`](./DateTimeAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

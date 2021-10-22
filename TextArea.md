@@ -3,12 +3,12 @@
 The `<textarea>`element
 
 ``` swift
-public struct TextArea: ContentNode, NameableAttribute, PlaceholderAttribute, RequiredAttribute 
+public struct TextArea: ContentNode, AutoCompleteAttribute, ColumnsAttribute, DisabledAttribute, FormAttribute, MaximumLengthAttribute, MinimumLengthAttribute, NameAttribute, PlaceholderAttribute, ReadyOnlyAttribute, RequiredAttribute, RowsAttribute, WrapAttribute 
 ```
 
 ## Inheritance
 
-[`RequiredAttribute`](./RequiredAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`NameableAttribute`](./NameableAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`AutoCompleteAttribute`](./AutoCompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Nested Type Aliases
 

@@ -3,12 +3,12 @@
 The `<label>`element
 
 ``` swift
-public struct Label: ContentNode, FormInputCompanionAttributes 
+public struct Label: ContentNode, ForAttribute 
 ```
 
 ## Inheritance
 
-[`FormInputCompanionAttributes`](./FormInputCompanionAttributes), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`ForAttribute`](./ForAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

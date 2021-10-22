@@ -3,12 +3,12 @@
 The `<thead>`element
 
 ``` swift
-public struct TableHead: ContentNode, SizableAttribute 
+public struct TableHead: ContentNode, WidthAttribute, HeightAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`ContentNode`](./ContentNode)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

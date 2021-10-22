@@ -3,12 +3,12 @@
 The `<link />`element
 
 ``` swift
-public struct Link: EmptyNode, TypableAttribute, HyperlinkReferenceAttribute, RelationshipAttribute 
+public struct Link: EmptyNode, ReferenceAttribute, ReferenceLanguageAttribute, MediaAttribute, ReferrerPolicyAttribute, RelationshipAttribute, SizesAttribute, TypeAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`HyperlinkReferenceAttribute`](./HyperlinkReferenceAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`EmptyNode`](./EmptyNode)
+[`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

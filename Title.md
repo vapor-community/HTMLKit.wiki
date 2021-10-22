@@ -1,28 +1,16 @@
 # Title
 
-The component ist for
+The `<title>`element
 
 ``` swift
-public struct Title: HTMLComponent, AttributeNode, LocalizableNode 
+public struct Title: ContentNode 
 ```
 
 ## Inheritance
 
-`HTMLComponent`, [`LocalizableNode`](./LocalizableNode), [`AttributeNode`](./AttributeNode)
+[`ContentNode`](./ContentNode)
 
 ## Initializers
-
-### `init(_:)`
-
-``` swift
-public init(_ localizedKey: String) 
-```
-
-### `init(_:with:)`
-
-``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
 
 ### `init(builder:)`
 
@@ -30,36 +18,28 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B :
 public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
+### `init(attributes:content:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+```
+
 ## Properties
+
+### `name`
+
+``` swift
+public var name: String 
+```
 
 ### `attributes`
 
 ``` swift
-public var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute] = []
 ```
 
-### `body`
+### `content`
 
 ``` swift
-public var body: HTMLContent 
-```
-
-## Methods
-
-### `useOpenGraph(metadata:)`
-
-``` swift
-public func useOpenGraph(metadata: Conditionable) -> Title 
-```
-
-### `useTwitter(metadata:)`
-
-``` swift
-public func useTwitter(metadata: Conditionable) -> Title 
-```
-
-### `copy(with:)`
-
-``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Title 
+public var content: HTMLContent
 ```

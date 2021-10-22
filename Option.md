@@ -3,12 +3,12 @@
 The `<option>`element
 
 ``` swift
-public struct Option: ContentNode, ValueableAttribute 
+public struct Option: ContentNode, DisabledAttribute, LabelAttribute, ValueAttribute 
 ```
 
 ## Inheritance
 
-[`ValueableAttribute`](./ValueableAttribute), [`ContentNode`](./ContentNode)
+[`DisabledAttribute`](./DisabledAttribute), [`LabelAttribute`](./LabelAttribute), [`ValueAttribute`](./ValueAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

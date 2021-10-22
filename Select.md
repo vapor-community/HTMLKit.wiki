@@ -3,12 +3,12 @@
 The `<select>`element
 
 ``` swift
-public struct Select: AttributeNode, NameableAttribute 
+public struct Select: AttributeNode, AutoCompleteAttribute, DisabledAttribute, FormAttribute, MultipleAttribute, NameAttribute, RequiredAttribute, SizeAttribute 
 ```
 
 ## Inheritance
 
-[`NameableAttribute`](./NameableAttribute), [`AttributeNode`](./AttributeNode)
+[`AutoCompleteAttribute`](./AutoCompleteAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`RequiredAttribute`](./RequiredAttribute), [`SizeAttribute`](./SizeAttribute), [`AttributeNode`](./AttributeNode)
 
 ## Nested Type Aliases
 

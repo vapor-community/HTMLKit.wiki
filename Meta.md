@@ -3,12 +3,12 @@
 The `<meta />`element
 
 ``` swift
-public struct Meta: EmptyNode, NameableAttribute, ContentableAttribute 
+public struct Meta: EmptyNode, ContentAttribute, NameAttribute 
 ```
 
 ## Inheritance
 
-[`NameableAttribute`](./NameableAttribute), [`ContentableAttribute`](./ContentableAttribute), [`EmptyNode`](./EmptyNode)
+[`ContentAttribute`](./ContentAttribute), [`NameAttribute`](./NameAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

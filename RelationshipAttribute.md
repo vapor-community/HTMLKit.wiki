@@ -16,14 +16,14 @@ public func relationship(_ value: RelationshipTypes) -> Self
 
 ## Requirements
 
-### relationship(\_:​)
-
-``` swift
-func relationship(_ value: RelationshipTypes) -> Self
-```
-
 ### RelationshipTypes
 
 ``` swift
 associatedtype RelationshipTypes: RawRepresentable where RelationshipTypes.RawValue == String
+```
+
+### relationship(\_:​)
+
+``` swift
+func relationship(_ value: RelationshipTypes) -> Self
 ```

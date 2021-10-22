@@ -12,22 +12,10 @@ public protocol AttributeNode: AddableAttributeNode
 
 ## Default Implementations
 
-### `pattern(regex:)`
+### `pattern(_:)`
 
 ``` swift
-public func pattern(regex: String) -> Self 
-```
-
-### `minLength(_:)`
-
-``` swift
-public func minLength(_ length: Int) -> Self 
-```
-
-### `maxLength(_:)`
-
-``` swift
-public func maxLength(_ length: Int) -> Self 
+public func pattern(_ regex: String) -> Self 
 ```
 
 ### `add(_:withSpace:)`

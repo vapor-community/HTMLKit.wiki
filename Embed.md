@@ -3,12 +3,12 @@
 The `<embed />`element
 
 ``` swift
-public struct Embed: EmptyNode, MediaSourceableAttribute, TypableAttribute, SizableAttribute 
+public struct Embed: EmptyNode, SourceAttribute, TypeAttribute, WidthAttribute, HeightAttribute 
 ```
 
 ## Inheritance
 
-[`TypableAttribute`](./TypableAttribute), [`SizableAttribute`](./SizableAttribute), [`MediaSourceableAttribute`](./MediaSourceableAttribute), [`EmptyNode`](./EmptyNode)
+[`HeightAttribute`](./HeightAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 

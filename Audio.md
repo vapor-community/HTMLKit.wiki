@@ -1,14 +1,14 @@
 # Audio
 
-The `<ins>`element
+The `<audio>`element
 
 ``` swift
-public struct Audio: ContentNode 
+public struct Audio: ContentNode, SourceAttribute, AutoPlayAttribute, LoopAttribute, MutedAttribute, ControlsAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`AutoPlayAttribute`](./AutoPlayAttribute), [`ControlsAttribute`](./ControlsAttribute), [`LoopAttribute`](./LoopAttribute), [`MutedAttribute`](./MutedAttribute), [`SourceAttribute`](./SourceAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

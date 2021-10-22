@@ -3,12 +3,12 @@
 The `<tr>`element
 
 ``` swift
-public struct TableRow: ContentNode, SizableAttribute 
+public struct TableRow: ContentNode, WidthAttribute, HeightAttribute 
 ```
 
 ## Inheritance
 
-[`SizableAttribute`](./SizableAttribute), [`ContentNode`](./ContentNode)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

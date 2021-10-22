@@ -3,12 +3,12 @@
 The `<data>`element
 
 ``` swift
-public struct Data: ContentNode 
+public struct Data: ContentNode, ValueAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`ValueAttribute`](./ValueAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

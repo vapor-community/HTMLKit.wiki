@@ -3,12 +3,12 @@
 The `<li>`element
 
 ``` swift
-public struct ListItem: ContentNode 
+public struct ListItem: ContentNode, ValueAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`ValueAttribute`](./ValueAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 

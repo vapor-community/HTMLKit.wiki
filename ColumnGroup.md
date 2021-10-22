@@ -3,12 +3,12 @@
 The `<colgroup>`element
 
 ``` swift
-public struct ColumnGroup: ContentNode 
+public struct ColumnGroup: ContentNode, SpanAttribute 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`SpanAttribute`](./SpanAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 
