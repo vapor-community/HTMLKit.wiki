@@ -3,12 +3,12 @@
 The component ist for
 
 ``` swift
-public struct Author: HTMLComponent, LocalizableNode 
+public struct Author: HTMLComponent, Localizable 
 ```
 
 ## Inheritance
 
-`HTMLComponent`, [`LocalizableNode`](./LocalizableNode)
+[`HTMLComponent`](./HTMLComponent), [`Localizable`](./Localizable)
 
 ## Initializers
 
@@ -30,7 +30,26 @@ public init(_ localizedKey: String)
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
+### `init(author:handle:)`
+
+``` swift
+public init(author: HTMLContent, handle: TemplateValue<String?>) 
+```
+
 ## Properties
+
+### `author`
+
+``` swift
+public var author: HTMLContent
+```
+
+### `twitterHandle`
+
+``` swift
+@TemplateValue(String?.self)
+    public var twitterHandle
+```
 
 ### `body`
 

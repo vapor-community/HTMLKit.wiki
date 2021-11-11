@@ -1,5 +1,7 @@
 # HTMLPage
 
+The protocol defines
+
 ``` swift
 public protocol HTMLPage: HTMLContent 
 ```

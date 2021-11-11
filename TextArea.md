@@ -8,40 +8,20 @@ public struct TextArea: ContentNode, AutoCompleteAttribute, ColumnsAttribute, Di
 
 ## Inheritance
 
-[`AutoCompleteAttribute`](./AutoCompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
-
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
+[`AutoCompleteAttribute`](./AutoCompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`ContentNode`](./ContentNode)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(content: () -> String) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
-```
-
-### `init(_:)`
-
-``` swift
-public init(_ localizedKey: String) 
-```
-
-### `init(_:with:)`
-
-``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
+public init(attributes: [HTMLAttribute] = [], content: String = "") 
 ```
 
 ## Properties
@@ -61,19 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTMLContent
-```
-
-## Methods
-
-### `row(_:)`
-
-``` swift
-public func row(_ rows: Int) -> TextArea 
-```
-
-### `readOnly()`
-
-``` swift
-public func readOnly() -> TextArea 
+public var content: String
 ```

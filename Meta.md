@@ -3,12 +3,12 @@
 The `<meta />`element
 
 ``` swift
-public struct Meta: EmptyNode, ContentAttribute, NameAttribute 
+public struct Meta: EmptyNode, ContentAttribute, NameAttribute, PropertyAttribute 
 ```
 
 ## Inheritance
 
-[`ContentAttribute`](./ContentAttribute), [`NameAttribute`](./NameAttribute), [`EmptyNode`](./EmptyNode)
+[`ContentAttribute`](./ContentAttribute), [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`EmptyNode`](./EmptyNode)
 
 ## Initializers
 
@@ -30,12 +30,4 @@ public var name: String
 
 ``` swift
 public var attributes: [HTMLAttribute]
-```
-
-## Methods
-
-### `property(_:)`
-
-``` swift
-public func property(_ property: String) -> Meta 
 ```

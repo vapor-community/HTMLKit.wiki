@@ -1,8 +1,9 @@
 # HTMLBuilder
 
+The builder is for
+
 ``` swift
-@_functionBuilder
-public class HTMLBuilder 
+@resultBuilder public class HTMLBuilder 
 ```
 
 ## Methods

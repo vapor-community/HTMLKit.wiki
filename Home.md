@@ -2,7 +2,8 @@
 
   - [IF.Condition](./IF_Condition):
     One condition in the if
-  - [HTMLBuilder](./HTMLBuilder)
+  - [HTMLBuilder](./HTMLBuilder):
+    The builder is for
   - [HTMLRenderer](./HTMLRenderer):
     A struct containing the different formulas for the different views.
   - [HTMLRenderer.ContextManager](./HTMLRenderer_ContextManager):
@@ -11,14 +12,13 @@
   - [HTMLRenderer.Formula](./HTMLRenderer_Formula):
     A formula for a view
     This contains the different parts to pice to gether, in order to increase the performance
-  - [HTMLContext](./HTMLContext)
-  - [ContextVariable](./ContextVariable)
-  - [TemplateValueMapping](./TemplateValueMapping)
+  - [HTMLContext](./HTMLContext):
+    The class is for
+  - [TemplateValueMapping](./TemplateValueMapping):
+    The class is for
+  - [ContextVariable](./ContextVariable):
+    The class is for
   - [Viewport.WidthMode](./Viewport_WidthMode)
-  - [Link.RelationshipTypes](./Link_RelationshipTypes)
-  - [Meta.NameType](./Meta_NameType)
-  - [Anchor.RelationshipTypes](./Anchor_RelationshipTypes)
-  - [Input.Types](./Input_Types)
   - [NameType](./NameType):
     The type is for
   - [ButtonType](./ButtonType):
@@ -53,13 +53,14 @@
     The type is for
   - [DocumentType](./DocumentType):
     The type is for
+  - [OpenGraphType](./OpenGraphType):
+    The type is for
   - [EscapingOption](./EscapingOption):
-    The different escaping options for a variable
-  - [HTMLAttribute.Method](./HTMLAttribute_Method)
-  - [Document.Types](./Document_Types)
+    The enum is for
   - [HTMLRenderer.Errors](./HTMLRenderer_Errors):
     The different Errors that can happen when rendering or pre-rendering a template
-  - [TemplateValue](./TemplateValue)
+  - [TemplateValue](./TemplateValue):
+    The enum is for
   - [MetaTitle](./MetaTitle):
     The component ist for
   - [Stylesheet](./Stylesheet):
@@ -72,6 +73,10 @@
     The component ist for
   - [Author](./Author):
     The component ist for
+  - [Comment](./Comment):
+    The `<!--` element represents a comment.
+  - [Document](./Document):
+    The `<!DOCTYPE>` element represents a comment.
   - [Head](./Head):
     The `<head>`element
   - [Title](./Title):
@@ -307,31 +312,38 @@
     A condition that evaluates a greater then expression between a variable and a constant value
   - [Between](./Between):
     A condition that evaluates a greater then expression between a variable and a constant value
-  - [NullableEqual](./NullableEqual)
+  - [NullableEqual](./NullableEqual):
+    The struct is for
   - [NullableNotEqual](./NullableNotEqual):
     A condition that evaluates an not equal expression between a variable and a constant value
   - [NullableLessThen](./NullableLessThen):
     A condition that evaluates a less then expression between a variable and a constant value
   - [NullableGreaterThen](./NullableGreaterThen):
     A condition that evaluates a greater then expression between a variable and a constant value
-  - [AndCondition](./AndCondition)
-  - [OrCondition](./OrCondition)
+  - [AndCondition](./AndCondition):
+    The struct is for
+  - [OrCondition](./OrCondition):
+    The struct is for
   - [NotNullCondition](./NotNullCondition):
     A condition that evaluates a greater then expression between a variable and a constant value
   - [NotNullConditionGeneral](./NotNullConditionGeneral):
     A condition that evaluates a greater then expression between a variable and a constant value
   - [IsNullConditionGeneral](./IsNullConditionGeneral):
     A condition that evaluates a greater then expression between a variable and a constant value
-  - [InCollectionCondition](./InCollectionCondition)
-  - [InCollectionConditionOptional](./InCollectionConditionOptional)
+  - [InCollectionCondition](./InCollectionCondition):
+    The struct is for
+  - [InCollectionConditionOptional](./InCollectionConditionOptional):
+    The struct is for
   - [IsNullCondition](./IsNullCondition):
     A condition that evaluates a greater then expression between a variable and a constant value
+  - [EnvironmentModifier](./EnvironmentModifier):
+    The modifier is for
+  - [NoData](./NoData):
+    The struct ist for
+  - [Localized](./Localized):
+    The struct ist for
   - [HTMLAttribute](./HTMLAttribute):
-    An attribute on a node
-  - [Document](./Document)
-  - [NoData](./NoData)
-  - [Localized](./Localized)
-  - [EnvironmentModifier](./EnvironmentModifier)
+    The struct is for
 
 # Protocols
 
@@ -473,22 +485,31 @@
     The protocol provides
   - [WrapAttribute](./WrapAttribute):
     The protocol provides
-  - [Conditionable](./Conditionable):
-    A protocol that makes a struct to a condition that can be used in an if
-  - [HTMLContent](./HTMLContent)
-  - [HTMLRenderable](./HTMLRenderable):
-    A protocol that handles and renders HTMLKit templates
-  - [LocalizableNode](./LocalizableNode)
+  - [PropertyAttribute](./PropertyAttribute)
+  - [HTMLTemplate](./HTMLTemplate):
+    The protocol defines
+  - [HTMLPage](./HTMLPage):
+    The protocol defines
+  - [HTMLComponent](./HTMLComponent):
+    The protocol defines
+  - [HTMLContent](./HTMLContent):
+    The protocol defines
+  - [HTMLNode](./HTMLNode):
+    The protocol defines
   - [ContentNode](./ContentNode):
     The node is for
   - [EmptyNode](./EmptyNode):
     The node is for
-  - [AttributeNode](./AttributeNode):
+  - [CommentNode](./CommentNode):
     The node is for
-  - [AddableAttributeNode](./AddableAttributeNode):
+  - [DocumentNode](./DocumentNode):
     The node is for
-  - [HTMLPage](./HTMLPage)
-  - [HTMLTemplate](./HTMLTemplate)
+  - [Conditionable](./Conditionable):
+    The protocol defines
+  - [Localizable](./Localizable):
+    The protocol defines
+  - [Renderable](./Renderable):
+    The protocols defines
 
 # Global Typealiases
 
@@ -543,7 +564,6 @@
   - [Td](./Td)
   - [Th](./Th)
   - [Optgroup](./Optgroup)
-  - [HTMLComponent](./HTMLComponent)
 
 # Extensions
 

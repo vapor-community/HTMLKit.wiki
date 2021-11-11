@@ -1,5 +1,7 @@
 # OrCondition
 
+The struct is for
+
 ``` swift
 public struct OrCondition: Conditionable 
 ```

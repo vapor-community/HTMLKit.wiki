@@ -1,5 +1,7 @@
 # HTMLTemplate
 
+The protocol defines
+
 ``` swift
 public protocol HTMLTemplate: HTMLContent 
 ```

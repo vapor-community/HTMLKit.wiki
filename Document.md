@@ -1,39 +1,27 @@
 # Document
 
+The `<!DOCTYPE>` element represents a comment.
+
 ``` swift
-public struct Document: HTMLPage, AttributeNode 
+public struct Document: DocumentNode 
 ```
 
 ## Inheritance
 
-[`AttributeNode`](./AttributeNode), [`HTMLPage`](./HTMLPage)
+[`DocumentNode`](./DocumentNode)
 
 ## Initializers
 
-### `init(type:content:)`
+### `init(type:)`
 
 ``` swift
-public init(type: Types, @HTMLBuilder content: () -> HTMLContent) 
+public init(type: DocumentType) 
 ```
 
 ## Properties
 
-### `attributes`
+### `content`
 
 ``` swift
-public var attributes: [HTMLAttribute]
-```
-
-### `body`
-
-``` swift
-public var body: HTMLContent 
-```
-
-## Methods
-
-### `copy(with:)`
-
-``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Document 
+public var content: String
 ```

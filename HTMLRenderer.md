@@ -3,7 +3,7 @@
 A struct containing the different formulas for the different views.
 
 ``` swift
-public class HTMLRenderer: HTMLRenderable 
+public class HTMLRenderer: Renderable 
 ```
 
 ``` 
@@ -13,7 +13,7 @@ try renderer.render(WelcomeView.self)               // Renders the formula
 
 ## Inheritance
 
-[`HTMLRenderable`](./HTMLRenderable)
+[`Renderable`](./Renderable)
 
 ## Initializers
 
@@ -97,9 +97,6 @@ If the pre-rendering process fails for some reason
 
 ### `registerLocalization(atPath:defaultLocale:)`
 
-/        guard formula.localePath \!= nil else {
-/            throw Localize\<T, NoContext\>.Errors.missingLocalePath
-/        }
 Registers a localization directory to the renderer
 
 ``` swift
@@ -107,8 +104,8 @@ public func registerLocalization(atPath path: String = "Resources/Localization",
 ```
 
 ``` 
- try renderer.registerLocalization() // Using default values
- try renderer.registerLocalization(atPath: "Localization", defaultLocale: "nb")
+try renderer.registerLocalization() // Using default values
+try renderer.registerLocalization(atPath: "Localization", defaultLocale: "nb")
 ```
 
 #### Parameters

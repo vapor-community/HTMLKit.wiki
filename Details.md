@@ -12,10 +12,10 @@ public struct Details: ContentNode, OpenAttribute
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

@@ -3,20 +3,14 @@
 The node is for
 
 ``` swift
-public protocol EmptyNode: AttributeNode 
+public protocol EmptyNode: HTMLNode 
 ```
 
 ## Inheritance
 
-[`AttributeNode`](./AttributeNode)
+[`HTMLNode`](./HTMLNode)
 
 ## Default Implementations
-
-### `copy(with:)`
-
-``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Self 
-```
 
 ### `prerender(_:)`
 
@@ -30,13 +24,13 @@ public func prerender(_ formula: HTMLRenderer.Formula) throws
 public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
 ```
 
-## Requirements
-
-### name
+### `copy(with:)`
 
 ``` swift
-var name: String 
+public func copy(with attributes: [HTMLAttribute]) -> Self 
 ```
+
+## Requirements
 
 ### init(attributes:​)
 

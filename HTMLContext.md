@@ -1,14 +1,14 @@
 # HTMLContext
 
+The class is for
+
 ``` swift
-@propertyWrapper
-@dynamicMemberLookup
-public class HTMLContext<Value> 
+@propertyWrapper @dynamicMemberLookup public class HTMLContext<Value> 
 ```
 
 ## Inheritance
 
-[`Conditionable`](./Conditionable), [`HTMLContent`](./HTMLContent)
+[`HTMLContent`](./HTMLContent), [`Conditionable`](./Conditionable)
 
 ## Initializers
 

@@ -8,14 +8,14 @@ public struct HeaderCell: ContentNode, ColumnSpanAttribute, RowSpanAttribute, He
 
 ## Inheritance
 
-[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

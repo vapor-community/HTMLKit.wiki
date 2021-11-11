@@ -10,20 +10,12 @@ public struct Fieldset: ContentNode, DisabledAttribute, FormAttribute, NameAttri
 
 [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`NameAttribute`](./NameAttribute), [`ContentNode`](./ContentNode)
 
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
-
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

@@ -8,14 +8,14 @@ public struct Heading5: ContentNode
 
 ## Inheritance
 
-[`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

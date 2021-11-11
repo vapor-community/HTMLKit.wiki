@@ -10,26 +10,12 @@ public struct Form: ContentNode, ActionAttribute, AutoCompleteAttribute, Encodin
 
 [`ActionAttribute`](./ActionAttribute), [`AutoCompleteAttribute`](./AutoCompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), [`MethodAttribute`](./MethodAttribute), [`NameAttribute`](./NameAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`ContentNode`](./ContentNode)
 
-## Nested Type Aliases
-
-### `RelationshipTypes`
-
-``` swift
-public typealias RelationshipTypes = RelationshipType
-```
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
-
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

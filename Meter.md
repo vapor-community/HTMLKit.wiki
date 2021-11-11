@@ -12,10 +12,10 @@ public struct Meter: ContentNode, ValueAttribute, MinimumValueAttribute, Maximum
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

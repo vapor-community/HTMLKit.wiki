@@ -1,13 +1,9 @@
 # HTMLAttribute
 
-An attribute on a node
+The struct is for
 
 ``` swift
 public struct HTMLAttribute 
-```
-
-``` 
-HTMLAttributeNode.class("text-dark") // <... class="text-dark"/>
 ```
 
 ## Inheritance
@@ -26,23 +22,17 @@ public init(attribute: String, value: HTMLContent?, isIncluded: Conditionable = 
 
 ### `attribute`
 
-The attribute to set
-
 ``` swift
 public let attribute: String
 ```
 
 ### `value`
 
-The value of the attribute
-
 ``` swift
 public let value: HTMLContent?
 ```
 
 ### `isIncluded`
-
-A condition that evaluates if an attributes should be rendered
 
 ``` swift
 public let isIncluded: Conditionable

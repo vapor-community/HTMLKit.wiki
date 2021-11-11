@@ -12,10 +12,10 @@ public struct Script: ContentNode, AsyncAttribute, ReferrerPolicyAttribute, Sour
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

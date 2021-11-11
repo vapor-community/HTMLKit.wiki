@@ -10,20 +10,12 @@ public struct InlineFrame: ContentNode, SourceAttribute, NameAttribute, WidthAtt
 
 [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode)
 
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
-
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

@@ -12,16 +12,16 @@ public struct Option: ContentNode, DisabledAttribute, LabelAttribute, ValueAttri
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(content: () -> String) 
 ```
 
 ### `init(attributes:content:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public init(attributes: [HTMLAttribute] = [], content: String = "") 
 ```
 
 ## Properties
@@ -41,13 +41,5 @@ public var attributes: [HTMLAttribute] = []
 ### `content`
 
 ``` swift
-public var content: HTMLContent
-```
-
-## Methods
-
-### `isSelected(_:)`
-
-``` swift
-public func isSelected(_ condition: Conditionable) -> Option 
+public var content: String
 ```

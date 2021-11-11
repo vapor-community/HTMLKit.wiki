@@ -174,6 +174,12 @@ case chamorro = "ch"
 case chechen = "ce"
 ```
 
+### `nyanja`
+
+``` swift
+case chichewa, chewa, nyanja  = "ny"
+```
+
 ### `chichewa`
 
 ``` swift
@@ -181,12 +187,6 @@ case chichewa, chewa, nyanja  = "ny"
 ```
 
 ### `chewa`
-
-``` swift
-case chichewa, chewa, nyanja  = "ny"
-```
-
-### `nyanja`
 
 ``` swift
 case chichewa, chewa, nyanja  = "ny"
@@ -240,12 +240,6 @@ case czech = "cs"
 case danish = "da"
 ```
 
-### `maldivian`
-
-``` swift
-case divehi, dhivehi, maldivian = "dv"
-```
-
 ### `dhivehi`
 
 ``` swift
@@ -253,6 +247,12 @@ case divehi, dhivehi, maldivian = "dv"
 ```
 
 ### `divehi`
+
+``` swift
+case divehi, dhivehi, maldivian = "dv"
+```
+
+### `maldivian`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
@@ -324,7 +324,7 @@ case french = "fr"
 case fula, fulah, pulaar, pular = "ff"
 ```
 
-### `pular`
+### `fulah`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -336,7 +336,7 @@ case fula, fulah, pulaar, pular = "ff"
 case fula, fulah, pulaar, pular = "ff"
 ```
 
-### `fulah`
+### `pular`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -504,13 +504,13 @@ case japanese = "ja"
 case javanese = "jv"
 ```
 
-### `greenlandic`
+### `kalaallisut`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
 ```
 
-### `kalaallisut`
+### `greenlandic`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
@@ -762,13 +762,13 @@ case norwegianBokmål = "nb"
 case norwegianNynorsk = "nn"
 ```
 
-### `nuosu`
+### `sichuanYi`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
 ```
 
-### `sichuanYi`
+### `nuosu`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
@@ -786,13 +786,13 @@ case occitan = "oc"
 case ojibwe = "oj"
 ```
 
-### `oldChurchSlavonic`
+### `oldBulgarian`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
 ```
 
-### `oldBulgarian`
+### `oldChurchSlavonic`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
@@ -996,13 +996,13 @@ case swahili = "sw"
 case swati, siswati, swazi = "ss"
 ```
 
-### `swazi`
+### `siswati`
 
 ``` swift
 case swati, siswati, swazi = "ss"
 ```
 
-### `siswati`
+### `swazi`
 
 ``` swift
 case swati, siswati, swazi = "ss"

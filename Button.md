@@ -8,22 +8,14 @@ public struct Button: ContentNode, DisabledAttribute, FormAttribute, FormActionA
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
-
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
+[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
@@ -62,12 +54,4 @@ public var attributes: [HTMLAttribute] = []
 
 ``` swift
 public var content: HTMLContent
-```
-
-## Methods
-
-### `type(_:)`
-
-``` swift
-public func type(_ type: ButtonType) -> Button 
 ```

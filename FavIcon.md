@@ -8,7 +8,7 @@ public struct FavIcon: HTMLComponent
 
 ## Inheritance
 
-`HTMLComponent`
+[`HTMLComponent`](./HTMLComponent)
 
 ## Initializers
 
@@ -25,6 +25,12 @@ public init(url: TemplateValue<String>)
 ```
 
 ## Properties
+
+### `url`
+
+``` swift
+public let url: TemplateValue<String>
+```
 
 ### `body`
 

@@ -6,6 +6,14 @@ The protocol provides
 public protocol PatternAttribute 
 ```
 
+## Default Implementations
+
+### `pattern(_:)`
+
+``` swift
+public func pattern(_ regex: String) -> Self 
+```
+
 ## Requirements
 
 ### pattern(\_:​)

@@ -8,14 +8,14 @@ public struct Anchor: ContentNode, DownloadAttribute, ReferenceAttribute, Refere
 
 ## Inheritance
 
-[`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`
@@ -54,12 +54,4 @@ public var attributes: [HTMLAttribute] = []
 
 ``` swift
 public var content: HTMLContent
-```
-
-## Methods
-
-### `mail(to:)`
-
-``` swift
-public func mail(to email: String) -> Anchor 
 ```

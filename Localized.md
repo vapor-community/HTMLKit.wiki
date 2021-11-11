@@ -1,5 +1,7 @@
 # Localized
 
+The struct ist for
+
 ``` swift
 public struct Localized<B>: HTMLContent where B: Encodable 
 ```

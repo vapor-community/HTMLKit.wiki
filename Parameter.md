@@ -10,14 +10,6 @@ public struct Parameter: EmptyNode, NameAttribute, ValueAttribute
 
 [`NameAttribute`](./NameAttribute), [`ValueAttribute`](./ValueAttribute), [`EmptyNode`](./EmptyNode)
 
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
-
 ## Initializers
 
 ### `init(attributes:)`

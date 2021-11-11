@@ -1,43 +1,99 @@
 # HTMLNode
 
+The protocol defines
+
 ``` swift
-public struct HTMLNode: ContentNode 
+public protocol HTMLNode: HTMLContent, GlobalAttributes 
 ```
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`GlobalAttributes`](./GlobalAttributes), [`HTMLContent`](./HTMLContent)
 
-## Initializers
+## Default Implementations
 
-### `init(builder:)`
+### `add(_:withSpace:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public func add(_ attribute: HTMLAttribute, withSpace: Bool = true) -> Self 
 ```
 
-### `init(attributes:content:)`
+### `add(attributes:withSpace:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public func add(attributes: [HTMLAttribute], withSpace: Bool = true) -> Self 
 ```
 
-## Properties
-
-### `name`
+### `value(of:)`
 
 ``` swift
-public var name: String 
+public func value(of attribute: String) -> HTMLContent? 
 ```
 
-### `attributes`
+### `modify(if:modifyer:)`
 
 ``` swift
-public var attributes: [HTMLAttribute] = []
+public func modify(if condition: Conditionable, modifyer: (Self) -> Self) -> Self 
 ```
 
-### `content`
+### `modify(unwrap:modifyer:)`
 
 ``` swift
-public var content: HTMLContent
+public func modify<Value>(unwrap value: TemplateValue<Value?>, modifyer: (TemplateValue<Value>, Self) -> Self) -> Self 
+```
+
+### `wrapAttributes(with:)`
+
+``` swift
+public func wrapAttributes(with condition: Conditionable) -> [HTMLAttribute] 
+```
+
+## Requirements
+
+### name
+
+``` swift
+var name: String 
+```
+
+### attributes
+
+``` swift
+var attributes: [HTMLAttribute] 
+```
+
+### add(\_:​withSpace:​)
+
+``` swift
+func add(_ attribute: HTMLAttribute, withSpace: Bool) -> Self
+```
+
+### add(attributes:​withSpace:​)
+
+``` swift
+func add(attributes: [HTMLAttribute], withSpace: Bool) -> Self
+```
+
+### value(of:​)
+
+``` swift
+func value(of attribute: String) -> HTMLContent?
+```
+
+### copy(with:​)
+
+``` swift
+func copy(with attributes: [HTMLAttribute]) -> Self
+```
+
+### modify(if:​modifyer:​)
+
+``` swift
+func modify(if condition: Conditionable, modifyer: (Self) -> Self) -> Self
+```
+
+### wrapAttributes(with:​)
+
+``` swift
+func wrapAttributes(with condition: Conditionable) -> [HTMLAttribute]
 ```

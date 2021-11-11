@@ -11,19 +11,13 @@ public protocol RelationshipAttribute
 ### `relationship(_:)`
 
 ``` swift
-public func relationship(_ value: RelationshipTypes) -> Self 
+public func relationship(_ value: RelationshipType) -> Self 
 ```
 
 ## Requirements
 
-### RelationshipTypes
-
-``` swift
-associatedtype RelationshipTypes: RawRepresentable where RelationshipTypes.RawValue == String
-```
-
 ### relationship(\_:​)
 
 ``` swift
-func relationship(_ value: RelationshipTypes) -> Self
+func relationship(_ value: RelationshipType) -> Self
 ```

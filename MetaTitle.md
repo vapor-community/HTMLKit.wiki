@@ -3,12 +3,12 @@
 The component ist for
 
 ``` swift
-public struct MetaTitle: HTMLComponent, AttributeNode, LocalizableNode 
+public struct MetaTitle: HTMLComponent, Localizable 
 ```
 
 ## Inheritance
 
-[`LocalizableNode`](./LocalizableNode), [`AttributeNode`](./AttributeNode), `HTMLComponent`
+[`HTMLComponent`](./HTMLComponent), [`Localizable`](./Localizable)
 
 ## Initializers
 
@@ -30,12 +30,36 @@ public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B :
 public init(@HTMLBuilder builder: () -> HTMLContent) 
 ```
 
+### `init(attributes:content:useOpenGraphMetadata:useTwitterMetadata:)`
+
+``` swift
+public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "", useOpenGraphMetadata: Conditionable = true, useTwitterMetadata: Conditionable = true) 
+```
+
 ## Properties
+
+### `content`
+
+``` swift
+public let content: HTMLContent
+```
 
 ### `attributes`
 
 ``` swift
 public var attributes: [HTMLAttribute]
+```
+
+### `useOpenGraphMetadata`
+
+``` swift
+public let useOpenGraphMetadata: Conditionable
+```
+
+### `useTwitterMetadata`
+
+``` swift
+public let useTwitterMetadata: Conditionable
 ```
 
 ### `body`

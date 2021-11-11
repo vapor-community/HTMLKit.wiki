@@ -1,5 +1,7 @@
 # InCollectionCondition
 
+The struct is for
+
 ``` swift
 public struct InCollectionCondition<Value>: Conditionable where Value: Equatable 
 ```

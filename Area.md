@@ -10,20 +10,12 @@ public struct Area: ContentNode, AlternativeAttribute, CoordinatesAttribute, Sha
 
 [`AlternativeAttribute`](./AlternativeAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`TargetAttribute`](./TargetAttribute), [`ContentNode`](./ContentNode)
 
-## Nested Type Aliases
-
-### `RelationshipTypes`
-
-``` swift
-public typealias RelationshipTypes = RelationshipType
-```
-
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

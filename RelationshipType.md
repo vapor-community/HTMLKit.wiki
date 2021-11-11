@@ -131,3 +131,9 @@ case appleTouchIcon = "apple-touch-icon"
 ``` swift
 case appleTouchStartupImage = "apple-touch-startup-image"
 ```
+
+### `shortcutIcon`
+
+``` swift
+case shortcutIcon = "shortcut icon"
+```

@@ -1,9 +1,9 @@
 # TemplateValue
 
+The enum is for
+
 ``` swift
-@propertyWrapper
-@dynamicMemberLookup
-public enum TemplateValue<Value> 
+@propertyWrapper @dynamicMemberLookup public enum TemplateValue<Value> 
 ```
 
 ## Inheritance

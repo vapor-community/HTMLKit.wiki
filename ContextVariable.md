@@ -1,8 +1,9 @@
 # ContextVariable
 
+The class is for
+
 ``` swift
-@dynamicMemberLookup
-public class ContextVariable<Root, Value> 
+@dynamicMemberLookup public class ContextVariable<Root, Value> 
 ```
 
 ## Methods

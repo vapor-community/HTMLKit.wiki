@@ -18,18 +18,6 @@ public struct Image: EmptyNode, AlternativeAttribute, SourceAttribute, SizesAttr
 public init(attributes: [HTMLAttribute] = []) 
 ```
 
-### `init(source:)`
-
-``` swift
-public init(source: String) 
-```
-
-### `init(source:)`
-
-``` swift
-public init(source: TemplateValue<String>) 
-```
-
 ## Properties
 
 ### `name`
@@ -42,12 +30,4 @@ public var name: String
 
 ``` swift
 public var attributes: [HTMLAttribute]
-```
-
-## Methods
-
-### `alt(_:)`
-
-``` swift
-public func alt(_ text: HTMLContent) -> Image 
 ```

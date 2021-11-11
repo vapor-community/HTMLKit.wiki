@@ -8,14 +8,14 @@ public struct Label: ContentNode, ForAttribute
 
 ## Inheritance
 
-[`ForAttribute`](./ForAttribute), [`LocalizableNode`](./LocalizableNode), [`ContentNode`](./ContentNode)
+[`ForAttribute`](./ForAttribute), [`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
 
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

@@ -1,5 +1,7 @@
 # AndCondition
 
+The struct is for
+
 ``` swift
 public struct AndCondition: Conditionable 
 ```

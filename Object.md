@@ -10,20 +10,12 @@ public struct Object: ContentNode, DataAttribute, TypeAttribute, NameAttribute, 
 
 [`DataAttribute`](./DataAttribute), [`FormAttribute`](./FormAttribute), [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode)
 
-## Nested Type Aliases
-
-### `NameType`
-
-``` swift
-public typealias NameType = String
-```
-
 ## Initializers
 
-### `init(builder:)`
+### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
+public init(@HTMLBuilder content: () -> HTMLContent) 
 ```
 
 ### `init(attributes:content:)`

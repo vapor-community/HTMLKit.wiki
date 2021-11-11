@@ -1,5 +1,7 @@
 # NullableEqual
 
+The struct is for
+
 ``` swift
 public struct NullableEqual<Value>: Conditionable where Value: Equatable 
 ```

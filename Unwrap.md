@@ -6,7 +6,7 @@ public struct Unwrap: HTMLComponent
 
 ## Inheritance
 
-`HTMLComponent`
+[`HTMLComponent`](./HTMLComponent)
 
 ## Initializers
 
