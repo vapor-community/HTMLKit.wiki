@@ -1,22 +1,26 @@
 # MutedAttribute
 
-The protocol provides
+The protocol provides the element with the muted handler.
 
 ``` swift
-public protocol MutedAttribute 
+public protocol MutedAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `muted()`
+# References:
 
-``` swift
-public func muted() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-media-muted
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### muted()
+
+The func adds
 
 ``` swift
 func muted() -> Self

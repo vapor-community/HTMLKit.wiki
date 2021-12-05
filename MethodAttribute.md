@@ -1,23 +1,27 @@
 # MethodAttribute
 
-The protocol provides
+The protocol provides the element with the method handler.
 
 ``` swift
-public protocol MethodAttribute 
+public protocol MethodAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `method(_:)`
+# References:
 
-``` swift
-public func method(_ method: MethodType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-fs-method
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### method(\_:​)
 
+The func adds
+
 ``` swift
-func method(_ method: MethodType) -> Self
+func method(_ type: Method) -> Self
 ```

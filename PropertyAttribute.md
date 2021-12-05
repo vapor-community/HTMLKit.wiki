@@ -1,21 +1,27 @@
 # PropertyAttribute
 
-``` swift
-public protocol PropertyAttribute 
-```
-
-## Default Implementations
-
-### `property(_:)`
+The protocol provides the element with the property handler.
 
 ``` swift
-public func property(_ type: OpenGraphType) -> Self 
+public protocol PropertyAttribute: AnyAttribute 
 ```
+
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#attr-ol-reversed
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### property(\_:​)
 
+The func adds
+
 ``` swift
-func property(_ type: OpenGraphType) -> Self
+func property(_ type: Graphs) -> Self
 ```

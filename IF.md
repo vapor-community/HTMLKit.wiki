@@ -1,25 +1,38 @@
 # IF
 
-A struct making it possible to have a if in the template
+The file contains basic statements.
 
 ``` swift
 public struct IF 
 ```
 
-``` 
-runtimeIf(\.name == "Name", view: ...)
-```
+# Description:
+
+# Note:
+
+If you about to add something to the file, stick to the official documentation to keep the code consistent.
+
+# Authors:
+
+Mats Moll: https://github.com/matsmoll
+Mattes Mohr: https://github.com/mattesmohr
+
+# Description:
+
+The statement is for
+
+# References:
 
 ## Inheritance
 
-[`HTMLContent`](./HTMLContent)
+[`AnyContent`](./AnyContent)
 
 ## Initializers
 
 ### `init(_:content:)`
 
 ``` swift
-public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTMLContent) 
+public init(_ condition: Conditionable, @ContentBuilder<AnyContent> content: () -> AnyContent) 
 ```
 
 ## Properties
@@ -27,7 +40,7 @@ public init(_ condition: Conditionable, @HTMLBuilder content: () -> HTMLContent)
 ### `scripts`
 
 ``` swift
-public var scripts: HTMLContent 
+public var scripts: AnyContent 
 ```
 
 ## Methods
@@ -35,13 +48,13 @@ public var scripts: HTMLContent
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
 ### `elseIf(_:render:)`
@@ -49,7 +62,7 @@ public func prerender(_ formula: HTMLRenderer.Formula) throws
 Add an else if condition
 
 ``` swift
-public func elseIf(_ condition: Conditionable, @HTMLBuilder render: () -> HTMLContent) -> IF 
+public func elseIf(_ condition: Conditionable, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
 ```
 
 #### Parameters
@@ -66,7 +79,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<B>(isNil path: TemplateValue<B?>, @HTMLBuilder render: () -> HTMLContent) -> IF 
+public func elseIf<B>(isNil path: TemplateValue<B?>, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
 ```
 
 #### Parameters
@@ -83,7 +96,7 @@ returns a modified if statment
 Add an else if condition
 
 ``` swift
-public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @HTMLBuilder render: () -> HTMLContent) -> IF 
+public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
 ```
 
 #### Parameters
@@ -100,7 +113,7 @@ returns a modified if statment
 Add an else condition
 
 ``` swift
-public func `else`(@HTMLBuilder render: () -> HTMLContent) -> HTMLContent 
+public func `else`(@ContentBuilder<AnyContent> render: () -> AnyContent) -> AnyContent 
 ```
 
 #### Parameters

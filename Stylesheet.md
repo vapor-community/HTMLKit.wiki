@@ -1,14 +1,18 @@
 # Stylesheet
 
-The component ist for
+The component returns a link element.
 
 ``` swift
-public struct Stylesheet: HTMLComponent 
+public struct Stylesheet: Component 
 ```
+
+# Description:
+
+# References:
 
 ## Inheritance
 
-[`HTMLComponent`](./HTMLComponent)
+[`Component`](./Component)
 
 ## Initializers
 
@@ -18,23 +22,10 @@ public struct Stylesheet: HTMLComponent
 public init(url: TemplateValue<String>) 
 ```
 
-### `init(url:)`
-
-``` swift
-public init(url: String) 
-```
-
 ## Properties
-
-### `url`
-
-``` swift
-@TemplateValue(String.self)
-    public var url
-```
 
 ### `body`
 
 ``` swift
-public var body: HTMLContent 
+public var body: AnyContent 
 ```

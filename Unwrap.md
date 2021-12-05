@@ -1,19 +1,38 @@
 # Unwrap
 
+The file contains basic functions.
+
 ``` swift
-public struct Unwrap: HTMLComponent 
+public struct Unwrap: Component 
 ```
+
+# Description:
+
+# Note:
+
+If you about to add something to the file, stick to the official documentation to keep the code consistent.
+
+# Authors:
+
+Mats Moll: https://github.com/matsmoll
+Mattes Mohr: https://github.com/mattesmohr
+
+# Description:
+
+The function is for
+
+# References:
 
 ## Inheritance
 
-[`HTMLComponent`](./HTMLComponent)
+[`Component`](./Component)
 
 ## Initializers
 
 ### `init(_:content:)`
 
 ``` swift
-public init<A>(_ value: TemplateValue<A?>, @HTMLBuilder content: (TemplateValue<A>) -> HTMLContent) 
+public init<A>(_ value: TemplateValue<A?>, @ContentBuilder<AnyContent> content: (TemplateValue<A>) -> AnyContent) 
 ```
 
 ## Properties
@@ -21,7 +40,7 @@ public init<A>(_ value: TemplateValue<A?>, @HTMLBuilder content: (TemplateValue<
 ### `body`
 
 ``` swift
-public var body: HTMLContent 
+public var body: AnyContent 
 ```
 
 ## Methods
@@ -29,5 +48,5 @@ public var body: HTMLContent
 ### `` `else`(content:) ``
 
 ``` swift
-public func `else`(@HTMLBuilder content: () -> HTMLContent) -> HTMLContent 
+public func `else`(@ContentBuilder<AnyContent> content: () -> AnyContent) -> AnyContent 
 ```

@@ -1,22 +1,26 @@
 # DisabledAttribute
 
-The protocol provides
+The protocol provides the element with the disabled handler.
 
 ``` swift
-public protocol DisabledAttribute 
+public protocol DisabledAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `disabled()`
+# References:
 
-``` swift
-public func disabled() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-fe-disabled
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### disabled()
+
+The handler disables the element.
 
 ``` swift
 func disabled() -> Self

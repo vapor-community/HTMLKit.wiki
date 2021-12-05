@@ -1,22 +1,26 @@
 # ColumnSpanAttribute
 
-The protocol provides
+The protocol provides the element with the columnspan handler.
 
 ``` swift
-public protocol ColumnSpanAttribute 
+public protocol ColumnSpanAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `columnSpan(_:)`
+# References:
 
-``` swift
-public func columnSpan(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-tdth-colspan
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### columnSpan(\_:​)
+
+The func adds
 
 ``` swift
 func columnSpan(_ size: Int) -> Self

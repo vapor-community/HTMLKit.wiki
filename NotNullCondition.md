@@ -15,5 +15,5 @@ public struct NotNullCondition<Value>: Conditionable
 ### `evaluate(with:)`
 
 ``` swift
-public func evaluate<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> Bool 
+public func evaluate<T>(with manager: Renderer.ContextManager<T>) throws -> Bool 
 ```

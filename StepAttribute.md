@@ -1,22 +1,26 @@
 # StepAttribute
 
-The protocol provides
+The protocol provides the element with the step handler.
 
 ``` swift
-public protocol StepAttribute 
+public protocol StepAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `step(_:)`
+# References:
 
-``` swift
-public func step(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#the-step-attribute
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### step(\_:​)
+
+The func adds
 
 ``` swift
 func step(_ size: Int) -> Self

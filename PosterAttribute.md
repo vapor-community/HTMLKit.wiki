@@ -1,23 +1,27 @@
 # PosterAttribute
 
-The protocol provides
+The protocol provides the element with the poster handler.
 
 ``` swift
-public protocol PosterAttribute 
+public protocol PosterAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `poster(value:)`
+# References:
 
-``` swift
-public func poster(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-video-poster
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### poster(value:​)
+### poster(\_:​)
+
+The func adds
 
 ``` swift
-func poster(value: HTMLContent) -> Self
+func poster(_ value: String) -> Self
 ```

@@ -1,22 +1,26 @@
 # StartAttribute
 
-The protocol provides
+The protocol provides the element with the start handler.
 
 ``` swift
-public protocol StartAttribute 
+public protocol StartAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `start(_:)`
+# References:
 
-``` swift
-public func start(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-ol-start
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### start(\_:​)
+
+The func adds
 
 ``` swift
 func start(_ size: Int) -> Self

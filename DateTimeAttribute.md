@@ -1,23 +1,27 @@
 # DateTimeAttribute
 
-The protocol provides
+The protocol provides the element with the datetime handler.
 
 ``` swift
-public protocol DateTimeAttribute 
+public protocol DateTimeAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `dateTime(_:)`
+# References:
 
-``` swift
-public func dateTime(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#the-accesskey-attribute
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### dateTime(\_:​)
 
+The func adds
+
 ``` swift
-func dateTime(_ value: HTMLContent) -> Self
+func dateTime(_ value: String) -> Self
 ```

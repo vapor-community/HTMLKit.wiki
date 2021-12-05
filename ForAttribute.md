@@ -1,23 +1,27 @@
 # ForAttribute
 
-The protocol provides
+The protocol provides the element with the for handler.
 
 ``` swift
-public protocol ForAttribute 
+public protocol ForAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `` `for`(_:) ``
+# References:
 
-``` swift
-public func `for`(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-label-for
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### \`for\`(\_:​)
 
+The handler specifies the form control with wich the caption is be associated.
+
 ``` swift
-func `for`(_ value: HTMLContent) -> Self
+func `for`(_ value: String) -> Self
 ```

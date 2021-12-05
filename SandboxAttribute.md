@@ -1,22 +1,26 @@
 # SandboxAttribute
 
-The protocol provides
+The protocol provides the element with the sandbox handler.
 
 ``` swift
-public protocol SandboxAttribute 
+public protocol SandboxAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `sandbox()`
+# References:
 
-``` swift
-public func sandbox() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-iframe-sandbox
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### sandbox()
+
+The func adds
 
 ``` swift
 func sandbox() -> Self

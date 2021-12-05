@@ -1,23 +1,27 @@
 # ReferenceLanguageAttribute
 
-The protocol provides
+The protocol provides the element with the language reference handler.
 
 ``` swift
-public protocol ReferenceLanguageAttribute 
+public protocol ReferenceLanguageAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `referenceLanguage(_:)`
+# References:
 
-``` swift
-public func referenceLanguage(_ type: LanguageType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-hyperlink-hreflang
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### referenceLanguage(\_:​)
 
+The handler gives the language of the linked resource.
+
 ``` swift
-func referenceLanguage(_ type: LanguageType) -> Self
+func referenceLanguage(_ type: Language) -> Self
 ```

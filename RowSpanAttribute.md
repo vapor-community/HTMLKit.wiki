@@ -1,22 +1,26 @@
 # RowSpanAttribute
 
-The protocol provides
+The protocol provides the element with the rowspan handler.
 
 ``` swift
-public protocol RowSpanAttribute 
+public protocol RowSpanAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `rowSpan(_:)`
+# References:
 
-``` swift
-public func rowSpan(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-tdth-rowspan
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### rowSpan(\_:​)
+
+The func adds
 
 ``` swift
 func rowSpan(_ size: Int) -> Self

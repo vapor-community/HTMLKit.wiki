@@ -1,45 +1,231 @@
 # Audio
 
-The `<audio>`element
+The element represents a comment output.
 
 ``` swift
-public struct Audio: ContentNode, SourceAttribute, AutoPlayAttribute, LoopAttribute, MutedAttribute, ControlsAttribute 
+public struct Audio: ContentNode, BodyElement 
 ```
+
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#the-audio-element
 
 ## Inheritance
 
-[`AutoPlayAttribute`](./AutoPlayAttribute), [`ControlsAttribute`](./ControlsAttribute), [`LoopAttribute`](./LoopAttribute), [`MutedAttribute`](./MutedAttribute), [`SourceAttribute`](./SourceAttribute), [`ContentNode`](./ContentNode)
+[`AutoplayAttribute`](./AutoplayAttribute), [`ControlsAttribute`](./ControlsAttribute), [`LoopAttribute`](./LoopAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`MutedAttribute`](./MutedAttribute), [`SourceAttribute`](./SourceAttribute), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
 ### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder content: () -> HTMLContent) 
+public init(@ContentBuilder<MediaElement> content: () -> [MediaElement]) 
 ```
 
-### `init(attributes:content:)`
+## Methods
+
+### `accessKey(_:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public func accessKey(_ value: String) -> Audio 
 ```
 
-## Properties
-
-### `name`
+### `autocapitalize(_:)`
 
 ``` swift
-public var name: String 
+public func autocapitalize(_ type: Capitalization) -> Audio 
 ```
 
-### `attributes`
+### `autofocus()`
 
 ``` swift
-public var attributes: [HTMLAttribute] = []
+public func autofocus() -> Audio 
 ```
 
-### `content`
+### `` `class`(_:) ``
 
 ``` swift
-public var content: HTMLContent
+public func `class`(_ value: String) -> Audio 
+```
+
+### `isEditable(_:)`
+
+``` swift
+public func isEditable(_ condition: Bool) -> Audio 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ type: Direction) -> Audio 
+```
+
+### `isDraggable(_:)`
+
+``` swift
+public func isDraggable(_ condition: Bool) -> Audio 
+```
+
+### `enterKeyHint(_:)`
+
+``` swift
+public func enterKeyHint(_ type: Hint) -> Audio 
+```
+
+### `hidden()`
+
+``` swift
+public func hidden() -> Audio 
+```
+
+### `inputMode(_:)`
+
+``` swift
+public func inputMode(_ value: String) -> Audio 
+```
+
+### `` `is`(_:) ``
+
+``` swift
+public func `is`(_ value: String) -> Audio 
+```
+
+### `itemId(_:)`
+
+``` swift
+public func itemId(_ value: String) -> Audio 
+```
+
+### `itemProperty(_:)`
+
+``` swift
+public func itemProperty(_ value: String) -> Audio 
+```
+
+### `itemReference(_:)`
+
+``` swift
+public func itemReference(_ value: String) -> Audio 
+```
+
+### `itemScope(_:)`
+
+``` swift
+public func itemScope(_ value: String) -> Audio 
+```
+
+### `itemType(_:)`
+
+``` swift
+public func itemType(_ value: String) -> Audio 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: String) -> Audio 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: TemplateValue<String>) -> Audio 
+```
+
+### `language(_:)`
+
+``` swift
+public func language(_ type: Language) -> Audio 
+```
+
+### `nonce(_:)`
+
+``` swift
+public func nonce(_ value: String) -> Audio 
+```
+
+### `role(_:)`
+
+``` swift
+public func role(_ value: String) -> Audio 
+```
+
+### `hasSpellCheck(_:)`
+
+``` swift
+public func hasSpellCheck(_ condition: Bool) -> Audio 
+```
+
+### `style(_:)`
+
+``` swift
+public func style(_ value: String) -> Audio 
+```
+
+### `tabIndex(_:)`
+
+``` swift
+public func tabIndex(_ value: String) -> Audio 
+```
+
+### `title(_:)`
+
+``` swift
+public func title(_ value: String) -> Audio 
+```
+
+### `translate(_:)`
+
+``` swift
+public func translate(_ value: String) -> Audio 
+```
+
+### `source(_:)`
+
+``` swift
+public func source(_ value: String) -> Audio 
+```
+
+### `autoplay()`
+
+``` swift
+public func autoplay() -> Audio 
+```
+
+### `loop()`
+
+``` swift
+public func loop() -> Audio 
+```
+
+### `muted()`
+
+``` swift
+public func muted() -> Audio 
+```
+
+### `controls()`
+
+``` swift
+public func controls() -> Audio 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `modify(if:element:)`
+
+``` swift
+public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
 ```

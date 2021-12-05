@@ -1,23 +1,27 @@
 # SourceAttribute
 
-The protocol provides
+The protocol provides the element with the source handler.
 
 ``` swift
-public protocol SourceAttribute 
+public protocol SourceAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `source(_:)`
+# References:
 
-``` swift
-public func source(_ link: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-src
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### source(\_:​)
 
+The func adds
+
 ``` swift
-func source(_ link: HTMLContent) -> Self
+func source(_ value: String) -> Self
 ```

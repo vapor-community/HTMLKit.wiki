@@ -1,23 +1,27 @@
 # WidthAttribute
 
-The protocol provides
+The protocol provides the element with the width handler.
 
 ``` swift
-public protocol WidthAttribute 
+public protocol WidthAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `width(_:)`
+# References:
 
-``` swift
-public func width(_ width: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-dim-width
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### width(\_:​)
 
+The func adds
+
 ``` swift
-func width(_ width: Int) -> Self
+func width(_ size: Int) -> Self
 ```

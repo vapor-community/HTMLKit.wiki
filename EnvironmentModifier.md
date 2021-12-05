@@ -3,23 +3,23 @@
 The modifier is for
 
 ``` swift
-public struct EnvironmentModifier: HTMLContent 
+public struct EnvironmentModifier: AnyContent 
 ```
 
 ## Inheritance
 
-[`HTMLContent`](./HTMLContent)
+[`AnyContent`](./AnyContent)
 
 ## Methods
 
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

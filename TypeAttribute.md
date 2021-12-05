@@ -1,23 +1,33 @@
 # TypeAttribute
 
-The protocol provides
+The protocol provides the element with the type handler.
 
 ``` swift
-public protocol TypeAttribute 
+public protocol TypeAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `type(_:)`
+# References:
 
-``` swift
-public func type(_ value: TemplateValue<String>) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-link-type
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### type(\_:​)
+### TypeValue
 
 ``` swift
-func type(_ value: TemplateValue<String>) -> Self
+associatedtype TypeValue
+```
+
+### type(\_:​)
+
+The func adds
+
+``` swift
+func type(_ value: TypeValue) -> Self
 ```

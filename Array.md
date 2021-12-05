@@ -5,7 +5,97 @@
 ### `scripts`
 
 ``` swift
-public var scripts: HTMLContent 
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
+```
+
+### `scripts`
+
+``` swift
+public var scripts: AnyContent 
 ```
 
 ## Methods
@@ -13,29 +103,191 @@ public var scripts: HTMLContent
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```
 
-### `add(attribute:)`
+### `prerender(_:)`
 
 ``` swift
-public func add(attribute: HTMLAttribute) -> [HTMLAttribute] 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
-### `add(attributes:)`
+### `render(with:)`
 
 ``` swift
-public func add(attributes: [HTMLAttribute]) -> [HTMLAttribute] 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```
 
-### `wrapAttributes(with:)`
+### `prerender(_:)`
 
 ``` swift
-public func wrapAttributes(with condition: Conditionable) -> [HTMLAttribute] 
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

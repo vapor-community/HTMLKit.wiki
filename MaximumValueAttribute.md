@@ -1,23 +1,28 @@
 # MaximumValueAttribute
 
-The protocol provides
+The protocol provides the element with the maximumvalue handler.
 
 ``` swift
-public protocol MaximumValueAttribute 
+public protocol MaximumValueAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `maximumValue(value:)`
+# References:
 
-``` swift
-public func maximumValue(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-max
+https://html.spec.whatwg.org/\#attr-meter-max
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### maximumValue(value:​)
+### maximum(\_:​)
+
+The func adds
 
 ``` swift
-func maximumValue(value: HTMLContent) -> Self
+func maximum(_ value: String) -> Self
 ```

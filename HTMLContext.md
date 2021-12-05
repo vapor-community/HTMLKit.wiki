@@ -8,7 +8,7 @@ The class is for
 
 ## Inheritance
 
-[`HTMLContent`](./HTMLContent), [`Conditionable`](./Conditionable)
+[`AnyContent`](./AnyContent), [`Conditionable`](./Conditionable)
 
 ## Initializers
 

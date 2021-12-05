@@ -1,45 +1,49 @@
 # ForEach
 
-A struct making it possible to have a for each loop in the template
+The statement is for
 
 ``` swift
 public struct ForEach<Values> where Values: Sequence 
 ```
 
+# Description:
+
+# References:
+
 ## Inheritance
 
-[`HTMLContent`](./HTMLContent)
+[`AnyContent`](./AnyContent)
 
 ## Initializers
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in context: TemplateValue<Values>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
+public init(in context: TemplateValue<Values>, @ContentBuilder<AnyContent> content: (TemplateValue<Values.Element>) -> AnyContent) 
 ```
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in context: TemplateValue<Values?>, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
+public init(in context: TemplateValue<Values?>, @ContentBuilder<AnyContent> content: (TemplateValue<Values.Element>) -> AnyContent) 
 ```
 
 ### `init(enumerated:content:)`
 
 ``` swift
-public init(enumerated context: TemplateValue<Values>, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTMLContent) 
+public init(enumerated context: TemplateValue<Values>, @ContentBuilder<AnyContent> content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> AnyContent) 
 ```
 
 ### `init(enumerated:content:)`
 
 ``` swift
-public init(enumerated context: Values, @HTMLBuilder content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> HTMLContent) 
+public init(enumerated context: Values, @ContentBuilder<AnyContent> content: ((element: TemplateValue<Values.Element>, index: TemplateValue<Int>)) -> AnyContent) 
 ```
 
 ### `init(in:content:)`
 
 ``` swift
-public init(in values: Values, @HTMLBuilder content: (TemplateValue<Values.Element>) -> HTMLContent) 
+public init(in values: Values, @ContentBuilder<AnyContent> content: (TemplateValue<Values.Element>) -> AnyContent) 
 ```
 
 ## Properties
@@ -55,11 +59,11 @@ public let context: TemplateValue<Values>
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

@@ -1,22 +1,26 @@
 # RowsAttribute
 
-The protocol provides
+The protocol provides the element with the rows handler.
 
 ``` swift
-public protocol RowsAttribute 
+public protocol RowsAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `rows(_:)`
+# References:
 
-``` swift
-public func rows(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-ol-reversed
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### rows(\_:​)
+
+The func adss
 
 ``` swift
 func rows(_ size: Int) -> Self

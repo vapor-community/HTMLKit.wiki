@@ -1,23 +1,27 @@
 # MinimumLengthAttribute
 
-The protocol provides
+The protocol provides the element with the minimumlength handler.
 
 ``` swift
-public protocol MinimumLengthAttribute 
+public protocol MinimumLengthAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `minimumLength(value:)`
+# References:
 
-``` swift
-public func minimumLength(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-minlength
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### minimumLength(value:​)
+### minimum(length:​)
+
+The func adds
 
 ``` swift
-func minimumLength(value: HTMLContent) -> Self
+func minimum(length value: String) -> Self
 ```

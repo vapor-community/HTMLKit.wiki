@@ -1,23 +1,27 @@
 # DataAttribute
 
-The protocol provides
+The protocol provides the element with the date handler.
 
 ``` swift
-public protocol DataAttribute 
+public protocol DataAttribute: AnyAttribute
 ```
 
-## Default Implementations
+# Description:
 
-### `data(_:)`
+# References:
 
-``` swift
-public func data(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#the-accesskey-attribute
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### data(\_:​)
 
+The func adds
+
 ``` swift
-func data(_ value: HTMLContent) -> Self
+func data(_ value: String) -> Self
 ```

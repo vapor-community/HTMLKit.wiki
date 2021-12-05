@@ -1,23 +1,35 @@
 # ReferenceAttribute
 
-The protocol provides
+The protocol provides the element with reference handler.
 
 ``` swift
-public protocol ReferenceAttribute 
+public protocol ReferenceAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `reference(_:)`
+# References:
 
-``` swift
-public func reference(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-hyperlink-href)
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### reference(\_:​)
 
+The handler gives the adress of the link.
+
 ``` swift
-func reference(_ value: HTMLContent) -> Self
+func reference(_ value: String) -> Self
+```
+
+### reference(\_:​)
+
+The handler gives the adress of the link.
+
+``` swift
+func reference(_ value: TemplateValue<String>) -> Self
 ```

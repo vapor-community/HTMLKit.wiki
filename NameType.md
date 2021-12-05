@@ -1,49 +1,44 @@
 # NameType
 
-The type is for
+The file contains html types.
 
 ``` swift
-public enum NameType: String 
+public struct NameType: RawRepresentable 
 ```
+
+# Description:
+
+# Note:
+
+If you about to add something to the file, stick to the official documentation to keep the code consistent.
+
+# Authors:
+
+Mats Moll: https://github.com/matsmoll
+Mattes Mohr: https://github.com/mattesmohr
+
+# Description:
+
+The type is for
+
+# References:
 
 ## Inheritance
 
-`String`
+`RawRepresentable`
 
-## Enumeration Cases
+## Initializers
 
-### `author`
+### `init?(rawValue:)`
 
 ``` swift
-case author
+public init?(rawValue: String) 
 ```
 
-### `description`
+## Properties
+
+### `rawValue`
 
 ``` swift
-case description
-```
-
-### `generator`
-
-``` swift
-case generator
-```
-
-### `keywords`
-
-``` swift
-case keywords
-```
-
-### `viewport`
-
-``` swift
-case viewport
-```
-
-### `applicationName`
-
-``` swift
-case applicationName = "application-name"
+public var rawValue: String
 ```

@@ -1,45 +1,201 @@
 # Subscript
 
-The `<sub>`element
+The element represents a subscript.
 
 ``` swift
-public struct Subscript: ContentNode 
+public struct Subscript: ContentNode, BodyElement 
 ```
+
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#the-sub-and-sup-elements
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
 ### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder content: () -> HTMLContent) 
+public init(@ContentBuilder<AnyContent> content: () -> [AnyContent]) 
 ```
 
-### `init(attributes:content:)`
+## Methods
+
+### `accessKey(_:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public func accessKey(_ value: String) -> Subscript 
 ```
 
-## Properties
-
-### `name`
+### `autocapitalize(_:)`
 
 ``` swift
-public var name: String 
+public func autocapitalize(_ type: Capitalization) -> Subscript 
 ```
 
-### `attributes`
+### `autofocus()`
 
 ``` swift
-public var attributes: [HTMLAttribute] = []
+public func autofocus() -> Subscript 
 ```
 
-### `content`
+### `` `class`(_:) ``
 
 ``` swift
-public var content: HTMLContent
+public func `class`(_ value: String) -> Subscript 
+```
+
+### `isEditable(_:)`
+
+``` swift
+public func isEditable(_ condition: Bool) -> Subscript 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ type: Direction) -> Subscript 
+```
+
+### `isDraggable(_:)`
+
+``` swift
+public func isDraggable(_ condition: Bool) -> Subscript 
+```
+
+### `enterKeyHint(_:)`
+
+``` swift
+public func enterKeyHint(_ type: Hint) -> Subscript 
+```
+
+### `hidden()`
+
+``` swift
+public func hidden() -> Subscript 
+```
+
+### `inputMode(_:)`
+
+``` swift
+public func inputMode(_ value: String) -> Subscript 
+```
+
+### `` `is`(_:) ``
+
+``` swift
+public func `is`(_ value: String) -> Subscript 
+```
+
+### `itemId(_:)`
+
+``` swift
+public func itemId(_ value: String) -> Subscript 
+```
+
+### `itemProperty(_:)`
+
+``` swift
+public func itemProperty(_ value: String) -> Subscript 
+```
+
+### `itemReference(_:)`
+
+``` swift
+public func itemReference(_ value: String) -> Subscript 
+```
+
+### `itemScope(_:)`
+
+``` swift
+public func itemScope(_ value: String) -> Subscript 
+```
+
+### `itemType(_:)`
+
+``` swift
+public func itemType(_ value: String) -> Subscript 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: String) -> Subscript 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: TemplateValue<String>) -> Subscript 
+```
+
+### `language(_:)`
+
+``` swift
+public func language(_ type: Language) -> Subscript 
+```
+
+### `nonce(_:)`
+
+``` swift
+public func nonce(_ value: String) -> Subscript 
+```
+
+### `role(_:)`
+
+``` swift
+public func role(_ value: String) -> Subscript 
+```
+
+### `hasSpellCheck(_:)`
+
+``` swift
+public func hasSpellCheck(_ condition: Bool) -> Subscript 
+```
+
+### `style(_:)`
+
+``` swift
+public func style(_ value: String) -> Subscript 
+```
+
+### `tabIndex(_:)`
+
+``` swift
+public func tabIndex(_ value: String) -> Subscript 
+```
+
+### `title(_:)`
+
+``` swift
+public func title(_ value: String) -> Subscript 
+```
+
+### `translate(_:)`
+
+``` swift
+public func translate(_ value: String) -> Subscript 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `modify(if:element:)`
+
+``` swift
+public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
 ```

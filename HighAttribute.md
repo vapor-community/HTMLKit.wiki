@@ -1,23 +1,27 @@
 # HighAttribute
 
-The protocol provides
+The protocol provides the element with high handler.
 
 ``` swift
-public protocol HighAttribute 
+public protocol HighAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `high(_:)`
+# References:
 
-``` swift
-public func high(_ height: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-meter-high)
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### high(\_:​)
 
+The handler sets the range of the value.
+
 ``` swift
-func high(_ height: Int) -> Self
+func high(_ size: Int) -> Self
 ```

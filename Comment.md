@@ -1,14 +1,20 @@
 # Comment
 
-The `<!--` element represents a comment.
+The element represents a comment output.
 
 ``` swift
 public struct Comment: CommentNode 
 ```
 
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#comments
+
 ## Inheritance
 
-[`CommentNode`](./CommentNode)
+[`AnyContent`](./AnyContent), [`CommentNode`](./CommentNode)
 
 ## Initializers
 
@@ -24,4 +30,18 @@ public init(_ content: String)
 
 ``` swift
 public var content: String
+```
+
+## Methods
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

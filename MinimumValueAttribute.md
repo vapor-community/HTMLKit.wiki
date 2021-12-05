@@ -1,23 +1,27 @@
 # MinimumValueAttribute
 
-The protocol provides
+The protocol provides the element with the minimumvalue handler.
 
 ``` swift
-public protocol MinimumValueAttribute 
+public protocol MinimumValueAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `minimumValue(value:)`
+# References:
 
-``` swift
-public func minimumValue(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-min
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### minimumValue(value:​)
+### minimum(\_:​)
+
+The func adds
 
 ``` swift
-func minimumValue(value: HTMLContent) -> Self
+func minimum(_ value: String) -> Self
 ```

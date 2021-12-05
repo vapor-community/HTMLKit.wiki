@@ -1,22 +1,26 @@
 # ReadyOnlyAttribute
 
-The protocol provides
+The protocol provides the element with the readonly handler.
 
 ``` swift
-public protocol ReadyOnlyAttribute 
+public protocol ReadyOnlyAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `readonly()`
+# References:
 
-``` swift
-public func readonly() -> Self 
-```
+https://html.spec.whatwg.org/\#the-readonly-attribute
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### readonly()
+
+The func adds
 
 ``` swift
 func readonly() -> Self

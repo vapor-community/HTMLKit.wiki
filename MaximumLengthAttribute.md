@@ -1,23 +1,27 @@
 # MaximumLengthAttribute
 
-The protocol provides
+The protocol provides the element with the maximumlength handler.
 
 ``` swift
-public protocol MaximumLengthAttribute 
+public protocol MaximumLengthAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `maximumLength(value:)`
+# References:
 
-``` swift
-public func maximumLength(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-maxlength
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### maximumLength(value:​)
+### maximum(length:​)
+
+The func adds
 
 ``` swift
-func maximumLength(value: HTMLContent) -> Self
+func maximum(length value: String) -> Self
 ```

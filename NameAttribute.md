@@ -1,23 +1,41 @@
 # NameAttribute
 
-The protocol provides
+The protocol provides the element with the name handler.
 
 ``` swift
-public protocol NameAttribute 
+public protocol NameAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `name(_:)`
+# References:
 
-``` swift
-public func name(_ value: NameType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-form-name
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### name(\_:​)
+### NameValue
 
 ``` swift
-func name(_ value: NameType) -> Self
+associatedtype NameValue
+```
+
+### name(\_:​)
+
+The func adds
+
+``` swift
+func name(_ value: NameValue) -> Self
+```
+
+### name(\_:​)
+
+The func adds
+
+``` swift
+func name(_ value: TemplateValue<NameValue>) -> Self
 ```

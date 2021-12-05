@@ -1,22 +1,26 @@
 # ColumnsAttribute
 
-The protocol provides
+The protocol provides the element with the columns handler.
 
 ``` swift
-public protocol ColumnsAttribute 
+public protocol ColumnsAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `columns(_:)`
+# References:
 
-``` swift
-public func columns(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-tdth-colspan
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### columns(\_:​)
+
+The func adds
 
 ``` swift
 func columns(_ size: Int) -> Self

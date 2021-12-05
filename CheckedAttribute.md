@@ -1,22 +1,26 @@
 # CheckedAttribute
 
-The protocol provides
+The protocol provides the element with the checked handler.
 
 ``` swift
-public protocol CheckedAttribute 
+public protocol CheckedAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `checked()`
+# References:
 
-``` swift
-public func checked() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-checked
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### checked()
+
+The func adds
 
 ``` swift
 func checked() -> Self

@@ -1,14 +1,18 @@
 # Viewport
 
-The component ist for
+The component returns a meta element.
 
 ``` swift
-public struct Viewport: HTMLComponent 
+public struct Viewport: Component 
 ```
+
+# Description:
+
+# References:
 
 ## Inheritance
 
-[`HTMLComponent`](./HTMLComponent)
+[`Component`](./Component)
 
 ## Initializers
 
@@ -20,20 +24,8 @@ public init(_ mode: WidthMode, internalScale: Double = 1)
 
 ## Properties
 
-### `mode`
-
-``` swift
-public var mode: WidthMode
-```
-
-### `internalScale`
-
-``` swift
-public var internalScale: Double = 1
-```
-
 ### `body`
 
 ``` swift
-public var body: HTMLContent 
+public var body: AnyContent 
 ```

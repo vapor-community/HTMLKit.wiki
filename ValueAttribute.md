@@ -1,23 +1,35 @@
 # ValueAttribute
 
-The protocol provides
+The protocol provides the element with the value handler.
 
 ``` swift
-public protocol ValueAttribute 
+public protocol ValueAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `value(_:)`
+# References:
 
-``` swift
-public func value(_ text: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-value
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### value(\_:​)
 
+The func adds
+
 ``` swift
-func value(_ text: HTMLContent) -> Self
+func value(_ value: String) -> Self
+```
+
+### value(\_:​)
+
+The func adds
+
+``` swift
+func value(_ value: TemplateValue<String>) -> Self
 ```

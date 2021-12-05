@@ -1,23 +1,27 @@
 # ActionAttribute
 
-The protocol provides
+The protocol provides the element with the action handler.
 
 ``` swift
-public protocol ActionAttribute 
+public protocol ActionAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `action(_:)`
+# References:
 
-``` swift
-public func action(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-alt
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### action(\_:​)
 
+The func adds
+
 ``` swift
-func action(_ value: HTMLContent) -> Self
+func action(_ value: String) -> Self
 ```

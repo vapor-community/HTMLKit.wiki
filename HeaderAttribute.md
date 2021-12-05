@@ -1,23 +1,27 @@
 # HeaderAttribute
 
-The protocol provides
+The protocol provides the element with the headers handler.
 
 ``` swift
-public protocol HeaderAttribute 
+public protocol HeaderAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `header(_:)`
+# References:
 
-``` swift
-public func header(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-tdth-headers
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### header(\_:​)
+### headers(\_:​)
+
+The handler specifiies the header cells for the element.
 
 ``` swift
-func header(_ value: HTMLContent) -> Self
+func headers(_ value: String) -> Self
 ```

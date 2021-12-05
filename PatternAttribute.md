@@ -1,22 +1,26 @@
 # PatternAttribute
 
-The protocol provides
+The protocol provides the element with the pattern handler.
 
 ``` swift
-public protocol PatternAttribute 
+public protocol PatternAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `pattern(_:)`
+# References:
 
-``` swift
-public func pattern(_ regex: String) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-pattern
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### pattern(\_:​)
+
+The func adds
 
 ``` swift
 func pattern(_ regex: String) -> Self

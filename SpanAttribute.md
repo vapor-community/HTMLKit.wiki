@@ -1,22 +1,27 @@
 # SpanAttribute
 
-The protocol provides
+The protocol provides the element with the span handler.
 
 ``` swift
-public protocol SpanAttribute 
+public protocol SpanAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `span(_:)`
+# References:
 
-``` swift
-public func span(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-colgroup-span
+https://html.spec.whatwg.org/\#attr-col-span
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### span(\_:​)
+
+The func adds
 
 ``` swift
 func span(_ size: Int) -> Self

@@ -1,22 +1,26 @@
 # MultipleAttribute
 
-The protocol provides
+The protocol provides the element with the multiple handler.
 
 ``` swift
-public protocol MultipleAttribute 
+public protocol MultipleAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `multiple()`
+# References:
 
-``` swift
-public func multiple() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-multiple
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### multiple()
+
+The func adds
 
 ``` swift
 func multiple() -> Self

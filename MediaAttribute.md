@@ -1,23 +1,27 @@
 # MediaAttribute
 
-The protocol provides
+The protocol provides the element with the media handler.
 
 ``` swift
-public protocol MediaAttribute 
+public protocol MediaAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `media(value:)`
+# References:
 
-``` swift
-public func media(value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-link-media
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
-### media(value:​)
+### media(\_:​)
+
+The func adds
 
 ``` swift
-func media(value: HTMLContent) -> Self
+func media(_ value: String) -> Self
 ```

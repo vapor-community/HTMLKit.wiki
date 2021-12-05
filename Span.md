@@ -1,45 +1,201 @@
 # Span
 
-The `<span>`element
+The element doesn't mean anything on its own.
 
 ``` swift
-public struct Span: ContentNode 
+public struct Span: ContentNode, BodyElement 
 ```
+
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#the-span-element
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
 ### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder content: () -> HTMLContent) 
+public init(@ContentBuilder<AnyContent> content: () -> [AnyContent]) 
 ```
 
-### `init(attributes:content:)`
+## Methods
+
+### `accessKey(_:)`
 
 ``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public func accessKey(_ value: String) -> Span 
 ```
 
-## Properties
-
-### `name`
+### `autocapitalize(_:)`
 
 ``` swift
-public var name: String 
+public func autocapitalize(_ type: Capitalization) -> Span 
 ```
 
-### `attributes`
+### `autofocus()`
 
 ``` swift
-public var attributes: [HTMLAttribute] = []
+public func autofocus() -> Span 
 ```
 
-### `content`
+### `` `class`(_:) ``
 
 ``` swift
-public var content: HTMLContent
+public func `class`(_ value: String) -> Span 
+```
+
+### `isEditable(_:)`
+
+``` swift
+public func isEditable(_ condition: Bool) -> Span 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ type: Direction) -> Span 
+```
+
+### `isDraggable(_:)`
+
+``` swift
+public func isDraggable(_ condition: Bool) -> Span 
+```
+
+### `enterKeyHint(_:)`
+
+``` swift
+public func enterKeyHint(_ type: Hint) -> Span 
+```
+
+### `hidden()`
+
+``` swift
+public func hidden() -> Span 
+```
+
+### `inputMode(_:)`
+
+``` swift
+public func inputMode(_ value: String) -> Span 
+```
+
+### `` `is`(_:) ``
+
+``` swift
+public func `is`(_ value: String) -> Span 
+```
+
+### `itemId(_:)`
+
+``` swift
+public func itemId(_ value: String) -> Span 
+```
+
+### `itemProperty(_:)`
+
+``` swift
+public func itemProperty(_ value: String) -> Span 
+```
+
+### `itemReference(_:)`
+
+``` swift
+public func itemReference(_ value: String) -> Span 
+```
+
+### `itemScope(_:)`
+
+``` swift
+public func itemScope(_ value: String) -> Span 
+```
+
+### `itemType(_:)`
+
+``` swift
+public func itemType(_ value: String) -> Span 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: String) -> Span 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: TemplateValue<String>) -> Span 
+```
+
+### `language(_:)`
+
+``` swift
+public func language(_ type: Language) -> Span 
+```
+
+### `nonce(_:)`
+
+``` swift
+public func nonce(_ value: String) -> Span 
+```
+
+### `role(_:)`
+
+``` swift
+public func role(_ value: String) -> Span 
+```
+
+### `hasSpellCheck(_:)`
+
+``` swift
+public func hasSpellCheck(_ condition: Bool) -> Span 
+```
+
+### `style(_:)`
+
+``` swift
+public func style(_ value: String) -> Span 
+```
+
+### `tabIndex(_:)`
+
+``` swift
+public func tabIndex(_ value: String) -> Span 
+```
+
+### `title(_:)`
+
+``` swift
+public func title(_ value: String) -> Span 
+```
+
+### `translate(_:)`
+
+``` swift
+public func translate(_ value: String) -> Span 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `modify(if:element:)`
+
+``` swift
+public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
 ```

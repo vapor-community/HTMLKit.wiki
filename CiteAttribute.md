@@ -1,23 +1,27 @@
 # CiteAttribute
 
-The protocol provides
+The protocol provides the element with the cite handler.
 
 ``` swift
-public protocol CiteAttribute 
+public protocol CiteAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `cite(_:)`
+# References:
 
-``` swift
-public func cite(_ text: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-tdth-colspan
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### cite(\_:​)
 
+The func adds
+
 ``` swift
-func cite(_ text: HTMLContent) -> Self
+func cite(_ value: String) -> Self
 ```

@@ -1,23 +1,27 @@
 # AcceptAttribute
 
-The protocol provides
+The protocol provides the element with the accept handler.
 
 ``` swift
-public protocol AcceptAttribute 
+public protocol AcceptAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `accept(_:)`
+# References:
 
-``` swift
-public func accept(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-accept
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### accept(\_:​)
 
+The func adds
+
 ``` swift
-func accept(_ value: HTMLContent) -> Self
+func accept(_ value: String) -> Self
 ```

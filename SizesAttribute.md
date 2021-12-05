@@ -1,22 +1,26 @@
 # SizesAttribute
 
-The protocol provides
+The protocol provides the element with the sizes handler.
 
 ``` swift
-public protocol SizesAttribute 
+public protocol SizesAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `sizes(_:)`
+# References:
 
-``` swift
-public func sizes(_ size: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-ol-reversed
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### sizes(\_:​)
+
+The func adds
 
 ``` swift
 func sizes(_ size: Int) -> Self

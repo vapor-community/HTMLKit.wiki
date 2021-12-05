@@ -1,23 +1,27 @@
 # RelationshipAttribute
 
-The protocol provides
+The protocol provides the element with the relationship handler.
 
 ``` swift
-public protocol RelationshipAttribute 
+public protocol RelationshipAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `relationship(_:)`
+# References:
 
-``` swift
-public func relationship(_ value: RelationshipType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-link-rel
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### relationship(\_:​)
 
+The func adds
+
 ``` swift
-func relationship(_ value: RelationshipType) -> Self
+func relationship(_ type: Relation) -> Self
 ```

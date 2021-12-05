@@ -1,23 +1,27 @@
 # ReferrerPolicyAttribute
 
-The protocol provides
+The protocol provides the element with the referrerpolicy handler.
 
 ``` swift
-public protocol ReferrerPolicyAttribute 
+public protocol ReferrerPolicyAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `referrerPolicy(_:)`
+# References:
 
-``` swift
-public func referrerPolicy(_ type: PolicyType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-hyperlink-referrerpolicy
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### referrerPolicy(\_:​)
 
+The func adds
+
 ``` swift
-func referrerPolicy(_ type: PolicyType) -> Self
+func referrerPolicy(_ type: Policy) -> Self
 ```

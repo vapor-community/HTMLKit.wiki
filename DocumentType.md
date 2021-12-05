@@ -6,6 +6,10 @@ The type is for
 public enum DocumentType: String 
 ```
 
+# Description:
+
+# References:
+
 ## Inheritance
 
 `String`

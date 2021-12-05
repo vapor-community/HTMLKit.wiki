@@ -1,23 +1,27 @@
 # OptimumAttribute
 
-The protocol provides
+The protocol provides the element with the optimum handler.
 
 ``` swift
-public protocol OptimumAttribute 
+public protocol OptimumAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `optimum(_:)`
+# References:
 
-``` swift
-public func optimum(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-meter-optimum
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### optimum(\_:​)
 
+The func adds
+
 ``` swift
-func optimum(_ value: HTMLContent) -> Self
+func optimum(_ value: Float) -> Self
 ```

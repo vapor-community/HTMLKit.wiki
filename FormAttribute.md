@@ -1,23 +1,27 @@
 # FormAttribute
 
-The protocol provides
+The protocol provides the element with the form handler.
 
 ``` swift
-public protocol FormAttribute 
+public protocol FormAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `form(_:)`
+# References:
 
-``` swift
-public func form(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-fae-form
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### form(\_:​)
 
+The func adds
+
 ``` swift
-func form(_ value: HTMLContent) -> Self
+func form(_ value: String) -> Self
 ```

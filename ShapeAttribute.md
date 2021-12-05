@@ -1,23 +1,27 @@
 # ShapeAttribute
 
-The protocol provides
+The protocol provides the element with the shape handler.
 
 ``` swift
-public protocol ShapeAttribute 
+public protocol ShapeAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `shape(_:)`
+# References:
 
-``` swift
-public func shape(_ type: ShapeType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-area-shape
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### shape(\_:​)
 
+The func adds
+
 ``` swift
-func shape(_ type: ShapeType) -> Self
+func shape(_ type: Shape) -> Self
 ```

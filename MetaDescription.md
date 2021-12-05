@@ -1,77 +1,31 @@
 # MetaDescription
 
-The component ist for
+The component returns a meta element with twitter and opengraph.
 
 ``` swift
-public struct MetaDescription: HTMLComponent, Localizable 
+public struct MetaDescription: Component 
 ```
+
+# Description:
+
+# References:
 
 ## Inheritance
 
-[`HTMLComponent`](./HTMLComponent), [`Localizable`](./Localizable)
+[`Component`](./Component)
 
 ## Initializers
 
-### `init(description:)`
+### `init(description:useOpenGraph:useTwitter:)`
 
 ``` swift
-public init(description: () -> HTMLContent) 
-```
-
-### `init(_:)`
-
-``` swift
-public init(_ localizedKey: String) 
-```
-
-### `init(_:with:)`
-
-``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(description:useOpenGraphMetadata:useTwitterMetadata:)`
-
-``` swift
-public init(description: HTMLContent, useOpenGraphMetadata: Conditionable, useTwitterMetadata: Conditionable) 
+public init(description: TemplateValue<String>, useOpenGraph: Conditionable = true, useTwitter: Conditionable = true) 
 ```
 
 ## Properties
 
-### `description`
-
-``` swift
-public var description: HTMLContent
-```
-
-### `useOpenGraphMetadata`
-
-``` swift
-public let useOpenGraphMetadata: Conditionable
-```
-
-### `useTwitterMetadata`
-
-``` swift
-public let useTwitterMetadata: Conditionable
-```
-
 ### `body`
 
 ``` swift
-public var body: HTMLContent 
-```
-
-## Methods
-
-### `useOpenGraph(metadata:)`
-
-``` swift
-public func useOpenGraph(metadata: Conditionable) -> MetaDescription 
-```
-
-### `useTwitter(metadata:)`
-
-``` swift
-public func useTwitter(metadata: Conditionable) -> MetaDescription 
+public var body: AnyContent 
 ```

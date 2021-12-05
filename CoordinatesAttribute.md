@@ -1,23 +1,27 @@
 # CoordinatesAttribute
 
-The protocol provides
+The protocol provides the element with the coordinates handler.
 
 ``` swift
-public protocol CoordinatesAttribute 
+public protocol CoordinatesAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `coordinates(_:)`
+# References:
 
-``` swift
-public func coordinates(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#the-accesskey-attribute
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### coordinates(\_:​)
 
+The func adds
+
 ``` swift
-func coordinates(_ value: HTMLContent) -> Self
+func coordinates(_ value: String) -> Self
 ```

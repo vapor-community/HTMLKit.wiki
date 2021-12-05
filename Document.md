@@ -1,14 +1,20 @@
 # Document
 
-The `<!DOCTYPE>` element represents a comment.
+The element represents the the document.
 
 ``` swift
-public struct Document: DocumentNode 
+public struct Document: DocumentNode, BasicElement 
 ```
+
+# Description:
+
+# References:
+
+https://dom.spec.whatwg.org/\#document-element
 
 ## Inheritance
 
-[`DocumentNode`](./DocumentNode)
+[`AnyContent`](./AnyContent), [`BasicElement`](./BasicElement), [`DocumentNode`](./DocumentNode)
 
 ## Initializers
 
@@ -24,4 +30,18 @@ public init(type: DocumentType)
 
 ``` swift
 public var content: String
+```
+
+## Methods
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

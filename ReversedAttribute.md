@@ -1,22 +1,26 @@
 # ReversedAttribute
 
-The protocol provides
+The protocol provides the element with the reversed handler.
 
 ``` swift
-public protocol ReversedAttribute 
+public protocol ReversedAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `reversed()`
+# References:
 
-``` swift
-public func reversed() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-ol-reversed
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### reversed()
+
+The func adds
 
 ``` swift
 func reversed() -> Self

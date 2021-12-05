@@ -8,7 +8,7 @@ The enum is for
 
 ## Inheritance
 
-[`Conditionable`](./Conditionable), `ExpressibleByExtendedGraphemeClusterLiteral`, `ExpressibleByIntegerLiteral`, `ExpressibleByStringLiteral`, `ExpressibleByUnicodeScalarLiteral`, [`HTMLContent`](./HTMLContent)
+[`AnyContent`](./AnyContent), [`Conditionable`](./Conditionable), `ExpressibleByExtendedGraphemeClusterLiteral`, `ExpressibleByIntegerLiteral`, `ExpressibleByStringLiteral`, `ExpressibleByUnicodeScalarLiteral`
 
 ## Initializers
 
@@ -40,6 +40,12 @@ case dynamic(HTMLContext<Value>)
 public var wrappedValue: TemplateValue 
 ```
 
+### `rawValue`
+
+``` swift
+public var rawValue: String 
+```
+
 ### `isDefined`
 
 ``` swift
@@ -66,6 +72,12 @@ public func escaping(_ option: EscapingOption) -> TemplateValue<Value>
 public func value<T>(at keyPath: KeyPath<Value, T>) -> TemplateValue<T> 
 ```
 
+### `value(from:)`
+
+``` swift
+public func value<T>(from manager: Renderer.ContextManager<T>) throws -> Value 
+```
+
 ### `makeOptional()`
 
 ``` swift
@@ -82,10 +94,4 @@ public func unsafeCast<T>(to type: T.Type) -> TemplateValue<T>
 
 ``` swift
 public static func root<T>() -> TemplateValue<T> 
-```
-
-### `value(from:)`
-
-``` swift
-public func value<T>(from manager: HTMLRenderer.ContextManager<T>) throws -> Value 
 ```

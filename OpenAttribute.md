@@ -1,23 +1,27 @@
 # OpenAttribute
 
-The protocol provides
+The protocol provides the element with the open handler.
 
 ``` swift
-public protocol OpenAttribute 
+public protocol OpenAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `isOpen(_:)`
+# References:
 
-``` swift
-public func isOpen(_ condition: Conditionable) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-details-open
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### isOpen(\_:​)
 
+The func adds
+
 ``` swift
-func isOpen(_ condition: Conditionable) -> Self
+func isOpen(_ condition: Bool) -> Self
 ```

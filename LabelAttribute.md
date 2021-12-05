@@ -1,23 +1,27 @@
 # LabelAttribute
 
-The protocol provides
+The protocol provides the element with the label handler.
 
 ``` swift
-public protocol LabelAttribute 
+public protocol LabelAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `label(_:)`
+# References:
 
-``` swift
-public func label(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-track-label
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### label(\_:​)
 
+The func adds
+
 ``` swift
-func label(_ value: HTMLContent) -> Self
+func label(_ value: String) -> Self
 ```

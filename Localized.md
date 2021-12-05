@@ -3,12 +3,12 @@
 The struct ist for
 
 ``` swift
-public struct Localized<B>: HTMLContent where B: Encodable 
+public struct Localized<B>: AnyContent where B: Encodable 
 ```
 
 ## Inheritance
 
-[`HTMLContent`](./HTMLContent)
+[`AnyContent`](./AnyContent)
 
 ## Initializers
 
@@ -23,11 +23,11 @@ public init(key: String, context: TemplateValue<B>)
 ### `prerender(_:)`
 
 ``` swift
-public func prerender(_ formula: HTMLRenderer.Formula) throws 
+public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
 ### `render(with:)`
 
 ``` swift
-public func render<T>(with manager: HTMLRenderer.ContextManager<T>) throws -> String 
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
 ```

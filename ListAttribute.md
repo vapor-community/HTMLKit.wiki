@@ -1,23 +1,27 @@
 # ListAttribute
 
-The protocol provides
+The protocol provides the element with the list handler.
 
 ``` swift
-public protocol ListAttribute 
+public protocol ListAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `list(_:)`
+# References:
 
-``` swift
-public func list(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-list
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### list(\_:​)
 
+The func adds
+
 ``` swift
-func list(_ value: HTMLContent) -> Self
+func list(_ value: String) -> Self
 ```

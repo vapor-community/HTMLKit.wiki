@@ -1,27 +1,27 @@
 # Anchor
 
-The `<a>`element
+The element represents a comment output.
 
 ``` swift
-public struct Anchor: ContentNode, DownloadAttribute, ReferenceAttribute, ReferenceLanguageAttribute, MediaAttribute, PingAttribute, ReferrerPolicyAttribute, RelationshipAttribute, TargetAttribute, TypeAttribute 
+public struct Anchor: ContentNode, BodyElement 
 ```
+
+# Description:
+
+# References:
+
+https://html.spec.whatwg.org/\#the-a-element
 
 ## Inheritance
 
-[`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`ContentNode`](./ContentNode), [`Localizable`](./Localizable)
+[`DownloadAttribute`](./DownloadAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 
 ### `init(content:)`
 
 ``` swift
-public init(@HTMLBuilder content: () -> HTMLContent) 
-```
-
-### `init(attributes:content:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "") 
+public init(@ContentBuilder<AnyContent> content: () -> [AnyContent]) 
 ```
 
 ### `init(_:)`
@@ -36,22 +36,238 @@ public init(_ localizedKey: String)
 public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
 ```
 
-## Properties
+## Methods
 
-### `name`
+### `accessKey(_:)`
 
 ``` swift
-public var name: String 
+public func accessKey(_ value: String) -> Anchor 
 ```
 
-### `attributes`
+### `autocapitalize(_:)`
 
 ``` swift
-public var attributes: [HTMLAttribute] = []
+public func autocapitalize(_ type: Capitalization) -> Anchor 
 ```
 
-### `content`
+### `autofocus()`
 
 ``` swift
-public var content: HTMLContent
+public func autofocus() -> Anchor 
+```
+
+### `` `class`(_:) ``
+
+``` swift
+public func `class`(_ value: String) -> Anchor 
+```
+
+### `isEditable(_:)`
+
+``` swift
+public func isEditable(_ condition: Bool) -> Anchor 
+```
+
+### `direction(_:)`
+
+``` swift
+public func direction(_ type: Direction) -> Anchor 
+```
+
+### `isDraggable(_:)`
+
+``` swift
+public func isDraggable(_ condition: Bool) -> Anchor 
+```
+
+### `enterKeyHint(_:)`
+
+``` swift
+public func enterKeyHint(_ type: Hint) -> Anchor 
+```
+
+### `hidden()`
+
+``` swift
+public func hidden() -> Anchor 
+```
+
+### `inputMode(_:)`
+
+``` swift
+public func inputMode(_ value: String) -> Anchor 
+```
+
+### `` `is`(_:) ``
+
+``` swift
+public func `is`(_ value: String) -> Anchor 
+```
+
+### `itemId(_:)`
+
+``` swift
+public func itemId(_ value: String) -> Anchor 
+```
+
+### `itemProperty(_:)`
+
+``` swift
+public func itemProperty(_ value: String) -> Anchor 
+```
+
+### `itemReference(_:)`
+
+``` swift
+public func itemReference(_ value: String) -> Anchor 
+```
+
+### `itemScope(_:)`
+
+``` swift
+public func itemScope(_ value: String) -> Anchor 
+```
+
+### `itemType(_:)`
+
+``` swift
+public func itemType(_ value: String) -> Anchor 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: String) -> Anchor 
+```
+
+### `id(_:)`
+
+``` swift
+public func id(_ value: TemplateValue<String>) -> Anchor 
+```
+
+### `language(_:)`
+
+``` swift
+public func language(_ type: Language) -> Anchor 
+```
+
+### `nonce(_:)`
+
+``` swift
+public func nonce(_ value: String) -> Anchor 
+```
+
+### `role(_:)`
+
+``` swift
+public func role(_ value: String) -> Anchor 
+```
+
+### `hasSpellCheck(_:)`
+
+``` swift
+public func hasSpellCheck(_ condition: Bool) -> Anchor 
+```
+
+### `style(_:)`
+
+``` swift
+public func style(_ value: String) -> Anchor 
+```
+
+### `tabIndex(_:)`
+
+``` swift
+public func tabIndex(_ value: String) -> Anchor 
+```
+
+### `title(_:)`
+
+``` swift
+public func title(_ value: String) -> Anchor 
+```
+
+### `translate(_:)`
+
+``` swift
+public func translate(_ value: String) -> Anchor 
+```
+
+### `download()`
+
+``` swift
+public func download() -> Anchor 
+```
+
+### `reference(_:)`
+
+``` swift
+public func reference(_ value: String) -> Anchor 
+```
+
+### `reference(_:)`
+
+``` swift
+public func reference(_ value: TemplateValue<String>) -> Anchor 
+```
+
+### `referenceLanguage(_:)`
+
+``` swift
+public func referenceLanguage(_ type: Language) -> Anchor 
+```
+
+### `media(_:)`
+
+``` swift
+public func media(_ value: String) -> Anchor 
+```
+
+### `ping(_:)`
+
+``` swift
+public func ping(_ value: String) -> Anchor 
+```
+
+### `referrerPolicy(_:)`
+
+``` swift
+public func referrerPolicy(_ type: Policy) -> Anchor 
+```
+
+### `relationship(_:)`
+
+``` swift
+public func relationship(_ type: Relation) -> Anchor 
+```
+
+### `target(_:)`
+
+``` swift
+public func target(_ type: Target) -> Anchor 
+```
+
+### `type(_:)`
+
+``` swift
+public func type(_ value: String) -> Anchor 
+```
+
+### `prerender(_:)`
+
+``` swift
+public func prerender(_ formula: Renderer.Formula) throws 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String 
+```
+
+### `modify(if:element:)`
+
+``` swift
+public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
 ```

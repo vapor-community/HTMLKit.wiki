@@ -1,89 +1,44 @@
 # MetaTitle
 
-The component ist for
+The file contains the view components.
 
 ``` swift
-public struct MetaTitle: HTMLComponent, Localizable 
+public struct MetaTitle: Component 
 ```
+
+# Description:
+
+# Note:
+
+If you about to add something to the file, stick to the official documentation to keep the code consistent.
+
+# Authors:
+
+Mats Moll: https://github.com/matsmoll
+Mattes Mohr: https://github.com/mattesmohr
+
+# Description:
+
+The component returns a meta element with twitter and opengraph.
+
+# References:
 
 ## Inheritance
 
-[`HTMLComponent`](./HTMLComponent), [`Localizable`](./Localizable)
+[`Component`](./Component)
 
 ## Initializers
 
-### `init(_:)`
+### `init(title:useOpenGraph:useTwitter:)`
 
 ``` swift
-public init(_ localizedKey: String) 
-```
-
-### `init(_:with:)`
-
-``` swift
-public init<B>(_ localizedKey: String, with context: TemplateValue<B>) where B : Encodable 
-```
-
-### `init(builder:)`
-
-``` swift
-public init(@HTMLBuilder builder: () -> HTMLContent) 
-```
-
-### `init(attributes:content:useOpenGraphMetadata:useTwitterMetadata:)`
-
-``` swift
-public init(attributes: [HTMLAttribute] = [], content: HTMLContent = "", useOpenGraphMetadata: Conditionable = true, useTwitterMetadata: Conditionable = true) 
+public init(title: TemplateValue<String>, useOpenGraph: Conditionable = true, useTwitter: Conditionable = true) 
 ```
 
 ## Properties
 
-### `content`
-
-``` swift
-public let content: HTMLContent
-```
-
-### `attributes`
-
-``` swift
-public var attributes: [HTMLAttribute]
-```
-
-### `useOpenGraphMetadata`
-
-``` swift
-public let useOpenGraphMetadata: Conditionable
-```
-
-### `useTwitterMetadata`
-
-``` swift
-public let useTwitterMetadata: Conditionable
-```
-
 ### `body`
 
 ``` swift
-public var body: HTMLContent 
-```
-
-## Methods
-
-### `useOpenGraph(metadata:)`
-
-``` swift
-public func useOpenGraph(metadata: Conditionable) -> MetaTitle 
-```
-
-### `useTwitter(metadata:)`
-
-``` swift
-public func useTwitter(metadata: Conditionable) -> MetaTitle 
-```
-
-### `copy(with:)`
-
-``` swift
-public func copy(with attributes: [HTMLAttribute]) -> MetaTitle 
+public var body: AnyContent 
 ```

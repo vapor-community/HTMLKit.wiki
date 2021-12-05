@@ -1,23 +1,27 @@
 # TargetAttribute
 
-The protocol provides
+The protocol provides the element with the target handler.
 
 ``` swift
-public protocol TargetAttribute 
+public protocol TargetAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `target(_:)`
+# References:
 
-``` swift
-public func target(_ type: TargetType) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-base-target
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### target(\_:​)
 
+The func adds
+
 ``` swift
-func target(_ type: TargetType) -> Self
+func target(_ type: Target) -> Self
 ```

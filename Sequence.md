@@ -5,5 +5,5 @@
 ### `htmlForEach(content:)`
 
 ``` swift
-public func htmlForEach(@HTMLBuilder content: (TemplateValue<Element>) -> HTMLContent) -> HTMLContent 
+public func htmlForEach(@ContentBuilder<AnyContent> content: (TemplateValue<Element>) -> AnyContent) -> AnyContent 
 ```

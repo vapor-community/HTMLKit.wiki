@@ -1,22 +1,26 @@
 # DefaultAttribute
 
-The protocol provides
+The protocol provides the element with the default handler.
 
 ``` swift
-public protocol DefaultAttribute 
+public protocol DefaultAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `` `default`() ``
+# References:
 
-``` swift
-public func `default`() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-track-default
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### \`default\`()
+
+The func adds
 
 ``` swift
 func `default`() -> Self

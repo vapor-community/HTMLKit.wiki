@@ -1,23 +1,27 @@
 # ScopeAttribute
 
-The protocol provides
+The protocol provides the element with the scope handler.
 
 ``` swift
-public protocol ScopeAttribute 
+public protocol ScopeAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `scope(_:)`
+# References:
 
-``` swift
-public func scope(_ text: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-th-scope
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### scope(\_:​)
 
+The func adds
+
 ``` swift
-func scope(_ text: HTMLContent) -> Self
+func scope(_ value: String) -> Self
 ```

@@ -1,22 +1,26 @@
 # RequiredAttribute
 
-The protocol provides
+The protocol provides the element with the required handler.
 
 ``` swift
-public protocol RequiredAttribute 
+public protocol RequiredAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `required()`
+# References:
 
-``` swift
-public func required() -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-required
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### required()
+
+The func adds
 
 ``` swift
 func required() -> Self

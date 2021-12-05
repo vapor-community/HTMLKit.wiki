@@ -1,23 +1,27 @@
 # PingAttribute
 
-The protocol provides
+The protocol provides the element with the ping handler.
 
 ``` swift
-public protocol PingAttribute 
+public protocol PingAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `ping(_:)`
+# References:
 
-``` swift
-public func ping(_ value: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-pattern
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### ping(\_:​)
 
+The func adds
+
 ``` swift
-func ping(_ value: HTMLContent) -> Self
+func ping(_ value: String) -> Self
 ```

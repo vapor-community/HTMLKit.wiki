@@ -1,23 +1,27 @@
 # KindAttribute
 
-The protocol provides
+The protocol provides the element with the kind handler.
 
 ``` swift
-public protocol KindAttribute 
+public protocol KindAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `kind(_:)`
+# References:
 
-``` swift
-public func kind(_ text: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-track-kind
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### kind(\_:​)
 
+The func adds
+
 ``` swift
-func kind(_ text: HTMLContent) -> Self
+func kind(_ value: String) -> Self
 ```

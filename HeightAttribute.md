@@ -1,23 +1,27 @@
 # HeightAttribute
 
-The protocol provides
+The protocol provides the element with the height handler.
 
 ``` swift
-public protocol HeightAttribute 
+public protocol HeightAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `height(_:)`
+# References:
 
-``` swift
-public func height(_ height: Int) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-dim-height
+
+## Inheritance
+
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### height(\_:​)
 
+The handler sets the height of the element.
+
 ``` swift
-func height(_ height: Int) -> Self
+func height(_ size: Int) -> Self
 ```

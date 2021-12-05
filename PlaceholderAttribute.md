@@ -1,29 +1,35 @@
 # PlaceholderAttribute
 
-The protocol provides
+The protocol provides the element with the placeholder handler.
 
 ``` swift
-public protocol PlaceholderAttribute 
+public protocol PlaceholderAttribute: AnyAttribute 
 ```
 
-## Default Implementations
+# Description:
 
-### `placeholder(_:)`
+# References:
 
-``` swift
-public func placeholder(_ text: HTMLContent) -> Self 
-```
+https://html.spec.whatwg.org/\#attr-input-placeholder
 
-### `placeholder(localized:)`
+## Inheritance
 
-``` swift
-public func placeholder(localized key: String) -> Self 
-```
+[`AnyAttribute`](./AnyAttribute)
 
 ## Requirements
 
 ### placeholder(\_:​)
 
+The func adds
+
 ``` swift
-func placeholder(_ text: HTMLContent) -> Self
+func placeholder(_ value: String) -> Self
+```
+
+### placeholder(\_:​)
+
+The func adds
+
+``` swift
+func placeholder(_ value: TemplateValue<String>) -> Self
 ```
