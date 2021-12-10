@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-details-element
 
 ## Inheritance
 
-[`ToggleEventAttribute`](./ToggleEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`OpenAttribute`](./OpenAttribute), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`OpenAttribute`](./OpenAttribute), [`ToggleEventAttribute`](./ToggleEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -210,4 +210,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

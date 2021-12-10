@@ -3,7 +3,7 @@
 The element represents a comment output.
 
 ``` swift
-public struct Comment: CommentNode 
+public struct Comment: CommentNode, GlobalElement 
 ```
 
 # Description:
@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#comments
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`CommentNode`](./CommentNode)
+[`AnyContent`](./AnyContent), [`CommentNode`](./CommentNode), `GlobalElement`
 
 ## Initializers
 

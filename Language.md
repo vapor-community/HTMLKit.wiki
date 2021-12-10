@@ -184,13 +184,13 @@ case chechen = "ce"
 case chichewa, chewa, nyanja  = "ny"
 ```
 
-### `chewa`
+### `nyanja`
 
 ``` swift
 case chichewa, chewa, nyanja  = "ny"
 ```
 
-### `nyanja`
+### `chewa`
 
 ``` swift
 case chichewa, chewa, nyanja  = "ny"
@@ -244,13 +244,13 @@ case czech = "cs"
 case danish = "da"
 ```
 
-### `divehi`
+### `maldivian`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
 ```
 
-### `maldivian`
+### `divehi`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
@@ -322,7 +322,7 @@ case finnish = "fi"
 case french = "fr"
 ```
 
-### `fulah`
+### `fula`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -340,7 +340,7 @@ case fula, fulah, pulaar, pular = "ff"
 case fula, fulah, pulaar, pular = "ff"
 ```
 
-### `fula`
+### `fulah`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -508,13 +508,13 @@ case japanese = "ja"
 case javanese = "jv"
 ```
 
-### `greenlandic`
+### `kalaallisut`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
 ```
 
-### `kalaallisut`
+### `greenlandic`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
@@ -826,13 +826,13 @@ case ossetian = "os"
 case pāli = "pi"
 ```
 
-### `pushto`
+### `pashto`
 
 ``` swift
 case pashto, pushto = "ps"
 ```
 
-### `pashto`
+### `pushto`
 
 ``` swift
 case pashto, pushto = "ps"
@@ -994,13 +994,13 @@ case sundanese = "su"
 case swahili = "sw"
 ```
 
-### `swazi`
+### `siswati`
 
 ``` swift
 case swati, siswati, swazi = "ss"
 ```
 
-### `siswati`
+### `swazi`
 
 ``` swift
 case swati, siswati, swazi = "ss"
@@ -1186,13 +1186,13 @@ case yiddish = "yi"
 case yoruba = "yo"
 ```
 
-### `zhuang`
+### `chuang`
 
 ``` swift
 case zhuang, chuang = "za"
 ```
 
-### `chuang`
+### `zhuang`
 
 ``` swift
 case zhuang, chuang = "za"

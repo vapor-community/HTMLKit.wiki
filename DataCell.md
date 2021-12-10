@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-td-element
 
 ## Inheritance
 
-[`ColumnSpanAttribute`](./ColumnSpanAttribute), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,4 +216,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

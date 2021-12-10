@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-ol-element
 
 ## Inheritance
 
-[`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,4 +216,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

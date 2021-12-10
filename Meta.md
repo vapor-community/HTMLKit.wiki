@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-meta-element
 
 ## Inheritance
 
-[`ContentAttribute`](./ContentAttribute), [`PropertyAttribute`](./PropertyAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
+[`ContentAttribute`](./ContentAttribute), [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -228,4 +228,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

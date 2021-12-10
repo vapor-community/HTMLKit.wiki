@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-textarea-element
 
 ## Inheritance
 
-[`AutocompleteAttribute`](./AutocompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), `GlobalAttributes`, [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AutocompleteAttribute`](./AutocompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -282,4 +282,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

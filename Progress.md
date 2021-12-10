@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-progress-element
 
 ## Inheritance
 
-[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MaximumValueAttribute`](./MaximumValueAttribute), [`Modifiable`](./Modifiable)
+[`MaximumValueAttribute`](./MaximumValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ValueAttribute`](./ValueAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,4 +216,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-body-element
 
 ## Inheritance
 
-[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), `GlobalAttributes`, [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`OfflineEventAttribute`](./OfflineEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`AnyContent`](./AnyContent), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`AnyContent`](./AnyContent), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`OfflineEventAttribute`](./OfflineEventAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -252,4 +252,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

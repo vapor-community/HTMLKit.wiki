@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-option-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), `GlobalAttributes`, [`LabelAttribute`](./LabelAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`LabelAttribute`](./LabelAttribute), [`ValueAttribute`](./ValueAttribute), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -222,4 +222,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

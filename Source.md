@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-source-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -234,4 +234,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```

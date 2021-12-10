@@ -3,6 +3,8 @@
   - [IF.Condition](./IF_Condition)
   - [ContentBuilder](./ContentBuilder):
     The file contains the basic attribute handlers.
+  - [StringBuilder](./StringBuilder):
+    The file contains the result builder for string.
   - [ContextVariable](./ContextVariable):
     The class is for
   - [HTMLContext](./HTMLContext):
@@ -17,6 +19,7 @@
     This contains the different parts to pice to gether, in order to increase the performance
   - [Renderer](./Renderer):
     A struct containing the different formulas for the different views.
+  - [Converter](./Converter)
   - [Viewport.WidthMode](./Viewport_WidthMode)
   - [Buttons](./Buttons):
     The type is for
@@ -56,6 +59,9 @@
     The enum is for
   - [Renderer.Errors](./Renderer_Errors):
     The different Errors that can happen when rendering or pre-rendering a template
+  - [Converter.Extension](./Converter_Extension)
+  - [Converter.Output](./Converter_Output)
+  - [Converter.Errors](./Converter_Errors)
   - [MetaTitle](./MetaTitle):
     The file contains the view components.
   - [MetaDescription](./MetaDescription):
@@ -700,7 +706,7 @@
   - [AnyNode](./AnyNode):
     The file contains the node definition.
   - [BodyElement](./BodyElement):
-    The file contains the element definitions.
+    The protocol defines a body element.
   - [DescriptionElement](./DescriptionElement):
     The protocol defines a description element.
   - [FigureElement](./FigureElement):
@@ -842,6 +848,8 @@
     The alias points to DataCell.
   - [Th](./Th):
     The alias points to HeaderCell.
+  - [GlobalElement](./GlobalElement):
+    The file contains the element definitions.
 
 # Extensions
 

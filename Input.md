@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-input-element
 
 ## Inheritance
 
-[`AcceptAttribute`](./AcceptAttribute), [`AlternateAttribute`](./AlternateAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`CheckedAttribute`](./CheckedAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`HeightAttribute`](./HeightAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PatternAttribute`](./PatternAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`RequiredAttribute`](./RequiredAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`ListAttribute`](./ListAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumValueAttribute`](./MinimumValueAttribute), [`MultipleAttribute`](./MultipleAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`SizeAttribute`](./SizeAttribute), [`StepAttribute`](./StepAttribute), [`WidthAttribute`](./WidthAttribute), [`InvalidEventAttribute`](./InvalidEventAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`Modifiable`](./Modifiable)
+[`AcceptAttribute`](./AcceptAttribute), [`AlternateAttribute`](./AlternateAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`CheckedAttribute`](./CheckedAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`HeightAttribute`](./HeightAttribute), [`ListAttribute`](./ListAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumValueAttribute`](./MinimumValueAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`PatternAttribute`](./PatternAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`SizeAttribute`](./SizeAttribute), [`SourceAttribute`](./SourceAttribute), [`StepAttribute`](./StepAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`WidthAttribute`](./WidthAttribute), [`InvalidEventAttribute`](./InvalidEventAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`RequiredAttribute`](./RequiredAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -372,4 +372,10 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 public func modify(if condition: Bool, element: (Self) -> Self) -> Self 
+```
+
+### `modify(unwrap:element:)`
+
+``` swift
+public func modify<T>(unwrap value: TemplateValue<T?>, element: (Self, TemplateValue<T>) -> Self) -> Self 
 ```
