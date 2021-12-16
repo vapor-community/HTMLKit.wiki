@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-link-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`RelationshipAttribute`](./RelationshipAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

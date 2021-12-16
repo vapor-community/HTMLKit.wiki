@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-data-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ValueAttribute`](./ValueAttribute), [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

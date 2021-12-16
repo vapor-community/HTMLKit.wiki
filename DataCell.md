@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-td-element
 
 ## Inheritance
 
-[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

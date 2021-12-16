@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-details-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`OpenAttribute`](./OpenAttribute), [`ToggleEventAttribute`](./ToggleEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`OpenAttribute`](./OpenAttribute), [`ToggleEventAttribute`](./ToggleEventAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

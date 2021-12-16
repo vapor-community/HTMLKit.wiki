@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-tfoot-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), `GlobalAttributes`, [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

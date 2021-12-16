@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-source-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

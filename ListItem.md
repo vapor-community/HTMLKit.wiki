@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-li-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ListElement`](./ListElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ListElement`](./ListElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

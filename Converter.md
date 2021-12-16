@@ -5,12 +5,12 @@
 public class Converter 
 ```
 
-## Initializers
+## Properties
 
-### `init()`
+### `` `default` ``
 
 ``` swift
-public init() 
+public static let `default` 
 ```
 
 ## Methods

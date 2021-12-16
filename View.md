@@ -3,7 +3,7 @@
 The protocol is for
 
 ``` swift
-public protocol View: AnyContent 
+public protocol View: GlobalElement 
 ```
 
 # Description:
@@ -12,7 +12,7 @@ public protocol View: AnyContent
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent)
+`GlobalElement`
 
 ## Default Implementations
 

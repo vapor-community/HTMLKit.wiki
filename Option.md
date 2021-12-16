@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-option-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`LabelAttribute`](./LabelAttribute), [`ValueAttribute`](./ValueAttribute), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`LabelAttribute`](./LabelAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`InputElement`](./InputElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -25,8 +25,20 @@ The builder builds up a result value from a sequence of the content.
 
 ## Methods
 
+### `buildBlock()`
+
+``` swift
+public static func buildBlock() -> [T] 
+```
+
 ### `buildBlock(_:)`
 
 ``` swift
 public static func buildBlock(_ elements: T...) -> [T] 
+```
+
+### `buildBlock(_:)`
+
+``` swift
+public static func buildBlock(_ elements: [T]...) -> [T] 
 ```

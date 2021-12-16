@@ -1,5 +1,7 @@
 # Types
 
+  - [HTMLRenderer](./HTMLRenderer)
+  - [HTMLBuilder](./HTMLBuilder)
   - [IF.Condition](./IF_Condition)
   - [ContentBuilder](./ContentBuilder):
     The file contains the basic attribute handlers.
@@ -20,6 +22,7 @@
   - [Renderer](./Renderer):
     A struct containing the different formulas for the different views.
   - [Converter](./Converter)
+  - [HTMLIdentifier](./HTMLIdentifier)
   - [Viewport.WidthMode](./Viewport_WidthMode)
   - [Buttons](./Buttons):
     The type is for
@@ -62,6 +65,7 @@
   - [Converter.Extension](./Converter_Extension)
   - [Converter.Output](./Converter_Output)
   - [Converter.Errors](./Converter_Errors)
+  - [HTMLAttribute](./HTMLAttribute)
   - [MetaTitle](./MetaTitle):
     The file contains the view components.
   - [MetaDescription](./MetaDescription):
@@ -351,6 +355,13 @@
 
 # Protocols
 
+  - [HTML](./HTML)
+  - [HTMLContent](./HTMLContent)
+  - [Content](./Content)
+  - [HTMLTemplate](./HTMLTemplate)
+  - [HTMLPage](./HTMLPage)
+  - [HTMLComponent](./HTMLComponent)
+  - [HTMLNode](./HTMLNode)
   - [AccessKeyAttribute](./AccessKeyAttribute):
     The protocol provides the element with the accesskey handler.
   - [AcceptAttribute](./AcceptAttribute):

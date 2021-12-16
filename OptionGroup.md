@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-optgroup-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`AnyContent`](./AnyContent), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`LabelAttribute`](./LabelAttribute), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`LabelAttribute`](./LabelAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`InputElement`](./InputElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

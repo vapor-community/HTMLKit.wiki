@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-rt-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`RubyElement`](./RubyElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`RubyElement`](./RubyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

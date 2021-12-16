@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-style-element
 
 ## Inheritance
 
-[`MediaAttribute`](./MediaAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TypeAttribute`](./TypeAttribute), [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`MediaAttribute`](./MediaAttribute), [`TypeAttribute`](./TypeAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

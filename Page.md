@@ -3,7 +3,7 @@
 The file contains layout components.
 
 ``` swift
-public protocol Page: AnyContent 
+public protocol Page: GlobalElement 
 ```
 
 # Description:
@@ -25,7 +25,7 @@ The protocol is for
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent)
+`GlobalElement`
 
 ## Default Implementations
 
