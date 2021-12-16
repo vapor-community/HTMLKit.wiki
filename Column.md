@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-col-element
 
 ## Inheritance
 
-[`ContentNode`](./ContentNode), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

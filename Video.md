@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-video-element
 
 ## Inheritance
 
-[`AutoplayAttribute`](./AutoplayAttribute), [`ControlsAttribute`](./ControlsAttribute), [`LoopAttribute`](./LoopAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`MutedAttribute`](./MutedAttribute), [`Modifiable`](./Modifiable)
+[`AutoplayAttribute`](./AutoplayAttribute), [`ControlsAttribute`](./ControlsAttribute), [`MutedAttribute`](./MutedAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`LoopAttribute`](./LoopAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

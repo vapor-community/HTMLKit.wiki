@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-iframe-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`SourceAttribute`](./SourceAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

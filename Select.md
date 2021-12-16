@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-select-element
 
 ## Inheritance
 
-[`AutocompleteAttribute`](./AutocompleteAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`RequiredAttribute`](./RequiredAttribute), [`SizeAttribute`](./SizeAttribute), [`FormElement`](./FormElement), [`Modifiable`](./Modifiable)
+[`AutocompleteAttribute`](./AutocompleteAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`NameAttribute`](./NameAttribute), [`RequiredAttribute`](./RequiredAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MultipleAttribute`](./MultipleAttribute), [`SizeAttribute`](./SizeAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-canvas-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`WidthAttribute`](./WidthAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-img-element
 
 ## Inheritance
 
-[`AlternateAttribute`](./AlternateAttribute), [`HeightAttribute`](./HeightAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`SizesAttribute`](./SizesAttribute), [`WidthAttribute`](./WidthAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
+[`AlternateAttribute`](./AlternateAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`BodyElement`](./BodyElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

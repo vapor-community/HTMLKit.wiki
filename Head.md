@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-head-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HtmlElement`](./HtmlElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

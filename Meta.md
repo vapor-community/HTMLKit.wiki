@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-meta-element
 
 ## Inheritance
 
-[`ContentAttribute`](./ContentAttribute), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`ContentAttribute`](./ContentAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

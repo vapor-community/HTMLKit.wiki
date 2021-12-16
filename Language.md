@@ -184,13 +184,13 @@ case chechen = "ce"
 case chichewa, chewa, nyanja  = "ny"
 ```
 
-### `nyanja`
+### `chichewa`
 
 ``` swift
 case chichewa, chewa, nyanja  = "ny"
 ```
 
-### `chichewa`
+### `nyanja`
 
 ``` swift
 case chichewa, chewa, nyanja  = "ny"
@@ -244,6 +244,12 @@ case czech = "cs"
 case danish = "da"
 ```
 
+### `dhivehi`
+
+``` swift
+case divehi, dhivehi, maldivian = "dv"
+```
+
 ### `divehi`
 
 ``` swift
@@ -251,12 +257,6 @@ case divehi, dhivehi, maldivian = "dv"
 ```
 
 ### `maldivian`
-
-``` swift
-case divehi, dhivehi, maldivian = "dv"
-```
-
-### `dhivehi`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
@@ -328,6 +328,12 @@ case french = "fr"
 case fula, fulah, pulaar, pular = "ff"
 ```
 
+### `fulah`
+
+``` swift
+case fula, fulah, pulaar, pular = "ff"
+```
+
 ### `pulaar`
 
 ``` swift
@@ -335,12 +341,6 @@ case fula, fulah, pulaar, pular = "ff"
 ```
 
 ### `pular`
-
-``` swift
-case fula, fulah, pulaar, pular = "ff"
-```
-
-### `fulah`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -766,13 +766,13 @@ case norwegianBokmål = "nb"
 case norwegianNynorsk = "nn"
 ```
 
-### `nuosu`
+### `sichuanYi`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
 ```
 
-### `sichuanYi`
+### `nuosu`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
@@ -790,13 +790,13 @@ case occitan = "oc"
 case ojibwe = "oj"
 ```
 
-### `oldChurchSlavonic`
+### `oldBulgarian`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
 ```
 
-### `oldBulgarian`
+### `oldChurchSlavonic`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
@@ -994,6 +994,12 @@ case sundanese = "su"
 case swahili = "sw"
 ```
 
+### `siswati`
+
+``` swift
+case swati, siswati, swazi = "ss"
+```
+
 ### `swazi`
 
 ``` swift
@@ -1001,12 +1007,6 @@ case swati, siswati, swazi = "ss"
 ```
 
 ### `swati`
-
-``` swift
-case swati, siswati, swazi = "ss"
-```
-
-### `siswati`
 
 ``` swift
 case swati, siswati, swazi = "ss"

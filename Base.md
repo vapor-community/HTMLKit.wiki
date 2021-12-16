@@ -16,7 +16,7 @@ https://html.spec.whatwg.org/\#the-base-element
 
 ## Inheritance
 
-[`ReferenceAttribute`](./ReferenceAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`TargetAttribute`](./TargetAttribute), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`TargetAttribute`](./TargetAttribute), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
