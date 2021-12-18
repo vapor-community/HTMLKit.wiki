@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-output-element
 
 ## Inheritance
 
-[`ForAttribute`](./ForAttribute), [`FormAttribute`](./FormAttribute), [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`ForAttribute`](./ForAttribute), [`FormAttribute`](./FormAttribute), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

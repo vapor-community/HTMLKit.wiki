@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-form-element
 
 ## Inheritance
 
-[`ActionAttribute`](./ActionAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), `GlobalAttributes`, [`MethodAttribute`](./MethodAttribute), [`NameAttribute`](./NameAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`ResetEventAttribute`](./ResetEventAttribute), [`SubmitEventAttribute`](./SubmitEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`ActionAttribute`](./ActionAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), [`MethodAttribute`](./MethodAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`SubmitEventAttribute`](./SubmitEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ResetEventAttribute`](./ResetEventAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

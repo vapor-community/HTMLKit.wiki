@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-embed-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`TypeAttribute`](./TypeAttribute), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

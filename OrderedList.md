@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-ol-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TypeAttribute`](./TypeAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

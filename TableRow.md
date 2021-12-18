@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-tr-element
 
 ## Inheritance
 
-[`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

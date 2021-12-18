@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-progress-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`MaximumValueAttribute`](./MaximumValueAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MaximumValueAttribute`](./MaximumValueAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

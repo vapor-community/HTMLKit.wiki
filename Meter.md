@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-meter-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`HighAttribute`](./HighAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`MinimumValueAttribute`](./MinimumValueAttribute), [`OptimumAttribute`](./OptimumAttribute), [`ValueAttribute`](./ValueAttribute), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`HighAttribute`](./HighAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`OptimumAttribute`](./OptimumAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MinimumValueAttribute`](./MinimumValueAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

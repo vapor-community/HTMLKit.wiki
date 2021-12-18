@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-map-elements
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`Modifiable`](./Modifiable)
+[`BodyElement`](./BodyElement), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

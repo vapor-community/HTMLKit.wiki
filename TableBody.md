@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-tbody-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`WidthAttribute`](./WidthAttribute), [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

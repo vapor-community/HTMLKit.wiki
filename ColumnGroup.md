@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-colgroup-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-fieldset-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

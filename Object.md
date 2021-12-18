@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-object-element
 
 ## Inheritance
 
-[`DataAttribute`](./DataAttribute), [`FormAttribute`](./FormAttribute), [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`DataAttribute`](./DataAttribute), [`FormAttribute`](./FormAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

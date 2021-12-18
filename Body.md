@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-body-element
 
 ## Inheritance
 
-[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`OfflineEventAttribute`](./OfflineEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`LoadEventAttribute`](./LoadEventAttribute), [`OfflineEventAttribute`](./OfflineEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

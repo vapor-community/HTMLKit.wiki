@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-area-element
 
 ## Inheritance
 
-[`AlternateAttribute`](./AlternateAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`TargetAttribute`](./TargetAttribute), [`AnyContent`](./AnyContent), [`MapElement`](./MapElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`Modifiable`](./Modifiable)
+[`AlternateAttribute`](./AlternateAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`TargetAttribute`](./TargetAttribute), [`MapElement`](./MapElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-param-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ObjectElement`](./ObjectElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`ObjectElement`](./ObjectElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
