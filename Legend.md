@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-legend-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`InputElement`](./InputElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

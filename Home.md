@@ -84,8 +84,6 @@
     The element represents the the document.
   - [Html](./Html):
     The element represents the document's root element.
-  - [Link](./Link):
-    The element represents a comment output.
   - [Article](./Article):
     The element represents a self-contained content.
   - [Section](./Section):
@@ -258,6 +256,8 @@
     The element provides meta information about the document.
   - [Style](./Style):
     The element contains style information for the document.
+  - [Link](./Link):
+    The element represents a comment output.
   - [Head](./Head):
     The element contains the information about the document's content.
   - [Body](./Body):

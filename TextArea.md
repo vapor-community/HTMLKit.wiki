@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-textarea-element
 
 ## Inheritance
 
-[`AutocompleteAttribute`](./AutocompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`NameAttribute`](./NameAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`Modifiable`](./Modifiable)
+[`AutocompleteAttribute`](./AutocompleteAttribute), [`ColumnsAttribute`](./ColumnsAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`RowsAttribute`](./RowsAttribute), [`WrapAttribute`](./WrapAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

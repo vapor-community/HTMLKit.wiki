@@ -3,7 +3,7 @@
 The file contains basic statements.
 
 ``` swift
-public struct IF 
+public struct IF: GlobalElement 
 ```
 
 # Description:
@@ -25,7 +25,7 @@ The statement is for
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent)
+[`AnyContent`](./AnyContent), `GlobalElement`
 
 ## Initializers
 

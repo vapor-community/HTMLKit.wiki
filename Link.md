@@ -3,7 +3,7 @@
 The element represents a comment output.
 
 ``` swift
-public struct Link: EmptyNode, BodyElement 
+public struct Link: EmptyNode, HeadElement 
 ```
 
 # Description:
@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-link-element
 
 ## Inheritance
 
-[`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

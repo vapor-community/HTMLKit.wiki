@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-caption-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

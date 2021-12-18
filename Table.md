@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-table-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

@@ -3,7 +3,7 @@
 The statement is for
 
 ``` swift
-public struct ForEach<Values> where Values: Sequence 
+public struct ForEach<Values>: GlobalElement where Values: Sequence 
 ```
 
 # Description:
@@ -12,7 +12,7 @@ public struct ForEach<Values> where Values: Sequence
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent)
+[`AnyContent`](./AnyContent), `GlobalElement`
 
 ## Initializers
 

@@ -16,7 +16,7 @@ https://html.spec.whatwg.org/\#the-title-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), `GlobalAttributes`, [`HeadElement`](./HeadElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

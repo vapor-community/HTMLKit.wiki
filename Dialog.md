@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-dialog-element
 
 ## Inheritance
 
-[`OpenAttribute`](./OpenAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`OpenAttribute`](./OpenAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 

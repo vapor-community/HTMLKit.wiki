@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-track-element
 
 ## Inheritance
 
-[`DefaultAttribute`](./DefaultAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`KindAttribute`](./KindAttribute), [`LabelAttribute`](./LabelAttribute), [`SourceAttribute`](./SourceAttribute), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`DefaultAttribute`](./DefaultAttribute), [`KindAttribute`](./KindAttribute), [`LabelAttribute`](./LabelAttribute), [`SourceAttribute`](./SourceAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 

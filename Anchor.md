@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-a-element
 
 ## Inheritance
 
-[`DownloadAttribute`](./DownloadAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
+[`DownloadAttribute`](./DownloadAttribute), [`PingAttribute`](./PingAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 

@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-th-element
 
 ## Inheritance
 
-[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 

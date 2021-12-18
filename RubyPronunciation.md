@@ -14,7 +14,7 @@ https://html.spec.whatwg.org/\#the-rp-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`RubyElement`](./RubyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`RubyElement`](./RubyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
