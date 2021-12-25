@@ -6,4 +6,4 @@ The alias points to StrikeThrough.
 public typealias S = StrikeThrough
 ```
 
-# Description:
+## Description

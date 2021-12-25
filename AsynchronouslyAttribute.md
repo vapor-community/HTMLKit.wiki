@@ -6,9 +6,9 @@ The protocol provides the element with the asynchronously handler.
 public protocol AsynchronouslyAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-autocapitalize
 

@@ -6,9 +6,9 @@ The protocol provides the element with the encoding handler.
 public protocol EncodingAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-fs-enctype
 

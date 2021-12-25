@@ -6,9 +6,9 @@ The element represents the the document.
 public struct Document: DocumentNode, BasicElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://dom.spec.whatwg.org/\#document-element
 

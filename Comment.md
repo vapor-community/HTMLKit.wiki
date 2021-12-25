@@ -6,9 +6,9 @@ The element represents a comment output.
 public struct Comment: CommentNode, GlobalElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#comments
 

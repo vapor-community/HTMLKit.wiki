@@ -6,9 +6,9 @@ The protocol provides the element with the checked handler.
 public protocol CheckedAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-checked
 

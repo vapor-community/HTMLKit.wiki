@@ -6,9 +6,9 @@ The element specifies a citation.
 public struct Cite: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-cite-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Cite
 
 ``` swift
 public func translate(_ value: String) -> Cite 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Cite 
 ```
 
 ### `prerender(_:)`

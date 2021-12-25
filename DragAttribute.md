@@ -6,9 +6,9 @@ The protocol provides the element with the isdraggable handler.
 public protocol DragAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-draggable
 

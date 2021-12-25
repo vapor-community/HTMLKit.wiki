@@ -6,9 +6,9 @@ The protocol provides the element with the ondragleave handler.
 public protocol DragLeaveEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

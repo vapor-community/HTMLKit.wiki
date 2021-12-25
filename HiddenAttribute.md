@@ -6,9 +6,9 @@ The protocol provides the element with hidden handler.
 public protocol HiddenAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-hidden)
 

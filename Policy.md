@@ -6,9 +6,9 @@ The type is for
 public enum Policy: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

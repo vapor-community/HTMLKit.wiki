@@ -6,15 +6,15 @@ The element represents a column in a table.
 public struct Column: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-col-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -186,6 +186,12 @@ public func translate(_ value: String) -> Column
 
 ``` swift
 public func span(_ size: Int) -> Column 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Column 
 ```
 
 ### `prerender(_:)`

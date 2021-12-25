@@ -6,9 +6,9 @@ The protocol provides the element with the rowspan handler.
 public protocol RowSpanAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tdth-rowspan
 

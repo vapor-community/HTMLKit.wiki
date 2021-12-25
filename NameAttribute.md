@@ -6,9 +6,9 @@ The protocol provides the element with the name handler.
 public protocol NameAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-form-name
 

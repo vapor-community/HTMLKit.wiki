@@ -6,9 +6,9 @@ The element represents a caption for the rest of the contents of a fieldset.
 public struct NoScript: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-template-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> NoScript
 
 ``` swift
 public func translate(_ value: String) -> NoScript 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> NoScript 
 ```
 
 ### `prerender(_:)`

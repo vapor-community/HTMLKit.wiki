@@ -6,9 +6,9 @@ The type is for
 public struct MediaType: RawRepresentable 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

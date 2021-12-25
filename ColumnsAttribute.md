@@ -6,9 +6,9 @@ The protocol provides the element with the columns handler.
 public protocol ColumnsAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tdth-colspan
 

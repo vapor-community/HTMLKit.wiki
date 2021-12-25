@@ -6,9 +6,9 @@ The protocol provides the element with the action handler.
 public protocol ActionAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-alt
 

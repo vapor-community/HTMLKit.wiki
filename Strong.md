@@ -6,9 +6,9 @@ The element provides strong typographic emphasis.
 public struct Strong: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-strong-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Strong
 
 ``` swift
 public func translate(_ value: String) -> Strong 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Strong 
 ```
 
 ### `prerender(_:)`

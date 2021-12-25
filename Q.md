@@ -6,4 +6,4 @@ The alias points to ShortQuote.
 public typealias Q = ShortQuote
 ```
 
-# Description:
+## Description

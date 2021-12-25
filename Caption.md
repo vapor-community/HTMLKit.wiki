@@ -6,15 +6,15 @@ The element represents the title of the table.
 public struct Caption: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-caption-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Caption
 
 ``` swift
 public func translate(_ value: String) -> Caption 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Caption 
 ```
 
 ### `prerender(_:)`

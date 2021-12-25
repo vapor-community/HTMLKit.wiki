@@ -6,9 +6,9 @@ The protocol provides the element with the iseditable handler.
 public protocol EditAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-contenteditable
 

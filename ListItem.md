@@ -6,15 +6,15 @@ The element represents a item of a list.
 public struct ListItem: ContentNode, ListElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-li-element
 
 ## Inheritance
 
-[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ListElement`](./ListElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`ListElement`](./ListElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func value(_ value: String) -> ListItem
 
 ``` swift
 public func value(_ value: TemplateValue<String>) -> ListItem 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> ListItem 
 ```
 
 ### `prerender(_:)`

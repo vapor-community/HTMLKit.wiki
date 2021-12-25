@@ -6,9 +6,9 @@ The protocol provides the element with the loop handler.
 public protocol LoopAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-media-loop
 

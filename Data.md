@@ -6,9 +6,9 @@ The element represents a comment output.
 public struct Data: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-data-element
 
@@ -192,6 +192,12 @@ public func value(_ value: String) -> Data
 
 ``` swift
 public func value(_ value: TemplateValue<String>) -> Data 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Data 
 ```
 
 ### `prerender(_:)`

@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Canvas: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-canvas-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`WidthAttribute`](./WidthAttribute), [`Modifiable`](./Modifiable)
+[`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func width(_ size: Int) -> Canvas
 
 ``` swift
 public func height(_ size: Int) -> Canvas 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Canvas 
 ```
 
 ### `prerender(_:)`

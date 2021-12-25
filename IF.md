@@ -6,22 +6,22 @@ The file contains basic statements.
 public struct IF: GlobalElement 
 ```
 
-# Description:
+## Description
 
-# Note:
+## Note
 
 If you about to add something to the file, stick to the official documentation to keep the code consistent.
 
-# Authors:
+## Authors
 
 Mats Moll: https://github.com/matsmoll
 Mattes Mohr: https://github.com/mattesmohr
 
-# Description:
+## Description
 
 The statement is for
 
-# References:
+## References
 
 ## Inheritance
 
@@ -35,7 +35,19 @@ The statement is for
 public init(_ condition: Conditionable, @ContentBuilder<AnyContent> content: () -> AnyContent) 
 ```
 
+### `init(conditions:)`
+
+``` swift
+public init(conditions: [Condition]) 
+```
+
 ## Properties
+
+### `conditions`
+
+``` swift
+public let conditions: [Condition]
+```
 
 ### `scripts`
 
@@ -57,69 +69,26 @@ public func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 public func prerender(_ formula: Renderer.Formula) throws 
 ```
 
-### `elseIf(_:render:)`
-
-Add an else if condition
+### `elseIf(_:content:)`
 
 ``` swift
-public func elseIf(_ condition: Conditionable, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
+public func elseIf(_ condition: Conditionable, @ContentBuilder<AnyContent> content: () -> AnyContent) -> IF 
 ```
 
-#### Parameters
-
-  - condition: The condition to be evaluated
-  - render: The view to render if true
-
-#### Returns
-
-returns a modified if statment
-
-### `elseIf(isNil:render:)`
-
-Add an else if condition
+### `elseIf(isNil:content:)`
 
 ``` swift
-public func elseIf<B>(isNil path: TemplateValue<B?>, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
+public func elseIf<B>(isNil path: TemplateValue<B?>, @ContentBuilder<AnyContent> content: () -> AnyContent) -> IF 
 ```
 
-#### Parameters
-
-  - path: The path to evaluate
-  - render: The view to render if true
-
-#### Returns
-
-returns a modified if statment
-
-### `elseIf(isNotNil:render:)`
-
-Add an else if condition
+### `elseIf(isNotNil:content:)`
 
 ``` swift
-public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @ContentBuilder<AnyContent> render: () -> AnyContent) -> IF 
+public func elseIf<Value>(isNotNil path: TemplateValue<Value?>, @ContentBuilder<AnyContent> content: () -> AnyContent) -> IF 
 ```
 
-#### Parameters
-
-  - path: The path to evaluate
-  - render: The view to render if true
-
-#### Returns
-
-returns a modified if statment
-
-### `` `else`(render:) ``
-
-Add an else condition
+### `` `else`(content:) ``
 
 ``` swift
-public func `else`(@ContentBuilder<AnyContent> render: () -> AnyContent) -> AnyContent 
+public func `else`(@ContentBuilder<AnyContent> content: () -> AnyContent) -> AnyContent 
 ```
-
-#### Parameters
-
-  - render: The view to be rendered
-
-#### Returns
-
-A mappable object

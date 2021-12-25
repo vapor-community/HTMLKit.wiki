@@ -6,9 +6,9 @@ The protocol is for
 public protocol View: GlobalElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

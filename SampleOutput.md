@@ -6,9 +6,9 @@ The element represents sample or quoted output from another program or computing
 public struct SampleOutput: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-samp-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> SampleOutput
 
 ``` swift
 public func translate(_ value: String) -> SampleOutput 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> SampleOutput 
 ```
 
 ### `prerender(_:)`

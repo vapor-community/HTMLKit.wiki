@@ -6,9 +6,9 @@ The element represents the result of a calculation.
 public struct Output: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-output-element
 
@@ -204,6 +204,12 @@ public func name(_ value: String) -> Output
 
 ``` swift
 public func name(_ value: TemplateValue<String>) -> Output 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Output 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The protocol provides the element with the itemtype handler.
 public protocol ItemTypeAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-itemtype
 

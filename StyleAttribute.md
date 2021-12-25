@@ -6,9 +6,9 @@ The protocol provides the element with the style handler.
 public protocol StyleAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-style
 

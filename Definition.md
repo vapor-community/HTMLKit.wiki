@@ -6,9 +6,9 @@ The element represents a comment output.
 public struct Definition: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-dfn-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Definition
 
 ``` swift
 public func translate(_ value: String) -> Definition 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Definition 
 ```
 
 ### `prerender(_:)`

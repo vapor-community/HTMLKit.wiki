@@ -6,9 +6,9 @@ The protocol provides the element with the autoplay handler.
 public protocol AutoplayAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-checked
 

@@ -6,9 +6,9 @@ The protocol provides the element with the onafterprint handler.
 public protocol AfterPrintEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

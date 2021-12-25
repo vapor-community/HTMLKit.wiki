@@ -6,15 +6,15 @@ The element represents its nested browsing context.
 public struct InlineFrame: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-iframe-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`BodyElement`](./BodyElement), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,6 +216,12 @@ public func height(_ size: Int) -> InlineFrame
 
 ``` swift
 public func referrerPolicy(_ type: Policy) -> InlineFrame 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> InlineFrame 
 ```
 
 ### `prerender(_:)`

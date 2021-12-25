@@ -6,9 +6,9 @@ The protocol provides the element with the novalidate handler.
 public protocol NoValidateAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-fs-novalidate
 

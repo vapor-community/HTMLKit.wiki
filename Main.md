@@ -6,9 +6,9 @@ The element represents the dominant contents of the document.
 public struct Main: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-main-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Main
 
 ``` swift
 public func translate(_ value: String) -> Main 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Main 
 ```
 
 ### `prerender(_:)`

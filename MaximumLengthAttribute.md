@@ -6,9 +6,9 @@ The protocol provides the element with the maximumlength handler.
 public protocol MaximumLengthAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-maxlength
 

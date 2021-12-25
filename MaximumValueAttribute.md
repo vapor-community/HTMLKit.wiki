@@ -6,9 +6,9 @@ The protocol provides the element with the maximumvalue handler.
 public protocol MaximumValueAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-max
 https://html.spec.whatwg.org/\#attr-meter-max

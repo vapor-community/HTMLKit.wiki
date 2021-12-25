@@ -13,17 +13,14 @@
     The class is for
   - [TemplateValueMapping](./TemplateValueMapping):
     The class is for
-  - [Renderer.ContextManager](./Renderer_ContextManager):
-    Manage the different contexts
-    This will remove the generic type in the render call
-  - [Renderer.Formula](./Renderer_Formula):
-    A formula for a view
-    This contains the different parts to pice to gether, in order to increase the performance
+  - [Renderer.ContextManager](./Renderer_ContextManager)
+  - [Renderer.Formula](./Renderer_Formula)
   - [Renderer](./Renderer):
     A struct containing the different formulas for the different views.
   - [Converter](./Converter)
   - [HTMLIdentifier](./HTMLIdentifier)
   - [Viewport.WidthMode](./Viewport_WidthMode)
+  - [IF.IFPrerenderErrors](./IF_IFPrerenderErrors)
   - [Buttons](./Buttons):
     The type is for
   - [Encoding](./Encoding):
@@ -56,16 +53,21 @@
     The type is for
   - [Capitalization](./Capitalization):
     The type is for
+  - [DateVariable.Errors](./DateVariable_Errors)
+  - [DateVariable.Reference](./DateVariable_Reference)
+  - [DateVariable.Format](./DateVariable_Format)
   - [EscapingOption](./EscapingOption):
     The enum is for
+  - [HTMLContext.Errors](./HTMLContext_Errors)
   - [TemplateValue](./TemplateValue):
     The enum is for
-  - [Renderer.Errors](./Renderer_Errors):
-    The different Errors that can happen when rendering or pre-rendering a template
+  - [Renderer.Errors](./Renderer_Errors)
   - [Converter.Extension](./Converter_Extension)
   - [Converter.Output](./Converter_Output)
   - [Converter.Errors](./Converter_Errors)
+  - [Localized.Errors](./Localized_Errors)
   - [HTMLAttribute](./HTMLAttribute)
+  - [StringValue](./StringValue)
   - [MetaTitle](./MetaTitle):
     The file contains the view components.
   - [MetaDescription](./MetaDescription):
@@ -302,15 +304,19 @@
     The element represents a data cell in a table.
   - [HeaderCell](./HeaderCell):
     The element represents a header cell in a table.
-  - [Unwrap](./Unwrap):
-    The file contains basic functions.
   - [IF](./IF):
     The file contains basic statements.
   - [ForEach](./ForEach):
     The statement is for
+  - [Unwrap](./Unwrap):
+    The function is for
   - [NameType](./NameType):
     The file contains html types.
   - [MediaType](./MediaType):
+    The type is for
+  - [Charset](./Charset):
+    The type is for
+  - [Equivalent](./Equivalent):
     The type is for
   - [Equal](./Equal):
     A condition that evaluates an equal expression between a variable and a constant value
@@ -322,6 +328,12 @@
     A condition that evaluates a greater then expression between a variable and a constant value
   - [Between](./Between):
     A condition that evaluates a greater then expression between a variable and a constant value
+  - [AlwaysTrueCondition](./AlwaysTrueCondition):
+    A condition that is allways true
+  - [InvertCondition](./InvertCondition):
+    A condition that is allways true
+  - [BoolCondition](./BoolCondition):
+    The struct is for
   - [NullableEqual](./NullableEqual):
     The struct is for
   - [NullableNotEqual](./NullableNotEqual):
@@ -346,6 +358,9 @@
     The struct is for
   - [IsNullCondition](./IsNullCondition):
     A condition that evaluates a greater then expression between a variable and a constant value
+  - [DateVariable](./DateVariable):
+    A struct that renders a data in a specified format
+  - [DateVariable.Format.Style](./DateVariable_Format_Style)
   - [EnvironmentModifier](./EnvironmentModifier):
     The modifier is for
   - [NoData](./NoData):
@@ -380,6 +395,8 @@
     The protocol provides the element with the autofocus handler.
   - [AutoplayAttribute](./AutoplayAttribute):
     The protocol provides the element with the autoplay handler.
+  - [CharsetAttribute](./CharsetAttribute):
+    The protocol provides the element with the charset handler.
   - [CheckedAttribute](./CheckedAttribute):
     The protocol provides the element with the checked handler.
   - [CiteAttribute](./CiteAttribute):
@@ -424,6 +441,8 @@
     The protocol provides the element with the form handler.
   - [FormActionAttribute](./FormActionAttribute):
     The protocol provides the element with the formaction handler.
+  - [EquivalentAttribute](./EquivalentAttribute):
+    The protocol provides the element with the http-equiv handler.
   - [HeaderAttribute](./HeaderAttribute):
     The protocol provides the element with the headers handler.
   - [HeightAttribute](./HeightAttribute):
@@ -561,6 +580,8 @@
   - [WrapAttribute](./WrapAttribute):
     The protocol provides the element with the wrap handler.
   - [PropertyAttribute](./PropertyAttribute):
+    The protocol provides the element with the property handler.
+  - [CustomAttribute](./CustomAttribute):
     The protocol provides the element with the property handler.
   - [AfterPrintEventAttribute](./AfterPrintEventAttribute):
     The protocol provides the element with the onafterprint handler.

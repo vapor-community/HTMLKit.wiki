@@ -6,4 +6,4 @@ The alias points to TermDefinition.
 public typealias Dd = TermDefinition
 ```
 
-# Description:
+## Description

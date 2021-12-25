@@ -6,9 +6,9 @@ The element represents an abbreviation or acronym.
 public struct Abbreviation: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-abbr-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Abbreviation
 
 ``` swift
 public func translate(_ value: String) -> Abbreviation 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Abbreviation 
 ```
 
 ### `prerender(_:)`

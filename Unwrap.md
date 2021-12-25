@@ -1,27 +1,14 @@
 # Unwrap
 
-The file contains basic functions.
+The function is for
 
 ``` swift
 public struct Unwrap: Component 
 ```
 
-# Description:
+## Description
 
-# Note:
-
-If you about to add something to the file, stick to the official documentation to keep the code consistent.
-
-# Authors:
-
-Mats Moll: https://github.com/matsmoll
-Mattes Mohr: https://github.com/mattesmohr
-
-# Description:
-
-The function is for
-
-# References:
+## References
 
 ## Inheritance
 
@@ -35,7 +22,19 @@ The function is for
 public init<A>(_ value: TemplateValue<A?>, @ContentBuilder<AnyContent> content: (TemplateValue<A>) -> AnyContent) 
 ```
 
+### `init(content:)`
+
+``` swift
+public init(content: IF) 
+```
+
 ## Properties
+
+### `content`
+
+``` swift
+public let content: IF
+```
 
 ### `body`
 

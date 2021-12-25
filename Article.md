@@ -6,9 +6,9 @@ The element represents a self-contained content.
 public struct Article: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-article-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Article
 
 ``` swift
 public func translate(_ value: String) -> Article 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Article 
 ```
 
 ### `prerender(_:)`

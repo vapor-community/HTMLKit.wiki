@@ -6,9 +6,9 @@ The protocol defines a figure element.
 public protocol FigureElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

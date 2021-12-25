@@ -6,9 +6,9 @@ The element represents a span of text that is to be isolated from its surroundin
 public struct Bdi: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-bdi-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Bdi
 
 ``` swift
 public func translate(_ value: String) -> Bdi 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Bdi 
 ```
 
 ### `prerender(_:)`

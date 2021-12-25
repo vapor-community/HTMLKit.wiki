@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Table: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-table-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`WidthAttribute`](./WidthAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func width(_ size: Int) -> Table
 
 ``` swift
 public func height(_ size: Int) -> Table 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Table 
 ```
 
 ### `prerender(_:)`

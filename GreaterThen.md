@@ -10,6 +10,20 @@ public struct GreaterThen<Value>: Conditionable where Value: Comparable
 
 [`Conditionable`](./Conditionable)
 
+## Properties
+
+### `path`
+
+``` swift
+public let path: TemplateValue<Value>
+```
+
+### `value`
+
+``` swift
+public let value: Value
+```
+
 ## Methods
 
 ### `evaluate(with:)`

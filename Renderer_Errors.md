@@ -1,7 +1,5 @@
 # Renderer.Errors
 
-The different Errors that can happen when rendering or pre-rendering a template
-
 ``` swift
 public enum Errors: LocalizedError 
 ```

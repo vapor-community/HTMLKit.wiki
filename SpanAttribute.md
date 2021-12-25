@@ -6,9 +6,9 @@ The protocol provides the element with the span handler.
 public protocol SpanAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-colgroup-span
 https://html.spec.whatwg.org/\#attr-col-span

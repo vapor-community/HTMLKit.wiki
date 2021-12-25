@@ -6,15 +6,15 @@ The element marks the ruby text component of a ruby annotation.
 public struct RubyText: ContentNode, RubyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-rt-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), `GlobalAttributes`, [`RubyElement`](./RubyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`RubyElement`](./RubyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> RubyText
 
 ``` swift
 public func translate(_ value: String) -> RubyText 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> RubyText 
 ```
 
 ### `prerender(_:)`

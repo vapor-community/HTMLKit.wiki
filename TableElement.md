@@ -6,9 +6,9 @@ The protocol defines a table element.
 public protocol TableElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

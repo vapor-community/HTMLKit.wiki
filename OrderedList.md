@@ -6,15 +6,15 @@ The element represents a list of items, where the items have been intentionally 
 public struct OrderedList: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-ol-element
 
 ## Inheritance
 
-[`ReversedAttribute`](./ReversedAttribute), [`StartAttribute`](./StartAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TypeAttribute`](./TypeAttribute), [`Modifiable`](./Modifiable)
+[`ReversedAttribute`](./ReversedAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`StartAttribute`](./StartAttribute), [`TypeAttribute`](./TypeAttribute), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -198,6 +198,12 @@ public func start(_ size: Int) -> OrderedList
 
 ``` swift
 public func type(_ value: String) -> OrderedList 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> OrderedList 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The element represents an addition to the document.
 public struct InsertedText: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-ins-element
 
@@ -192,6 +192,12 @@ public func cite(_ value: String) -> InsertedText
 
 ``` swift
 public func dateTime(_ value: String) -> InsertedText 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> InsertedText 
 ```
 
 ### `prerender(_:)`

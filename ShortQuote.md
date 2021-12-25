@@ -6,9 +6,9 @@ The element is used for a short quotation.
 public struct ShortQuote: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-q-element
 
@@ -186,6 +186,12 @@ public func translate(_ value: String) -> ShortQuote
 
 ``` swift
 public func cite(_ value: String) -> ShortQuote 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> ShortQuote 
 ```
 
 ### `prerender(_:)`

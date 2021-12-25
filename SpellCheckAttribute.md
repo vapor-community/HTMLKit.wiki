@@ -6,9 +6,9 @@ The protocol provides the element with the hasspellcheck handler.
 public protocol SpellCheckAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-spellcheck
 

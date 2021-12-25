@@ -6,15 +6,15 @@ The element represents a block of rows in a table.
 public struct TableBody: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-tbody-element
 
 ## Inheritance
 
-[`HeightAttribute`](./HeightAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`WidthAttribute`](./WidthAttribute), [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func width(_ size: Int) -> TableBody
 
 ``` swift
 public func height(_ size: Int) -> TableBody 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> TableBody 
 ```
 
 ### `prerender(_:)`

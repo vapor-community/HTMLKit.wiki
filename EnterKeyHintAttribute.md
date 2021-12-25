@@ -6,9 +6,9 @@ The protocol provides the element with the enterkeyhint handler.
 public protocol EnterKeyHintAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-enterkeyhint
 

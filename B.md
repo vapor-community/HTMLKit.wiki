@@ -6,4 +6,4 @@ The alias points to Bold.
 public typealias B = Bold
 ```
 
-# Description:
+## Description

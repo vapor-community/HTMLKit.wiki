@@ -6,9 +6,9 @@ The element is a container which provides multiple sources to its contained imag
 public struct Picture: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-picture-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Picture
 
 ``` swift
 public func translate(_ value: String) -> Picture 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Picture 
 ```
 
 ### `prerender(_:)`

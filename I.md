@@ -6,4 +6,4 @@ The alias points to Italic.
 public typealias I = Italic
 ```
 
-# Description:
+## Description

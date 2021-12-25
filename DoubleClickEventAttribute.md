@@ -6,9 +6,9 @@ The protocol provides the element with the ondbclick handler.
 public protocol DoubleClickEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

@@ -6,9 +6,9 @@ The element represents a line break.
 public struct LineBreak: EmptyNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-br-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> LineBreak
 
 ``` swift
 public func translate(_ value: String) -> LineBreak 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> LineBreak 
 ```
 
 ### `prerender(_:)`

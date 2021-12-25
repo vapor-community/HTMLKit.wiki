@@ -6,9 +6,9 @@ The element defines a dialog box or window.
 public struct Dialog: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-dialog-element
 
@@ -186,6 +186,12 @@ public func translate(_ value: String) -> Dialog
 
 ``` swift
 public func isOpen(_ condition: Bool) -> Dialog 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Dialog 
 ```
 
 ### `prerender(_:)`

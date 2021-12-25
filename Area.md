@@ -6,15 +6,15 @@ The element defines an image map.
 public struct Area: ContentNode, MapElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-area-element
 
 ## Inheritance
 
-[`AlternateAttribute`](./AlternateAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`TargetAttribute`](./TargetAttribute), [`MapElement`](./MapElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AlternateAttribute`](./AlternateAttribute), [`CoordinatesAttribute`](./CoordinatesAttribute), [`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`PingAttribute`](./PingAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ShapeAttribute`](./ShapeAttribute), [`TargetAttribute`](./TargetAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`MapElement`](./MapElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -240,6 +240,12 @@ public func relationship(_ type: Relation) -> Area
 
 ``` swift
 public func referrerPolicy(_ type: Policy) -> Area 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Area 
 ```
 
 ### `prerender(_:)`

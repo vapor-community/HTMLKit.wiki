@@ -6,15 +6,15 @@ The element represents an external resource.
 public struct Object: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-object-element
 
 ## Inheritance
 
-[`DataAttribute`](./DataAttribute), [`FormAttribute`](./FormAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`DataAttribute`](./DataAttribute), [`FormAttribute`](./FormAttribute), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -228,6 +228,12 @@ public func width(_ size: Int) -> Object
 
 ``` swift
 public func height(_ size: Int) -> Object 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Object 
 ```
 
 ### `prerender(_:)`

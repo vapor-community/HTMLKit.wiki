@@ -6,9 +6,9 @@ The element is used to declare fragments of HTML that can be cloned and inserted
 public struct Template: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-template-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Template
 
 ``` swift
 public func translate(_ value: String) -> Template 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Template 
 ```
 
 ### `prerender(_:)`

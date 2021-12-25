@@ -6,9 +6,9 @@ The element is used to label a figure.
 public struct FigureCaption: ContentNode, FigureElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-figcaption-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> FigureCaption
 
 ``` swift
 public func translate(_ value: String) -> FigureCaption 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> FigureCaption 
 ```
 
 ### `prerender(_:)`

@@ -18,6 +18,20 @@ public struct Localized<B>: AnyContent where B: Encodable
 public init(key: String, context: TemplateValue<B>) 
 ```
 
+## Properties
+
+### `key`
+
+``` swift
+public let key: String
+```
+
+### `context`
+
+``` swift
+public let context: TemplateValue<B>?
+```
+
 ## Methods
 
 ### `prerender(_:)`

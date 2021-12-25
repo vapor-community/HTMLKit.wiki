@@ -6,9 +6,9 @@ The protocol provides the element with the nonce handler.
 public protocol NonceAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-nonce
 

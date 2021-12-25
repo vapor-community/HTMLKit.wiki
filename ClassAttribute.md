@@ -6,9 +6,9 @@ The protocol provides the element with the class handler.
 public protocol ClassAttribute: AnyAttribute
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tdth-colspan
 

@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Anchor: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-a-element
 
 ## Inheritance
 
-[`DownloadAttribute`](./DownloadAttribute), [`ReferenceAttribute`](./ReferenceAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
+[`DownloadAttribute`](./DownloadAttribute), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`ReferenceLanguageAttribute`](./ReferenceLanguageAttribute), [`MediaAttribute`](./MediaAttribute), [`PingAttribute`](./PingAttribute), [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 
@@ -252,6 +252,12 @@ public func target(_ type: Target) -> Anchor
 
 ``` swift
 public func type(_ value: String) -> Anchor 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Anchor 
 ```
 
 ### `prerender(_:)`

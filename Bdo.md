@@ -6,9 +6,9 @@ The element represents explicit text directionality formatting control.
 public struct Bdo: EmptyNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-bdo-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Bdo
 
 ``` swift
 public func translate(_ value: String) -> Bdo 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Bdo 
 ```
 
 ### `prerender(_:)`

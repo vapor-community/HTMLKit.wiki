@@ -6,9 +6,9 @@ The protocol provides the element with the placeholder handler.
 public protocol PlaceholderAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-placeholder
 

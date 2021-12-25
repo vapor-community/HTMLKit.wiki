@@ -10,6 +10,26 @@ public struct EnvironmentModifier: AnyContent
 
 [`AnyContent`](./AnyContent)
 
+## Properties
+
+### `view`
+
+``` swift
+public let view: AnyContent
+```
+
+### `locale`
+
+``` swift
+public let locale: AnyContent
+```
+
+### `localFormula`
+
+``` swift
+public let localFormula 
+```
+
 ## Methods
 
 ### `prerender(_:)`

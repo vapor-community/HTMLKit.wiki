@@ -6,19 +6,19 @@ The file contains the node definition.
 public protocol AnyNode 
 ```
 
-# Description:
+## Description
 
-# Note:
+## Note
 
 If you about to add something to the file, stick to the official documentation to keep the code consistent.
 
-# Authors:
+## Authors
 
 Mats Moll: https://github.com/matsmoll
 Mattes Mohr: https://github.com/mattesmohr
 
-# Description:
+## Description
 
 The protocol defines a html node.
 
-# References:
+## References

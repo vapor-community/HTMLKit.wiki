@@ -6,9 +6,9 @@ The protocol provides the element with the onchange handler.
 public protocol ChangeEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

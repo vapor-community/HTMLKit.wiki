@@ -6,15 +6,15 @@ The element represents a row of cells in a table.
 public struct TableRow: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-tr-element
 
 ## Inheritance
 
-[`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func width(_ size: Int) -> TableRow
 
 ``` swift
 public func height(_ size: Int) -> TableRow 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> TableRow 
 ```
 
 ### `prerender(_:)`

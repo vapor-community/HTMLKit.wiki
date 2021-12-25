@@ -6,9 +6,9 @@ The protocol provides the element with high handler.
 public protocol HighAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-meter-high)
 

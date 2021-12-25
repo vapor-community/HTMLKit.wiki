@@ -6,9 +6,9 @@ The protocol provides the element with the autocomplete handler.
 public protocol AutocompleteAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-fe-autocomplete
 

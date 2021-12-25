@@ -8,6 +8,34 @@ public class Condition
 
 [`Conditionable`](./Conditionable)
 
+## Initializers
+
+### `init(condition:)`
+
+``` swift
+public init(condition: Conditionable) 
+```
+
+## Properties
+
+### `condition`
+
+``` swift
+public let condition: Conditionable
+```
+
+### `localFormula`
+
+``` swift
+public var localFormula: Renderer.Formula
+```
+
+### `view`
+
+``` swift
+public var view: AnyContent = ""
+```
+
 ## Methods
 
 ### `evaluate(with:)`

@@ -6,15 +6,15 @@ The element provides meta information about the document.
 public struct Meta: EmptyNode, HeadElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-meta-element
 
 ## Inheritance
 
-[`ContentAttribute`](./ContentAttribute), [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`CharsetAttribute`](./CharsetAttribute), [`ContentAttribute`](./ContentAttribute), [`EquivalentAttribute`](./EquivalentAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`PropertyAttribute`](./PropertyAttribute), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -210,6 +210,24 @@ public func name(_ value: TemplateValue<NameType>) -> Meta
 
 ``` swift
 public func property(_ type: Graphs) -> Meta 
+```
+
+### `charset(_:)`
+
+``` swift
+public func charset(_ value: Charset) -> Meta 
+```
+
+### `equivalent(_:)`
+
+``` swift
+public func equivalent(_ value: Equivalent) -> Meta 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Meta 
 ```
 
 ### `prerender(_:)`

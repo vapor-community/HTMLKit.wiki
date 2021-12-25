@@ -6,4 +6,4 @@ The alias points to FigureCaption.
 public typealias Figcaption = FigureCaption
 ```
 
-# Description:
+## Description

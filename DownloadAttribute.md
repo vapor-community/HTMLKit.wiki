@@ -6,9 +6,9 @@ The protocol provides the element with the download handler.
 public protocol DownloadAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-hyperlink-download
 

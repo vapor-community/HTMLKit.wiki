@@ -6,9 +6,9 @@ The element is used to group a set of heading elements.
 public struct HeadingGroup: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-hgroup-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> HeadingGroup
 
 ``` swift
 public func translate(_ value: String) -> HeadingGroup 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> HeadingGroup 
 ```
 
 ### `prerender(_:)`

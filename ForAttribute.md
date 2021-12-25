@@ -6,9 +6,9 @@ The protocol provides the element with the for handler.
 public protocol ForAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-label-for
 

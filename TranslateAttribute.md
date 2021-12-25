@@ -6,9 +6,9 @@ The protocol provides the element with the translate handler.
 public protocol TranslateAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-translate
 

@@ -6,9 +6,9 @@ The component returns a meta element with twitter and opengraph.
 public struct MetaDescription: Component 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

@@ -3,18 +3,18 @@
 The element allows to include dynamic script and data blocks in a document.
 
 ``` swift
-public struct Script: ContentNode, BodyElement 
+public struct Script: ContentNode, BodyElement, HeadElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-script-element
 
 ## Inheritance
 
-[`AsynchronouslyAttribute`](./AsynchronouslyAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`BodyElement`](./BodyElement), [`Modifiable`](./Modifiable)
+[`AsynchronouslyAttribute`](./AsynchronouslyAttribute), `GlobalAttributes`, [`ReferrerPolicyAttribute`](./ReferrerPolicyAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`ErrorEventAttribute`](./ErrorEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`HeadElement`](./HeadElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,6 +216,12 @@ public func source(_ value: String) -> Script
 
 ``` swift
 public func type(_ value: MediaType) -> Script 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Script 
 ```
 
 ### `prerender(_:)`

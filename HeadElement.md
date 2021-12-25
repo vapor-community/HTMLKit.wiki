@@ -6,9 +6,9 @@ The protocol defines a head element.
 public protocol HeadElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

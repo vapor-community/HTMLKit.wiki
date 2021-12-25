@@ -6,9 +6,9 @@ The protocol provides the element with the relationship handler.
 public protocol RelationshipAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-link-rel
 

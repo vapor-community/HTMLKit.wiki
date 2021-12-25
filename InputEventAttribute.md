@@ -6,9 +6,9 @@ The protocol provides the element with the oninput handler.
 public protocol InputEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

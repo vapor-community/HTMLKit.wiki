@@ -6,15 +6,15 @@ The element contains the information about the document's content.
 public struct Head: ContentNode, HtmlElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-head-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HtmlElement`](./HtmlElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), `GlobalAttributes`, [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Head
 
 ``` swift
 public func translate(_ value: String) -> Head 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Head 
 ```
 
 ### `prerender(_:)`

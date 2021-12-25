@@ -6,9 +6,9 @@ The protocol provides the element with the itemid handler.
 public protocol ItemIdAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-itemid
 

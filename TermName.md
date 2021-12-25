@@ -6,9 +6,9 @@ The element specifies a term name.
 public struct TermName: ContentNode, DescriptionElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-dt-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> TermName
 
 ``` swift
 public func translate(_ value: String) -> TermName 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> TermName 
 ```
 
 ### `prerender(_:)`

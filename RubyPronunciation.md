@@ -6,15 +6,15 @@ The element represents nothing.
 public struct RubyPronunciation: ContentNode, RubyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-rp-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`RubyElement`](./RubyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`RubyElement`](./RubyElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> RubyPronunciation
 
 ``` swift
 public func translate(_ value: String) -> RubyPronunciation 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> RubyPronunciation 
 ```
 
 ### `prerender(_:)`

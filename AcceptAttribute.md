@@ -6,9 +6,9 @@ The protocol provides the element with the accept handler.
 public protocol AcceptAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-accept
 

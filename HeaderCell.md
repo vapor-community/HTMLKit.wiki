@@ -6,15 +6,15 @@ The element represents a header cell in a table.
 public struct HeaderCell: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-th-element
 
 ## Inheritance
 
-[`ColumnSpanAttribute`](./ColumnSpanAttribute), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`ScopeAttribute`](./ScopeAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
+[`ColumnSpanAttribute`](./ColumnSpanAttribute), [`RowSpanAttribute`](./RowSpanAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeaderAttribute`](./HeaderAttribute), [`ScopeAttribute`](./ScopeAttribute), [`TableElement`](./TableElement), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 
@@ -216,6 +216,12 @@ public func headers(_ value: String) -> HeaderCell
 
 ``` swift
 public func scope(_ value: String) -> HeaderCell 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> HeaderCell 
 ```
 
 ### `prerender(_:)`

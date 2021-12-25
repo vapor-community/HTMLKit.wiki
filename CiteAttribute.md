@@ -6,9 +6,9 @@ The protocol provides the element with the cite handler.
 public protocol CiteAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tdth-colspan
 

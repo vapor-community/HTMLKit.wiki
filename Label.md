@@ -6,9 +6,9 @@ The element represents a caption for a form control.
 public struct Label: ContentNode, FormElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-label-element
 
@@ -198,6 +198,12 @@ public func translate(_ value: String) -> Label
 
 ``` swift
 public func `for`(_ value: String) -> Label 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Label 
 ```
 
 ### `prerender(_:)`

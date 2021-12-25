@@ -6,9 +6,9 @@ The protocol provides the element with the method handler.
 public protocol MethodAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-fs-method
 

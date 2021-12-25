@@ -6,9 +6,9 @@ The protocol provides the element with the language reference handler.
 public protocol ReferenceLanguageAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-hyperlink-hreflang
 

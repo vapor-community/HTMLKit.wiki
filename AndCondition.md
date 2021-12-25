@@ -10,6 +10,20 @@ public struct AndCondition: Conditionable
 
 [`Conditionable`](./Conditionable)
 
+## Properties
+
+### `first`
+
+``` swift
+public let first: Conditionable
+```
+
+### `second`
+
+``` swift
+public let second: Conditionable
+```
+
 ## Methods
 
 ### `evaluate(with:)`

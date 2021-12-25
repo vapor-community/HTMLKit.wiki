@@ -6,15 +6,15 @@ The element represents a disclosure widget from which the user can obtain additi
 public struct Details: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-details-element
 
 ## Inheritance
 
-[`OpenAttribute`](./OpenAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`ToggleEventAttribute`](./ToggleEventAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`OpenAttribute`](./OpenAttribute), [`ToggleEventAttribute`](./ToggleEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func translate(_ value: String) -> Details
 
 ``` swift
 public func isOpen(_ condition: Bool) -> Details 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Details 
 ```
 
 ### `prerender(_:)`

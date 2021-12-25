@@ -6,9 +6,9 @@ The protocol provides the element with the inputmode handler.
 public protocol IsAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-is
 

@@ -6,9 +6,9 @@ The element represents its contents, along with a machine-readable form of those
 public struct Time: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-time-element
 
@@ -186,6 +186,12 @@ public func translate(_ value: String) -> Time
 
 ``` swift
 public func dateTime(_ value: String) -> Time 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Time 
 ```
 
 ### `prerender(_:)`

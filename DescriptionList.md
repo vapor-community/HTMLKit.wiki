@@ -6,9 +6,9 @@ The element defines a list of terms and corresponding definitions.
 public struct DescriptionList: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-dl-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> DescriptionList
 
 ``` swift
 public func translate(_ value: String) -> DescriptionList 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> DescriptionList 
 ```
 
 ### `prerender(_:)`

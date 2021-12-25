@@ -6,9 +6,9 @@ The type is for
 public enum Language: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 
@@ -250,13 +250,13 @@ case danish = "da"
 case divehi, dhivehi, maldivian = "dv"
 ```
 
-### `divehi`
+### `maldivian`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
 ```
 
-### `maldivian`
+### `divehi`
 
 ``` swift
 case divehi, dhivehi, maldivian = "dv"
@@ -322,13 +322,7 @@ case finnish = "fi"
 case french = "fr"
 ```
 
-### `pulaar`
-
-``` swift
-case fula, fulah, pulaar, pular = "ff"
-```
-
-### `fula`
+### `pular`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -340,7 +334,13 @@ case fula, fulah, pulaar, pular = "ff"
 case fula, fulah, pulaar, pular = "ff"
 ```
 
-### `pular`
+### `fula`
+
+``` swift
+case fula, fulah, pulaar, pular = "ff"
+```
+
+### `pulaar`
 
 ``` swift
 case fula, fulah, pulaar, pular = "ff"
@@ -508,13 +508,13 @@ case japanese = "ja"
 case javanese = "jv"
 ```
 
-### `greenlandic`
+### `kalaallisut`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
 ```
 
-### `kalaallisut`
+### `greenlandic`
 
 ``` swift
 case kalaallisut, greenlandic = "kl"
@@ -766,13 +766,13 @@ case norwegianBokmål = "nb"
 case norwegianNynorsk = "nn"
 ```
 
-### `sichuanYi`
+### `nuosu`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
 ```
 
-### `nuosu`
+### `sichuanYi`
 
 ``` swift
 case nuosu, sichuanYi = "ii"
@@ -790,13 +790,13 @@ case occitan = "oc"
 case ojibwe = "oj"
 ```
 
-### `oldChurchSlavonic`
+### `oldBulgarian`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
 ```
 
-### `oldBulgarian`
+### `oldChurchSlavonic`
 
 ``` swift
 case oldChurchSlavonic, oldBulgarian = "cu"
@@ -1000,13 +1000,13 @@ case swahili = "sw"
 case swati, siswati, swazi = "ss"
 ```
 
-### `swati`
+### `swazi`
 
 ``` swift
 case swati, siswati, swazi = "ss"
 ```
 
-### `swazi`
+### `swati`
 
 ``` swift
 case swati, siswati, swazi = "ss"
@@ -1186,13 +1186,13 @@ case yiddish = "yi"
 case yoruba = "yo"
 ```
 
-### `zhuang`
+### `chuang`
 
 ``` swift
 case zhuang, chuang = "za"
 ```
 
-### `chuang`
+### `zhuang`
 
 ``` swift
 case zhuang, chuang = "za"

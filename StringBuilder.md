@@ -6,16 +6,22 @@ The file contains the result builder for string.
 @resultBuilder public class StringBuilder 
 ```
 
-# Description:
+## Description
 
-# Note:
+## Note
 
 If you about to add something to the file, stick to the official documentation to keep the code consistent.
 
-# Authors:
+## Authors
 
 Mats Moll: https://github.com/matsmoll
 Mattes Mohr: https://github.com/mattesmohr
+
+## Description
+
+The builder builds up a result value from a sequence of string.
+
+## References
 
 ## Methods
 

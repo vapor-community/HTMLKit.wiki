@@ -6,9 +6,9 @@ The protocol defines a html content.
 public protocol AnyContent 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Default Implementations
 
@@ -44,6 +44,12 @@ public func environment(locale: TemplateValue<String>) -> EnvironmentModifier
 var renderWhenLocalizing: Bool 
 ```
 
+### scripts
+
+``` swift
+var scripts: AnyContent 
+```
+
 ### render(with:​)
 
 ``` swift
@@ -54,10 +60,4 @@ func render<T>(with manager: Renderer.ContextManager<T>) throws -> String
 
 ``` swift
 func prerender(_ formula: Renderer.Formula) throws
-```
-
-### scripts
-
-``` swift
-var scripts: AnyContent 
 ```

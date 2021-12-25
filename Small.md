@@ -6,9 +6,9 @@ The element represents side comments such as small print.
 public struct Small: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-small-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Small
 
 ``` swift
 public func translate(_ value: String) -> Small 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Small 
 ```
 
 ### `prerender(_:)`

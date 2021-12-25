@@ -6,9 +6,9 @@ The protocol defines a media element.
 public protocol MediaElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

@@ -6,4 +6,4 @@ The alias points to Superscript.
 public typealias Sup = Superscript
 ```
 
-# Description:
+## Description

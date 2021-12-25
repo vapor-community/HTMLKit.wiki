@@ -6,9 +6,9 @@ The protocol provides the element with the autocapitalize handler.
 public protocol AutocapitalizeAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-autocapitalize
 

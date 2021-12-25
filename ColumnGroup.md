@@ -6,15 +6,15 @@ The element specifies a group of one or more columns.
 public struct ColumnGroup: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-colgroup-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`SpanAttribute`](./SpanAttribute), [`Modifiable`](./Modifiable)
+[`SpanAttribute`](./SpanAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -186,6 +186,12 @@ public func translate(_ value: String) -> ColumnGroup
 
 ``` swift
 public func span(_ size: Int) -> ColumnGroup 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> ColumnGroup 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The protocol provides the element with the datetime handler.
 public protocol DateTimeAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-accesskey-attribute
 

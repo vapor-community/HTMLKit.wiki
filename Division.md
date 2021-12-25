@@ -6,9 +6,9 @@ The element is used to represent different kinds of containers.
 public struct Division: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-div-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Division
 
 ``` swift
 public func translate(_ value: String) -> Division 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Division 
 ```
 
 ### `prerender(_:)`

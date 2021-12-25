@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Form: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-form-element
 
 ## Inheritance
 
-[`ActionAttribute`](./ActionAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), [`MethodAttribute`](./MethodAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`TargetAttribute`](./TargetAttribute), [`SubmitEventAttribute`](./SubmitEventAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ResetEventAttribute`](./ResetEventAttribute), [`Modifiable`](./Modifiable)
+[`ActionAttribute`](./ActionAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`EncodingAttribute`](./EncodingAttribute), [`NameAttribute`](./NameAttribute), [`TargetAttribute`](./TargetAttribute), [`SubmitEventAttribute`](./SubmitEventAttribute), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`MethodAttribute`](./MethodAttribute), [`RelationshipAttribute`](./RelationshipAttribute), [`ResetEventAttribute`](./ResetEventAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -240,6 +240,12 @@ public func target(_ type: Target) -> Form
 
 ``` swift
 public func relationship(_ type: Relation) -> Form 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Form 
 ```
 
 ### `prerender(_:)`

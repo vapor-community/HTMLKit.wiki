@@ -6,9 +6,9 @@ The component returns a link element.
 public struct Favicon: Component 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

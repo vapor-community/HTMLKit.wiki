@@ -6,15 +6,15 @@ The element represents a caption for the rest of the contents of a fieldset.
 public struct Legend: ContentNode, InputElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-legend-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`InputElement`](./InputElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Legend
 
 ``` swift
 public func translate(_ value: String) -> Legend 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Legend 
 ```
 
 ### `prerender(_:)`

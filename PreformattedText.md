@@ -6,9 +6,9 @@ The element represents a block of preformatted text.
 public struct PreformattedText: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-pre-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> PreformattedText
 
 ``` swift
 public func translate(_ value: String) -> PreformattedText 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> PreformattedText 
 ```
 
 ### `prerender(_:)`

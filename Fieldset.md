@@ -6,15 +6,15 @@ The element represents a set of form controls grouped together.
 public struct Fieldset: ContentNode, FormElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-fieldset-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -204,6 +204,12 @@ public func name(_ value: String) -> Fieldset
 
 ``` swift
 public func name(_ value: TemplateValue<String>) -> Fieldset 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Fieldset 
 ```
 
 ### `prerender(_:)`

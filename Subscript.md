@@ -6,9 +6,9 @@ The element represents a subscript.
 public struct Subscript: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-sub-and-sup-elements
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Subscript
 
 ``` swift
 public func translate(_ value: String) -> Subscript 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Subscript 
 ```
 
 ### `prerender(_:)`

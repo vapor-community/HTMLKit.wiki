@@ -6,9 +6,9 @@ The element defines some content aside from the content it is placed in.
 public struct Aside: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-aside-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Aside
 
 ``` swift
 public func translate(_ value: String) -> Aside 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Aside 
 ```
 
 ### `prerender(_:)`

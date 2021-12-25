@@ -6,9 +6,9 @@ The element represents a set of options.
 public struct DataList: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-datalist-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> DataList
 
 ``` swift
 public func translate(_ value: String) -> DataList 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> DataList 
 ```
 
 ### `prerender(_:)`

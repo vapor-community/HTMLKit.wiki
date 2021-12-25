@@ -6,9 +6,9 @@ The element provides typographic emphasis.
 public struct Emphasize: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-em-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Emphasize
 
 ``` swift
 public func translate(_ value: String) -> Emphasize 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Emphasize 
 ```
 
 ### `prerender(_:)`

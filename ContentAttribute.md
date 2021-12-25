@@ -6,9 +6,9 @@ The protocol provides the element with the content handler.
 public protocol ContentAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-contenteditable
 

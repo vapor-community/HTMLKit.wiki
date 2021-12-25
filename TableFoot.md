@@ -6,15 +6,15 @@ The element represents the block of rows that consist of the column summaries.
 public struct TableFoot: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-tfoot-element
 
 ## Inheritance
 
-[`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`TableElement`](./TableElement), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), `GlobalAttributes`, [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> TableFoot
 
 ``` swift
 public func translate(_ value: String) -> TableFoot 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> TableFoot 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The element is used to define a paragraph.
 public struct Paragraph: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-p-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Paragraph
 
 ``` swift
 public func translate(_ value: String) -> Paragraph 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Paragraph 
 ```
 
 ### `prerender(_:)`

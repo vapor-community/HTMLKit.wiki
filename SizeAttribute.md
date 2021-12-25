@@ -6,9 +6,9 @@ The protocol provides the element with the size handler.
 public protocol SizeAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-size-attribute
 

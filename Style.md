@@ -6,15 +6,15 @@ The element contains style information for the document.
 public struct Style: ContentNode, HeadElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-style-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`MediaAttribute`](./MediaAttribute), [`TypeAttribute`](./TypeAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`AnyContent`](./AnyContent), [`HeadElement`](./HeadElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), `GlobalAttributes`, [`MediaAttribute`](./MediaAttribute), [`TypeAttribute`](./TypeAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`HeadElement`](./HeadElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -198,6 +198,12 @@ public func type(_ value: MediaType) -> Style
 
 ``` swift
 public func media(_ value: String) -> Style 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Style 
 ```
 
 ### `prerender(_:)`

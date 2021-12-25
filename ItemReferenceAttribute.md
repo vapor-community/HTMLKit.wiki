@@ -6,9 +6,9 @@ The protocol provides the element with the itemreference handler.
 public protocol ItemReferenceAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-itemref
 

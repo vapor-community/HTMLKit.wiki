@@ -6,9 +6,9 @@ The protocol provides the element with the coordinates handler.
 public protocol CoordinatesAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-accesskey-attribute
 

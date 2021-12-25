@@ -6,9 +6,9 @@ The protocol provides the element with the ping handler.
 public protocol PingAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-pattern
 

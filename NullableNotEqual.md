@@ -10,6 +10,20 @@ public struct NullableNotEqual<Value>: Conditionable where Value: Equatable
 
 [`Conditionable`](./Conditionable)
 
+## Properties
+
+### `path`
+
+``` swift
+public let path: TemplateValue<Value?>
+```
+
+### `value`
+
+``` swift
+public let value: Value
+```
+
 ## Methods
 
 ### `evaluate(with:)`

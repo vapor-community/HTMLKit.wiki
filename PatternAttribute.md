@@ -6,9 +6,9 @@ The protocol provides the element with the pattern handler.
 public protocol PatternAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-pattern
 

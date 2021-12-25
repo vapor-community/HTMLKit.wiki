@@ -6,11 +6,11 @@ The element represents the document's title.
 public struct Title: ContentNode, HeadElement 
 ```
 
-# Description:
+## Description
 
 There must be no more than one title element per document.
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-title-element
 
@@ -182,6 +182,12 @@ public func title(_ value: String) -> Title
 
 ``` swift
 public func translate(_ value: String) -> Title 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Title 
 ```
 
 ### `prerender(_:)`

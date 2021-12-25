@@ -6,9 +6,9 @@ The element represents a section of a page that links to other pages or parts wi
 public struct Navigation: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-nav-element)
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Navigation
 
 ``` swift
 public func translate(_ value: String) -> Navigation 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Navigation 
 ```
 
 ### `prerender(_:)`

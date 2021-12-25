@@ -6,9 +6,9 @@ The type is for
 public enum Hint: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

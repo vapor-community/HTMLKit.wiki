@@ -6,9 +6,9 @@ The statement is for
 public struct ForEach<Values>: GlobalElement where Values: Sequence 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 
@@ -52,6 +52,30 @@ public init(in values: Values, @ContentBuilder<AnyContent> content: (TemplateVal
 
 ``` swift
 public let context: TemplateValue<Values>
+```
+
+### `content`
+
+``` swift
+public let content: AnyContent
+```
+
+### `localFormula`
+
+``` swift
+public let localFormula: Renderer.Formula
+```
+
+### `condition`
+
+``` swift
+public let condition: Conditionable
+```
+
+### `isEnumerated`
+
+``` swift
+public var isEnumerated: Bool = false
 ```
 
 ## Methods

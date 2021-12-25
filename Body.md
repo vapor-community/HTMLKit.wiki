@@ -6,15 +6,15 @@ The element contains the document's content.
 public struct Body: ContentNode, HtmlElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-body-element
 
 ## Inheritance
 
-[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`LoadEventAttribute`](./LoadEventAttribute), [`OfflineEventAttribute`](./OfflineEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`AfterPrintEventAttribute`](./AfterPrintEventAttribute), [`BeforePrintEventAttribute`](./BeforePrintEventAttribute), [`BeforeUnloadEventAttribute`](./BeforeUnloadEventAttribute), [`LoadEventAttribute`](./LoadEventAttribute), [`OnlineEventAttribute`](./OnlineEventAttribute), [`AnyContent`](./AnyContent), [`HtmlElement`](./HtmlElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HashChangeEventAttribute`](./HashChangeEventAttribute), [`OfflineEventAttribute`](./OfflineEventAttribute), [`PageShowEventAttribute`](./PageShowEventAttribute), [`ResizeEventAttribute`](./ResizeEventAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -234,6 +234,12 @@ public func title(_ value: String) -> Body
 
 ``` swift
 public func translate(_ value: String) -> Body 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Body 
 ```
 
 ### `prerender(_:)`

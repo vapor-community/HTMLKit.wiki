@@ -6,4 +6,4 @@ The alias points to HeaderCell.
 public typealias Th = HeaderCell
 ```
 
-# Description:
+## Description

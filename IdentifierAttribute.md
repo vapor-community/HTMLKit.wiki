@@ -6,9 +6,9 @@ The protocol provides the element with the id handler.
 public protocol IdentifierAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-id-attribute
 

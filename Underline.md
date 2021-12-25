@@ -6,9 +6,9 @@ The element specifies that the enclosed text should be displayed as underlined.
 public struct Underline: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-u-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Underline
 
 ``` swift
 public func translate(_ value: String) -> Underline 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Underline 
 ```
 
 ### `prerender(_:)`

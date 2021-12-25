@@ -6,4 +6,4 @@ The alias points to HorizontalRule.
 public typealias Hr = HorizontalRule
 ```
 
-# Description:
+## Description

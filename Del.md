@@ -6,4 +6,4 @@ The alias points to DeletedText.
 public typealias Del = DeletedText
 ```
 
-# Description:
+## Description

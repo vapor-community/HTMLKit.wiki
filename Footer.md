@@ -6,9 +6,9 @@ The element represents a footer.
 public struct Footer: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-footer-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Footer
 
 ``` swift
 public func translate(_ value: String) -> Footer 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Footer 
 ```
 
 ### `prerender(_:)`

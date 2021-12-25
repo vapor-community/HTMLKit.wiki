@@ -6,9 +6,9 @@ The protocol provides the element with the oncuechange handler.
 public protocol CueChangeEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

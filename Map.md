@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Map: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-map-elements
 
 ## Inheritance
 
-[`BodyElement`](./BodyElement), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func name(_ value: String) -> Map
 
 ``` swift
 public func name(_ value: TemplateValue<String>) -> Map 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Map 
 ```
 
 ### `prerender(_:)`

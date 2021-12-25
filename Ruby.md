@@ -6,9 +6,9 @@ The element allows one or more spans of phrasing content to be marked with ruby 
 public struct Ruby: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-ruby-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Ruby
 
 ``` swift
 public func translate(_ value: String) -> Ruby 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Ruby 
 ```
 
 ### `prerender(_:)`

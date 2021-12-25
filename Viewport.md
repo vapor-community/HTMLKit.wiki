@@ -6,9 +6,9 @@ The component returns a meta element.
 public struct Viewport: Component 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

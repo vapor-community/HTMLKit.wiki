@@ -6,9 +6,9 @@ The element is used for horizontal rules that act as dividers between sections.
 public struct HorizontalRule: EmptyNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-hr-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> HorizontalRule
 
 ``` swift
 public func translate(_ value: String) -> HorizontalRule 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> HorizontalRule 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The element represents the document's root element.
 public struct Html: ContentNode, BasicElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-html-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Html
 
 ``` swift
 public func translate(_ value: String) -> Html 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Html 
 ```
 
 ### `prerender(_:)`

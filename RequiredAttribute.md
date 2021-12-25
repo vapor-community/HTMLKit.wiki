@@ -6,9 +6,9 @@ The protocol provides the element with the required handler.
 public protocol RequiredAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-required
 

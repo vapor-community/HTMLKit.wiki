@@ -6,9 +6,9 @@ The type is for
 public enum Inputs: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

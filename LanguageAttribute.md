@@ -6,9 +6,9 @@ The protocol provides the element with the language handler.
 public protocol LanguageAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-lang
 

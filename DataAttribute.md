@@ -6,9 +6,9 @@ The protocol provides the element with the date handler.
 public protocol DataAttribute: AnyAttribute
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-accesskey-attribute
 

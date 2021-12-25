@@ -6,17 +6,17 @@ The element specifies the document base url.
 public struct Base: EmptyNode, HeadElement 
 ```
 
-# Description:
+## Description
 
 There must be no more than one base element per document.
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-base-element
 
 ## Inheritance
 
-[`TargetAttribute`](./TargetAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`ReferenceAttribute`](./ReferenceAttribute), [`HeadElement`](./HeadElement), [`Modifiable`](./Modifiable)
+[`ReferenceAttribute`](./ReferenceAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`TargetAttribute`](./TargetAttribute), [`HeadElement`](./HeadElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -200,6 +200,12 @@ public func reference(_ value: TemplateValue<String>) -> Base
 
 ``` swift
 public func target(_ type: Target) -> Base 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Base 
 ```
 
 ### `prerender(_:)`

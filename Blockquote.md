@@ -6,9 +6,9 @@ The element represents a section that is quoted from another source.
 public struct Blockquote: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-blockquote-element
 
@@ -198,6 +198,12 @@ public func translate(_ value: String) -> Blockquote
 
 ``` swift
 public func cite(_ value: String) -> Blockquote 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Blockquote 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The protocol provides the element with the onpagehide handler.
 public protocol PageHideEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

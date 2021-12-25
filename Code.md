@@ -6,9 +6,9 @@ The element represents an example of code.
 public struct Code: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-code-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Code
 
 ``` swift
 public func translate(_ value: String) -> Code 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Code 
 ```
 
 ### `prerender(_:)`

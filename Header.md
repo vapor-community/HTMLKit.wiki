@@ -6,9 +6,9 @@ The element represents a header.
 public struct Header: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-header-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Header
 
 ``` swift
 public func translate(_ value: String) -> Header 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Header 
 ```
 
 ### `prerender(_:)`

@@ -6,9 +6,9 @@ The protocol provides the element with the ismap handler.
 public protocol IsMapAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-img-ismap
 

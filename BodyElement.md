@@ -6,9 +6,9 @@ The protocol defines a body element.
 public protocol BodyElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

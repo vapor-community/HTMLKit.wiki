@@ -6,9 +6,9 @@ The protocol provides the element with the oncontextmenu handler.
 public protocol ContextMenuEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

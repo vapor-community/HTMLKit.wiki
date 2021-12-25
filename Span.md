@@ -6,9 +6,9 @@ The element doesn't mean anything on its own.
 public struct Span: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-span-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Span
 
 ``` swift
 public func translate(_ value: String) -> Span 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Span 
 ```
 
 ### `prerender(_:)`

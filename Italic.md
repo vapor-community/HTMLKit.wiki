@@ -6,9 +6,9 @@ The element represents an italic font text.
 public struct Italic: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-i-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Italic
 
 ``` swift
 public func translate(_ value: String) -> Italic 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Italic 
 ```
 
 ### `prerender(_:)`

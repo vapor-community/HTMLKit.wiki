@@ -6,15 +6,15 @@ The element represents the block of rows that consist of the column labels.
 public struct TableHead: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-thead-element
 
 ## Inheritance
 
-[`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`TableElement`](./TableElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func width(_ size: Int) -> TableHead
 
 ``` swift
 public func height(_ size: Int) -> TableHead 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> TableHead 
 ```
 
 ### `prerender(_:)`

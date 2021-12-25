@@ -6,9 +6,9 @@ The element can thus be used to annotate illustrations, diagrams, photos, code l
 public struct Figure: ContentNode, BodyElement 
 ```
 
-# Description:
+# Figure
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-figure-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Figure
 
 ``` swift
 public func translate(_ value: String) -> Figure 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Figure 
 ```
 
 ### `prerender(_:)`

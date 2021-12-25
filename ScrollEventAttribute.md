@@ -6,9 +6,9 @@ The protocol provides the element with the onscroll handler.
 public protocol ScrollEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

@@ -6,15 +6,15 @@ The element represents the completion progress of a task.
 public struct Progress: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-progress-element
 
 ## Inheritance
 
-[`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MaximumValueAttribute`](./MaximumValueAttribute), [`Modifiable`](./Modifiable)
+[`ValueAttribute`](./ValueAttribute), [`BodyElement`](./BodyElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`MaximumValueAttribute`](./MaximumValueAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -198,6 +198,12 @@ public func value(_ value: String) -> Progress
 
 ``` swift
 public func value(_ value: TemplateValue<String>) -> Progress 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Progress 
 ```
 
 ### `prerender(_:)`

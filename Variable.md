@@ -6,9 +6,9 @@ The element indicates a variable name.
 public struct Variable: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-link-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Variable
 
 ``` swift
 public func translate(_ value: String) -> Variable 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Variable 
 ```
 
 ### `prerender(_:)`

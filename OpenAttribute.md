@@ -6,9 +6,9 @@ The protocol provides the element with the open handler.
 public protocol OpenAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-details-open
 

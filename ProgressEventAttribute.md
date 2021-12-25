@@ -6,9 +6,9 @@ The protocol provides the element with the onprogress handler.
 public protocol ProgressEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

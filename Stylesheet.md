@@ -6,9 +6,9 @@ The component returns a link element.
 public struct Stylesheet: Component 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

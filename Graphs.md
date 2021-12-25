@@ -6,9 +6,9 @@ The type is for
 public enum Graphs: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

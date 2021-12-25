@@ -6,9 +6,9 @@ The element represents a superscript.
 public struct Superscript: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-sub-and-sup-elements
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Superscript
 
 ``` swift
 public func translate(_ value: String) -> Superscript 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Superscript 
 ```
 
 ### `prerender(_:)`

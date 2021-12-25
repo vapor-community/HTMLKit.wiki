@@ -6,9 +6,9 @@ The protocol provides the element with the muted handler.
 public protocol MutedAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-media-muted
 

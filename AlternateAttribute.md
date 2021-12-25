@@ -6,9 +6,9 @@ The protocol provides the element with the alternate handler.
 public protocol AlternateAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-alt
 

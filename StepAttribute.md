@@ -6,9 +6,9 @@ The protocol provides the element with the step handler.
 public protocol StepAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-step-attribute
 

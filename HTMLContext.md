@@ -12,6 +12,18 @@ The class is for
 
 ## Initializers
 
+### `init(keyPath:id:rootId:escaping:isMascadingOptional:)`
+
+``` swift
+public init<Root>(keyPath: KeyPath<Root, Value>, id: String, rootId: String = "", escaping: EscapingOption = .safeHTML, isMascadingOptional: Bool = false) 
+```
+
+### `init(keyPath:id:rootId:escaping:isMascadingOptional:)`
+
+``` swift
+public init(keyPath: AnyKeyPath, id: String, rootId: String = "", escaping: EscapingOption = .safeHTML, isMascadingOptional: Bool = false) 
+```
+
 ### `init(_:)`
 
 ``` swift
@@ -19,6 +31,36 @@ public init(_ value: Value.Type)
 ```
 
 ## Properties
+
+### `pathId`
+
+``` swift
+public let pathId: String
+```
+
+### `rootId`
+
+``` swift
+public let rootId: String
+```
+
+### `escaping`
+
+``` swift
+public let escaping: EscapingOption
+```
+
+### `isMascadingOptional`
+
+``` swift
+public let isMascadingOptional: Bool
+```
+
+### `keyPath`
+
+``` swift
+public let keyPath: AnyKeyPath
+```
 
 ### `wrappedValue`
 

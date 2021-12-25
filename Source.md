@@ -6,15 +6,15 @@ The element allows authors to specify multiple alternative source for other elem
 public struct Source: EmptyNode, MediaElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-source-element
 
 ## Inheritance
 
-`GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`MediaAttribute`](./MediaAttribute), [`SizesAttribute`](./SizesAttribute), [`SourceAttribute`](./SourceAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`HeightAttribute`](./HeightAttribute), [`SourceAttribute`](./SourceAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`MediaAttribute`](./MediaAttribute), [`SizesAttribute`](./SizesAttribute), [`TypeAttribute`](./TypeAttribute), [`WidthAttribute`](./WidthAttribute), [`MediaElement`](./MediaElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -216,6 +216,12 @@ public func width(_ size: Int) -> Source
 
 ``` swift
 public func height(_ size: Int) -> Source 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Source 
 ```
 
 ### `prerender(_:)`

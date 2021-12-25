@@ -6,9 +6,9 @@ The element represents a data cell in a table.
 public struct DataCell: ContentNode, TableElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-td-element
 
@@ -198,6 +198,12 @@ public func rowSpan(_ size: Int) -> DataCell
 
 ``` swift
 public func headers(_ value: String) -> DataCell 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> DataCell 
 ```
 
 ### `prerender(_:)`

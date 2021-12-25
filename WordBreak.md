@@ -6,9 +6,9 @@ The element represents a line break opportunity.
 public struct WordBreak: EmptyNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-wbr-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> WordBreak
 
 ``` swift
 public func translate(_ value: String) -> WordBreak 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> WordBreak 
 ```
 
 ### `prerender(_:)`

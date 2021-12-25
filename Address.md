@@ -6,9 +6,9 @@ The element represents the contact information.
 public struct Address: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-address-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Address
 
 ``` swift
 public func translate(_ value: String) -> Address 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Address 
 ```
 
 ### `prerender(_:)`

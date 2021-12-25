@@ -6,9 +6,9 @@ The protocol provides the element with the referrerpolicy handler.
 public protocol ReferrerPolicyAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-hyperlink-referrerpolicy
 

@@ -6,9 +6,9 @@ The protocol provides the element with the target handler.
 public protocol TargetAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-base-target
 

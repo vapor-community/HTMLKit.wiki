@@ -6,9 +6,9 @@ The element represents a heading.
 public struct Heading5: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-h1,-h2,-h3,-h4,-h5,-and-h6-elements
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Heading5
 
 ``` swift
 public func translate(_ value: String) -> Heading5 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Heading5 
 ```
 
 ### `prerender(_:)`

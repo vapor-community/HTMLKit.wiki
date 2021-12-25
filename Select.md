@@ -6,15 +6,15 @@ The element represents a control for selecting amongst a set of options.
 public struct Select: ContentNode, FormElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-select-element
 
 ## Inheritance
 
-[`AutocompleteAttribute`](./AutocompleteAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`RequiredAttribute`](./RequiredAttribute), [`SizeAttribute`](./SizeAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), `GlobalAttributes`, [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
+[`AutocompleteAttribute`](./AutocompleteAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`RequiredAttribute`](./RequiredAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`SizeAttribute`](./SizeAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -228,6 +228,12 @@ public func required() -> Select
 
 ``` swift
 public func size(_ size: Int) -> Select 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Select 
 ```
 
 ### `prerender(_:)`

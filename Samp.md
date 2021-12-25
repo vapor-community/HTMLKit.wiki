@@ -6,4 +6,4 @@ The alias points to SampleOutput.
 public typealias Samp = SampleOutput
 ```
 
-# Description:
+## Description

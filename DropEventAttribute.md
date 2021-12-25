@@ -6,9 +6,9 @@ The protocol provides the element with the ondrop handler.
 public protocol DropEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

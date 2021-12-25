@@ -6,9 +6,9 @@ The protocol defines a description element.
 public protocol DescriptionElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

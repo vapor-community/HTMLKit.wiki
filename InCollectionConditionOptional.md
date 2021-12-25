@@ -18,6 +18,20 @@ public struct InCollectionConditionOptional<Value>: Conditionable where Value: E
 public init(value: TemplateValue<Value?>, array: TemplateValue<[Value]>) 
 ```
 
+## Properties
+
+### `valuePath`
+
+``` swift
+public let valuePath: TemplateValue<Value?>
+```
+
+### `arrayPath`
+
+``` swift
+public let arrayPath: TemplateValue<[Value]>
+```
+
 ## Methods
 
 ### `evaluate(with:)`

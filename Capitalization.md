@@ -6,9 +6,9 @@ The type is for
 public enum Capitalization: String 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

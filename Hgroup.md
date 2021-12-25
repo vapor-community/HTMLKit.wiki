@@ -6,4 +6,4 @@ The alias points to HeadingGroup.
 public typealias Hgroup = HeadingGroup
 ```
 
-# Description:
+## Description

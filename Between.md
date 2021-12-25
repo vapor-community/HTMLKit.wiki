@@ -10,6 +10,26 @@ public struct Between<Value>: Conditionable where Value: Comparable
 
 [`Conditionable`](./Conditionable)
 
+## Properties
+
+### `path`
+
+``` swift
+public let path: TemplateValue<Value>
+```
+
+### `upperBound`
+
+``` swift
+public let upperBound: Value
+```
+
+### `lowerBound`
+
+``` swift
+public let lowerBound: Value
+```
+
 ## Methods
 
 ### `evaluate(with:)`

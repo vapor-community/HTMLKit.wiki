@@ -6,15 +6,15 @@ The element represents a typed data field to allow the user to edit the data.
 public struct Input: EmptyNode, FormElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-input-element
 
 ## Inheritance
 
-[`AcceptAttribute`](./AcceptAttribute), [`AlternateAttribute`](./AlternateAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`CheckedAttribute`](./CheckedAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`ListAttribute`](./ListAttribute), [`MinimumValueAttribute`](./MinimumValueAttribute), [`NameAttribute`](./NameAttribute), [`PatternAttribute`](./PatternAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`StepAttribute`](./StepAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`InvalidEventAttribute`](./InvalidEventAttribute), [`FormElement`](./FormElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`HeightAttribute`](./HeightAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`MultipleAttribute`](./MultipleAttribute), [`RequiredAttribute`](./RequiredAttribute), [`SizeAttribute`](./SizeAttribute), [`SourceAttribute`](./SourceAttribute), [`WidthAttribute`](./WidthAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`AcceptAttribute`](./AcceptAttribute), [`AlternateAttribute`](./AlternateAttribute), [`AutocompleteAttribute`](./AutocompleteAttribute), [`CheckedAttribute`](./CheckedAttribute), [`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`HeightAttribute`](./HeightAttribute), [`ListAttribute`](./ListAttribute), [`MaximumValueAttribute`](./MaximumValueAttribute), [`MaximumLengthAttribute`](./MaximumLengthAttribute), [`MinimumValueAttribute`](./MinimumValueAttribute), [`MinimumLengthAttribute`](./MinimumLengthAttribute), [`PatternAttribute`](./PatternAttribute), [`PlaceholderAttribute`](./PlaceholderAttribute), [`SizeAttribute`](./SizeAttribute), [`SourceAttribute`](./SourceAttribute), [`StepAttribute`](./StepAttribute), [`ValueAttribute`](./ValueAttribute), [`WidthAttribute`](./WidthAttribute), [`InvalidEventAttribute`](./InvalidEventAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`MultipleAttribute`](./MultipleAttribute), [`NameAttribute`](./NameAttribute), [`ReadyOnlyAttribute`](./ReadyOnlyAttribute), [`RequiredAttribute`](./RequiredAttribute), [`TypeAttribute`](./TypeAttribute), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -354,6 +354,12 @@ public func value(_ value: TemplateValue<String>) -> Input
 
 ``` swift
 public func width(_ size: Int) -> Input 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Input 
 ```
 
 ### `prerender(_:)`

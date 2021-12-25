@@ -6,4 +6,4 @@ The alias points to TableFoot.
 public typealias Tfoot = TableFoot
 ```
 
-# Description:
+## Description

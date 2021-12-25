@@ -6,15 +6,15 @@ The element defines parameters for plugins invoked by an object element.
 public struct Parameter: EmptyNode, ObjectElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-param-element
 
 ## Inheritance
 
-[`ValueAttribute`](./ValueAttribute), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`AnyContent`](./AnyContent), [`ObjectElement`](./ObjectElement), [`Modifiable`](./Modifiable)
+`GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`ObjectElement`](./ObjectElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -204,6 +204,12 @@ public func value(_ value: String) -> Parameter
 
 ``` swift
 public func value(_ value: TemplateValue<String>) -> Parameter 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Parameter 
 ```
 
 ### `prerender(_:)`

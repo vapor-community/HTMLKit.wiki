@@ -6,9 +6,9 @@ The protocol provides the element with the direction handler.
 public protocol DirectionAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-dir
 

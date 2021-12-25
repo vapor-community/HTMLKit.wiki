@@ -6,9 +6,9 @@ The protocol provides the element with the multiple handler.
 public protocol MultipleAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-multiple
 

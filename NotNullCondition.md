@@ -10,6 +10,14 @@ public struct NotNullCondition<Value>: Conditionable
 
 [`Conditionable`](./Conditionable)
 
+## Properties
+
+### `path`
+
+``` swift
+public let path: TemplateValue<Value?>
+```
+
 ## Methods
 
 ### `evaluate(with:)`

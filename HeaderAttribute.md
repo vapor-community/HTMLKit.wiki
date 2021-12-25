@@ -6,9 +6,9 @@ The protocol provides the element with the headers handler.
 public protocol HeaderAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tdth-headers
 

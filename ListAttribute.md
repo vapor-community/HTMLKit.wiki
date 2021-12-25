@@ -6,9 +6,9 @@ The protocol provides the element with the list handler.
 public protocol ListAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-input-list
 

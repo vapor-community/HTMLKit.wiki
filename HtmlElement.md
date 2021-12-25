@@ -6,9 +6,9 @@ The protocol defines a html element.
 public protocol HtmlElement: AnyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 ## Inheritance
 

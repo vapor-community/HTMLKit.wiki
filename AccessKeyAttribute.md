@@ -6,9 +6,9 @@ The protocol provides the element with the accesskey handler.
 public protocol AccessKeyAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-accesskey-attribute
 

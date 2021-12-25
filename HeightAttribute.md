@@ -6,9 +6,9 @@ The protocol provides the element with the height handler.
 public protocol HeightAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-dim-height
 

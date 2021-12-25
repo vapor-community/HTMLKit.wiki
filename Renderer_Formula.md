@@ -1,34 +1,59 @@
 # Renderer.Formula
 
-A formula for a view
-This contains the different parts to pice to gether, in order to increase the performance
-
 ``` swift
 public class Formula 
+```
+
+## Initializers
+
+### `init(calendar:timeZone:)`
+
+``` swift
+public init(calendar: Calendar = .current, timeZone: TimeZone = .current) 
+```
+
+## Properties
+
+### `ingredient`
+
+``` swift
+public var ingredient: [AnyContent]
+```
+
+### `calendar`
+
+``` swift
+public var calendar: Calendar
+```
+
+### `timeZone`
+
+``` swift
+public var timeZone: TimeZone
 ```
 
 ## Methods
 
 ### `add(string:)`
 
-Adds a static string to the formula
-
 ``` swift
 public func add(string: String) 
 ```
 
-#### Parameters
-
-  - string: The string to add
-
 ### `add(mappable:)`
-
-Adds a generic `Mappable` object
 
 ``` swift
 public func add(mappable: AnyContent) 
 ```
 
-#### Parameters
+### `render(with:lingo:)`
 
-  - mappable: The `Mappable` to add
+``` swift
+public func render<T>(with context: T, lingo: Lingo?) throws -> String 
+```
+
+### `render(with:)`
+
+``` swift
+public func render<U>(with manager: ContextManager<U>) throws -> String 
+```

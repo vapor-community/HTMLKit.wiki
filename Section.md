@@ -6,9 +6,9 @@ The element represents a generic section of the document.
 public struct Section: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-section-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Section
 
 ``` swift
 public func translate(_ value: String) -> Section 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Section 
 ```
 
 ### `prerender(_:)`

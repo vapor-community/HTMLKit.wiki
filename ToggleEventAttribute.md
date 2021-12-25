@@ -6,9 +6,9 @@ The protocol provides the element with the ontoggle handler.
 public protocol ToggleEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

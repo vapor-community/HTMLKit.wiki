@@ -6,9 +6,9 @@ The protocol provides the element with the onmouseover handler.
 public protocol MouseOverEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

@@ -6,15 +6,15 @@ The element allows to specify explicit external timed text tracks for media elem
 public struct Track: EmptyNode, MediaElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-track-element
 
 ## Inheritance
 
-[`DefaultAttribute`](./DefaultAttribute), `GlobalAttributes`, [`KindAttribute`](./KindAttribute), [`LabelAttribute`](./LabelAttribute), [`SourceAttribute`](./SourceAttribute), [`AnyContent`](./AnyContent), [`MediaElement`](./MediaElement), [`EmptyNode`](./EmptyNode), [`Modifiable`](./Modifiable)
+[`DefaultAttribute`](./DefaultAttribute), [`KindAttribute`](./KindAttribute), [`LabelAttribute`](./LabelAttribute), [`AnyContent`](./AnyContent), [`EmptyNode`](./EmptyNode), `GlobalAttributes`, [`SourceAttribute`](./SourceAttribute), [`MediaElement`](./MediaElement), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -204,6 +204,12 @@ public func label(_ value: String) -> Track
 
 ``` swift
 public func `default`() -> Track 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Track 
 ```
 
 ### `prerender(_:)`

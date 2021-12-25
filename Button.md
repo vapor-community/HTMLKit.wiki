@@ -6,15 +6,15 @@ The element represents a comment output.
 public struct Button: ContentNode, FormElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-button-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`TypeAttribute`](./TypeAttribute), [`ValueAttribute`](./ValueAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
+[`DisabledAttribute`](./DisabledAttribute), [`FormAttribute`](./FormAttribute), [`FormActionAttribute`](./FormActionAttribute), [`TypeAttribute`](./TypeAttribute), [`AnyContent`](./AnyContent), [`FormElement`](./FormElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`NameAttribute`](./NameAttribute), [`ValueAttribute`](./ValueAttribute), [`Modifiable`](./Modifiable), [`Localizable`](./Localizable)
 
 ## Initializers
 
@@ -240,6 +240,12 @@ public func value(_ value: String) -> Button
 
 ``` swift
 public func value(_ value: TemplateValue<String>) -> Button 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Button 
 ```
 
 ### `prerender(_:)`

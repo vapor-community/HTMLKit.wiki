@@ -6,4 +6,4 @@ The alias points to RubyText.
 public typealias Rt = RubyText
 ```
 
-# Description:
+## Description

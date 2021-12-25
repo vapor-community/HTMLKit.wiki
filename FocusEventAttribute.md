@@ -6,9 +6,9 @@ The protocol provides the element with the onfocus handler.
 public protocol FocusEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

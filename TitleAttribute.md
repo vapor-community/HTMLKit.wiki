@@ -6,9 +6,9 @@ The protocol provides the element with the title handler.
 public protocol TitleAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-title
 

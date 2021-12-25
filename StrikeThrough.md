@@ -6,9 +6,9 @@ The element represents contents that are no longer accurate or no longer relevan
 public struct StrikeThrough: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-s-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> StrikeThrough
 
 ``` swift
 public func translate(_ value: String) -> StrikeThrough 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> StrikeThrough 
 ```
 
 ### `prerender(_:)`

@@ -6,4 +6,4 @@ The alias points to TableHead.
 public typealias Thead = TableHead
 ```
 
-# Description:
+## Description

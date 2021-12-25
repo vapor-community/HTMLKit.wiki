@@ -6,9 +6,9 @@ The protocol provides the element with the onsubmit handler.
 public protocol SubmitEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

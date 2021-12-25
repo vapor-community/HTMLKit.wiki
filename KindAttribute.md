@@ -6,9 +6,9 @@ The protocol provides the element with the kind handler.
 public protocol KindAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-track-kind
 

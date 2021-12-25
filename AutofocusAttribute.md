@@ -6,9 +6,9 @@ The protocol provides the element with the autofocus handler.
 public protocol AutofocusAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-fe-autofocus
 

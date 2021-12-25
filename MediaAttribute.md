@@ -6,9 +6,9 @@ The protocol provides the element with the media handler.
 public protocol MediaAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-link-media
 

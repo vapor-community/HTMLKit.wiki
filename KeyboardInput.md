@@ -6,9 +6,9 @@ The element represents user input.
 public struct KeyboardInput: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-kbd-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> KeyboardInput
 
 ``` swift
 public func translate(_ value: String) -> KeyboardInput 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> KeyboardInput 
 ```
 
 ### `prerender(_:)`

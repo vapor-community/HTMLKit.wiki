@@ -6,9 +6,9 @@ The element represents a removal from the document.
 public struct DeletedText: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-del-element
 
@@ -192,6 +192,12 @@ public func cite(_ value: String) -> DeletedText
 
 ``` swift
 public func dateTime(_ value: String) -> DeletedText 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> DeletedText 
 ```
 
 ### `prerender(_:)`

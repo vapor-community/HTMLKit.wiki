@@ -6,9 +6,9 @@ The protocol provides the element with the onmessage handler.
 public protocol MessageEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

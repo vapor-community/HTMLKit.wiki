@@ -6,9 +6,9 @@ The protocol provides the element with the readonly handler.
 public protocol ReadyOnlyAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-readonly-attribute
 

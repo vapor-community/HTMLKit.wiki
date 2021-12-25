@@ -6,4 +6,4 @@ The alias points to Image.
 public typealias Img = Image
 ```
 
-# Description:
+## Description

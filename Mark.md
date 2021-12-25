@@ -6,9 +6,9 @@ The element represents a run of text in the document marked or highlighted for r
 public struct Mark: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-mark-element
 
@@ -180,6 +180,12 @@ public func title(_ value: String) -> Mark
 
 ``` swift
 public func translate(_ value: String) -> Mark 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Mark 
 ```
 
 ### `prerender(_:)`

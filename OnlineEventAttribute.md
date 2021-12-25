@@ -6,9 +6,9 @@ The protocol provides the element with the ononline handler.
 public protocol OnlineEventAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-ol-reversed
 

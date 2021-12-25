@@ -6,9 +6,9 @@ The protocol provides the element with the tabindex handler.
 public protocol TabulatorAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-tabindex
 

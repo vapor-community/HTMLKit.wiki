@@ -6,9 +6,9 @@ The element represents an bold font text.
 public struct Bold: ContentNode, BodyElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-b-element
 
@@ -192,6 +192,12 @@ public func title(_ value: String) -> Bold
 
 ``` swift
 public func translate(_ value: String) -> Bold 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> Bold 
 ```
 
 ### `prerender(_:)`

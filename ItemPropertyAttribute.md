@@ -6,9 +6,9 @@ The protocol provides the element with the itemproperty handler.
 public protocol ItemPropertyAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#names:-the-itemprop-attribute
 

@@ -6,9 +6,9 @@ The protocol provides the element with the shape handler.
 public protocol ShapeAttribute: AnyAttribute 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#attr-area-shape
 

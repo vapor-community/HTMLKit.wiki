@@ -6,15 +6,15 @@ The element represents a group of options.
 public struct OptionGroup: ContentNode, InputElement 
 ```
 
-# Description:
+## Description
 
-# References:
+## References
 
 https://html.spec.whatwg.org/\#the-optgroup-element
 
 ## Inheritance
 
-[`DisabledAttribute`](./DisabledAttribute), [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), `GlobalAttributes`, [`LabelAttribute`](./LabelAttribute), [`AnyContent`](./AnyContent), [`Modifiable`](./Modifiable)
+[`DisabledAttribute`](./DisabledAttribute), [`LabelAttribute`](./LabelAttribute), [`AnyContent`](./AnyContent), `GlobalAttributes`, [`InputElement`](./InputElement), [`ContentNode`](./ContentNode), [`Modifiable`](./Modifiable)
 
 ## Initializers
 
@@ -192,6 +192,12 @@ public func disabled() -> OptionGroup
 
 ``` swift
 public func label(_ value: String) -> OptionGroup 
+```
+
+### `custom(key:value:)`
+
+``` swift
+public func custom(key: String, value: Any) -> OptionGroup 
 ```
 
 ### `prerender(_:)`
